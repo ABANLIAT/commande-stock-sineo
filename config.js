@@ -15,7 +15,7 @@ window.CONFIG = {
   // Envoi automatique du mail : coller ici l'adresse du script Google
   // (elle se termine par /exec). Laisser "" tant que le script n'est pas installé :
   // l'appli passe alors par le menu de partage du téléphone.
-  scriptUrl: "",
+  scriptUrl: "https://script.google.com/macros/s/AKfycbxND2J3dBYpk8ZYoD0mviKBa8XAmdEozno7ol58tNjrvyCVsDwesHSyBcA6KvPas_w/exec",
 
   // Même mot que CLE dans le script Google (empêche quelqu'un d'autre d'utiliser le script).
   cle: "sineo-stock-2026"
