@@ -1,0 +1,755 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Commande stock Sineo</title>
+<meta name="theme-color" content="#154f8a">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="apple-mobile-web-app-title" content="Cde stock">
+<link rel="manifest" href="manifest.json">
+<link rel="icon" href="icon-192.png">
+<link rel="apple-touch-icon" href="icon-192.png">
+<style>
+:root{
+  --navy:#154f8a; --navy-d:#0f3a66; --red:#c8293e; --ink:#1b2430; --mute:#6b7683; --line:#e3e8ee;
+  --bg:#f3f5f8; --card:#fff; --ok:#1f8a4c; --warn:#c8293e; --soft:#eaf1f9;
+  --safe-b:env(safe-area-inset-bottom,0px);
+}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+html,body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.35 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Arial,sans-serif}
+button{font:inherit;color:inherit;border:0;background:none;cursor:pointer;padding:0}
+input,textarea,select{font:inherit;color:inherit}
+.app{max-width:680px;margin:0 auto;min-height:100vh;background:var(--bg);position:relative}
+
+/* ---------- En-tête ---------- */
+header{position:sticky;top:0;z-index:20;background:#fff;box-shadow:0 1px 0 var(--line)}
+.top{display:flex;align-items:center;gap:10px;padding:10px 12px 6px;padding-top:max(10px,env(safe-area-inset-top))}
+.top img{height:30px;width:auto;display:block}
+.top .tt{flex:1;min-width:0}
+.top h1{font-size:17px;margin:0;color:var(--navy);letter-spacing:.2px;white-space:nowrap}
+@media (max-width:430px){.moi span{display:none}.moi{padding:4px}.top img{height:26px}.top h1{font-size:16px}}
+.top .st{font-size:12px;color:var(--mute);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.moi{display:flex;align-items:center;gap:6px;background:var(--soft);color:var(--navy);border-radius:20px;padding:5px 10px 5px 5px;font-weight:600;font-size:13px}
+.moi i{font-style:normal;width:26px;height:26px;border-radius:50%;background:var(--navy);color:#fff;display:grid;place-items:center;font-size:11px}
+.menu-btn{width:36px;height:36px;border-radius:10px;display:grid;place-items:center;font-size:20px;color:var(--navy)}
+.search{padding:4px 12px 8px;display:flex;gap:8px}
+.search .box{flex:1;display:flex;align-items:center;background:var(--bg);border-radius:12px;padding:0 10px;border:1px solid var(--line)}
+.search input{flex:1;border:0;background:none;padding:10px 6px;outline:none;min-width:0;font-size:16px}
+.search .x{font-size:18px;color:var(--mute);padding:4px;display:none}
+.seg{display:flex;background:var(--bg);border-radius:12px;padding:3px;margin:0 12px 8px;border:1px solid var(--line)}
+.seg button{flex:1;padding:8px 6px;border-radius:9px;font-weight:600;font-size:14px;color:var(--mute)}
+.seg button.on{background:#fff;color:var(--navy);box-shadow:0 1px 3px rgba(0,0,0,.12)}
+.chips{display:flex;gap:6px;overflow-x:auto;padding:0 12px 8px;scrollbar-width:none}
+.chips::-webkit-scrollbar{display:none}
+.chip{flex:none;padding:6px 11px;border-radius:16px;background:#fff;border:1px solid var(--line);font-size:13px;white-space:nowrap;color:var(--ink)}
+.chip.on{background:var(--navy);border-color:var(--navy);color:#fff}
+.chip b{font-weight:700}
+.chip .d{display:inline-block;width:9px;height:9px;border-radius:50%;margin-right:5px;vertical-align:0}
+.fours .chip{font-size:12px;padding:4px 9px}
+
+/* ---------- Liste ---------- */
+main{padding:6px 10px calc(110px + var(--safe-b))}
+.fam{display:flex;align-items:baseline;gap:8px;margin:16px 4px 6px;scroll-margin-top:210px}
+.fam .n{color:var(--red);font-weight:800;font-size:13px}
+.fam h2{margin:0;font-size:15px;color:var(--navy)}
+.fam .c{margin-left:auto;color:var(--mute);font-size:12px}
+.art{background:var(--card);border-radius:12px;margin:0 0 7px;display:flex;align-items:stretch;overflow:hidden;box-shadow:0 1px 2px rgba(16,40,70,.06);border:1px solid #fff;transition:border-color .15s}
+.art.pris{border-color:#9cc0e6;background:#f7fbff}
+.art .bar{width:5px;flex:none}
+.art .bd{flex:1;min-width:0;padding:8px 6px 8px 10px}
+.art .l1{display:flex;align-items:center;gap:6px;font-size:12px}
+.code{font-weight:800;color:var(--navy);background:var(--soft);border-radius:5px;padding:1px 6px;font-size:12px;letter-spacing:.2px}
+.four{font-weight:600}
+.mult{margin-left:auto;font-size:11px;color:#8a5a00;background:#fff4dc;border-radius:5px;padding:1px 6px;white-space:nowrap}
+.art .des{font-weight:650;margin:3px 0 2px;font-size:15px;line-height:1.25}
+.art .l3{font-size:12.5px;color:var(--mute)}
+.art .l3 b{color:var(--ink);font-weight:700}
+.art .eq{font-size:11.5px;color:#4b6a8a;margin-top:2px}
+.qty{display:flex;align-items:center;gap:4px;padding:0 8px 0 2px;flex:none}
+.qty button{width:38px;height:38px;border-radius:50%;display:grid;place-items:center;font-size:22px;font-weight:600;background:var(--bg);color:var(--navy);border:1px solid var(--line)}
+.qty button.plus{background:var(--navy);color:#fff;border-color:var(--navy)}
+.qty button:disabled{opacity:.35}
+.qty input{width:46px;height:38px;text-align:center;border:1px solid var(--line);border-radius:10px;font-weight:800;font-size:16px;background:#fff;padding:0;outline:none}
+.qty input.on{border-color:var(--navy);color:var(--navy);background:#eef5fd}
+.vide{text-align:center;color:var(--mute);padding:40px 20px}
+.freqbox{background:#fff;border-radius:14px;padding:4px 8px 2px;margin:6px 0 4px;border:1px dashed #c9d6e4}
+.freqbox .fam{margin-top:8px}
+
+/* ---------- Barre du bas ---------- */
+.basket{position:fixed;left:0;right:0;bottom:0;z-index:30;padding:10px 12px calc(10px + var(--safe-b));background:linear-gradient(to top,var(--bg) 70%,rgba(243,245,248,0));display:none}
+.basket.on{display:block}
+.basket button{width:100%;max-width:656px;margin:0 auto;display:flex;align-items:center;gap:10px;background:var(--red);color:#fff;border-radius:14px;padding:13px 16px;font-weight:700;font-size:16px;box-shadow:0 6px 18px rgba(200,41,62,.35)}
+.basket .nb{background:#fff;color:var(--red);border-radius:9px;min-width:28px;height:28px;display:grid;place-items:center;font-size:14px;padding:0 6px}
+.basket .tot{margin-left:auto;font-weight:700}
+
+/* ---------- Feuilles ---------- */
+.sheet{position:fixed;inset:0;z-index:50;display:none;background:rgba(10,25,45,.45)}
+.sheet.on{display:block}
+.panel{position:absolute;left:0;right:0;bottom:0;top:0;max-width:680px;margin:0 auto;background:var(--bg);display:flex;flex-direction:column;animation:up .22s ease-out}
+.panel.mini{top:auto;max-height:88vh;border-radius:18px 18px 0 0}
+@keyframes up{from{transform:translateY(30px);opacity:.4}to{transform:none;opacity:1}}
+.ph{display:flex;align-items:center;gap:8px;padding:12px 12px 10px;padding-top:max(12px,env(safe-area-inset-top));background:#fff;border-bottom:1px solid var(--line)}
+.panel.mini .ph{padding-top:12px;border-radius:18px 18px 0 0}
+.ph h3{margin:0;font-size:17px;color:var(--navy);flex:1}
+.ph .close{width:36px;height:36px;border-radius:50%;background:var(--bg);font-size:20px;display:grid;place-items:center}
+.pb{flex:1;overflow-y:auto;padding:12px 12px 20px;-webkit-overflow-scrolling:touch}
+.pf{padding:10px 12px calc(12px + var(--safe-b));background:#fff;border-top:1px solid var(--line)}
+.card{background:#fff;border-radius:14px;padding:12px;margin-bottom:10px;box-shadow:0 1px 2px rgba(16,40,70,.06)}
+.meta{display:grid;grid-template-columns:1fr 1fr;gap:8px 12px;font-size:13px}
+.meta label{display:block;color:var(--mute);font-size:11.5px;text-transform:uppercase;letter-spacing:.4px}
+.meta div b{font-size:15px}
+textarea{width:100%;border:1px solid var(--line);border-radius:10px;padding:9px;min-height:44px;resize:vertical;font-size:15px;background:#fff}
+.grp{margin-bottom:12px;background:#fff;border-radius:14px;overflow:hidden;box-shadow:0 1px 2px rgba(16,40,70,.06)}
+.grp .gh{display:flex;align-items:center;gap:8px;padding:9px 12px;font-weight:700}
+.grp .gh .s{margin-left:auto;font-weight:700;font-size:14px}
+.grp .gh small{font-weight:500;color:var(--mute)}
+.ln{display:flex;align-items:center;gap:8px;padding:8px 8px 8px 12px;border-top:1px solid var(--line)}
+.ln .i{flex:1;min-width:0}
+.ln .i .d{font-weight:600;font-size:14px;line-height:1.25}
+.ln .i .m{font-size:12px;color:var(--mute)}
+.ln .qty button{width:32px;height:32px;font-size:19px}
+.ln .qty input{width:44px;height:32px;font-size:15px}
+.ln .del{color:var(--mute);font-size:18px;width:30px;height:32px}
+.total{display:flex;align-items:baseline;justify-content:space-between;padding:4px 4px 0}
+.total b{font-size:22px;color:var(--navy)}
+.note{font-size:12px;color:var(--mute)}
+.alert{background:#fff2f3;color:#8f1a2b;border-radius:10px;padding:8px 10px;font-size:13px;margin-bottom:10px}
+.info{background:#eef5fd;color:#183f68;border-radius:10px;padding:9px 11px;font-size:13px;margin-bottom:10px}
+.btn{display:flex;align-items:center;justify-content:center;gap:8px;width:100%;border-radius:13px;padding:14px;font-weight:700;font-size:16px;background:var(--navy);color:#fff}
+.btn.red{background:var(--red)}
+.btn.ghost{background:#fff;color:var(--navy);border:1px solid #c9d6e4}
+.btn.small{padding:10px;font-size:14px}
+.row{display:flex;gap:8px;margin-top:8px}
+.row .btn{flex:1}
+.people button{display:flex;align-items:center;gap:12px;width:100%;background:#fff;border-radius:14px;padding:14px;margin-bottom:8px;font-weight:700;font-size:16px;border:2px solid transparent;text-align:left}
+.people button.on{border-color:var(--navy)}
+.people i{font-style:normal;width:40px;height:40px;border-radius:50%;background:var(--navy);color:#fff;display:grid;place-items:center;font-size:14px}
+.people small{display:block;font-weight:500;color:var(--mute);font-size:13px}
+.list-item{display:flex;align-items:center;gap:10px;background:#fff;border-radius:12px;padding:11px 12px;margin-bottom:7px;width:100%;text-align:left}
+.list-item .i{flex:1;min-width:0}
+.list-item .t{font-weight:700}
+.list-item .s{font-size:12.5px;color:var(--mute)}
+.tag{font-size:11px;font-weight:700;border-radius:6px;padding:2px 7px;white-space:nowrap}
+.tag.ok{background:#e3f5ea;color:var(--ok)}
+.tag.wait{background:#fff4dc;color:#8a5a00}
+.tag.part{background:#eef5fd;color:var(--navy)}
+.tag.eq{background:#f0eefc;color:#5a3fb0}
+.h4{font-size:12px;text-transform:uppercase;letter-spacing:.5px;color:var(--mute);margin:14px 4px 6px;font-weight:700}
+.done{text-align:center;padding:24px 10px 6px}
+.done .ck{width:76px;height:76px;border-radius:50%;margin:0 auto 12px;display:grid;place-items:center;font-size:40px;color:#fff;background:var(--ok)}
+.done .ck.w{background:#e5a11b}
+.done h2{margin:0 0 6px;color:var(--navy)}
+.toast{position:fixed;left:50%;bottom:calc(92px + var(--safe-b));transform:translateX(-50%) translateY(20px);background:#1b2430;color:#fff;padding:10px 16px;border-radius:12px;font-size:14px;opacity:0;pointer-events:none;transition:.25s;z-index:90;max-width:90vw;text-align:center}
+.toast.on{opacity:1;transform:translateX(-50%)}
+.busy{position:fixed;inset:0;z-index:95;background:rgba(255,255,255,.85);display:none;place-items:center;text-align:center;font-weight:700;color:var(--navy)}
+.busy.on{display:grid}
+.spin{width:44px;height:44px;border:4px solid #c9d6e4;border-top-color:var(--navy);border-radius:50%;margin:0 auto 12px;animation:sp 1s linear infinite}
+@keyframes sp{to{transform:rotate(360deg)}}
+.small{font-size:12.5px;color:var(--mute)}
+a{color:var(--navy)}
+</style>
+</head>
+<body>
+<div class="app">
+  <header>
+    <div class="top">
+      <img id="logo" alt="Sineo">
+      <div class="tt"><h1>Commande stock</h1><div class="st" id="sousTitre"></div></div>
+      <button class="moi" id="btnMoi"><i id="moiIni">?</i><span id="moiNom">Qui ?</span></button>
+      <button class="menu-btn" id="btnMenu" aria-label="Menu">☰</button>
+    </div>
+    <div class="search"><div class="box"><span>🔎</span><input id="q" type="search" placeholder="Code, article, réf. ou fournisseur" autocomplete="off"><button class="x" id="qx">✕</button></div></div>
+    <div class="seg" id="seg"></div>
+    <div class="chips" id="chips"></div>
+    <div class="chips fours" id="fours"></div>
+  </header>
+  <main id="liste"></main>
+</div>
+
+<div class="basket" id="basket"><button id="btnPanier"><span class="nb" id="bNb">0</span><span>Voir la commande</span><span class="tot" id="bTot"></span></button></div>
+
+<!-- Ma commande -->
+<div class="sheet" id="shPanier"><div class="panel">
+  <div class="ph"><h3>Ma commande</h3><button class="close" data-close>✕</button></div>
+  <div class="pb" id="panierBody"></div>
+  <div class="pf">
+    <button class="btn red" id="btnEnvoyer">📨 Envoyer le bon de commande</button>
+    <div class="row"><button class="btn ghost small" id="btnApercu">📄 PDF</button><button class="btn ghost small" id="btnCopier">📋 Copier</button><button class="btn ghost small" id="btnVider">🗑️ Vider</button></div>
+  </div>
+</div></div>
+
+<!-- Qui commande ? -->
+<div class="sheet" id="shMoi"><div class="panel mini">
+  <div class="ph"><h3>Qui passe la commande ?</h3><button class="close" data-close>✕</button></div>
+  <div class="pb"><p class="small" style="margin-top:0">Le bon de commande partira à ton adresse. Ce choix reste enregistré sur ce téléphone.</p><div class="people" id="people"></div></div>
+</div></div>
+
+<!-- Menu / historique -->
+<div class="sheet" id="shMenu"><div class="panel">
+  <div class="ph"><h3>Menu</h3><button class="close" data-close>✕</button></div>
+  <div class="pb" id="menuBody"></div>
+</div></div>
+
+<!-- Détail d'une commande passée -->
+<div class="sheet" id="shCmd"><div class="panel">
+  <div class="ph"><h3 id="cmdTitre">Commande</h3><button class="close" data-close>✕</button></div>
+  <div class="pb" id="cmdBody"></div>
+  <div class="pf" id="cmdPied"></div>
+</div></div>
+
+<!-- Résultat de l'envoi -->
+<div class="sheet" id="shFini"><div class="panel mini">
+  <div class="pb" id="finiBody"></div>
+</div></div>
+
+<div class="busy" id="busy"><div><div class="spin"></div><div id="busyTxt">Envoi en cours…</div></div></div>
+<div class="toast" id="toast"></div>
+
+<script src="config.js"></script>
+<script src="catalogue.js"></script>
+<script>
+"use strict";
+/* =====================================================================
+   Commande stock Sineo — appli autonome (aucun compte nécessaire)
+   ===================================================================== */
+const CFG = window.CONFIG, CAT = window.CATALOGUE;
+const ART = {}; CAT.articles.forEach(a => ART[a.id] = a);
+const FOUR = {}; CAT.fournisseurs.forEach(f => FOUR[f.nom] = f.couleur);
+const FAMNOM = {}; CAT.catalogues.forEach(c => c.familles.forEach(f => FAMNOM[c.id + f.num] = f.nom));
+const ORDRE = {}; CAT.articles.forEach((a, i) => ORDRE[a.id] = i);
+const LS = 'cs_sineo_v1', LSEQ = 'cs_sineo_equipe';
+const $ = s => document.querySelector(s);
+const esc = s => String(s == null ? '' : s).replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const norm = s => String(s || '').normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase();
+
+let S = charger();
+let EQ = JSON.parse(localStorage.getItem(LSEQ) || '{"art":{},"cmds":[]}');
+const V = { cat: 'stock', vue: 'tout', four: '', q: '' };
+
+function charger() {
+  const d = { moi: null, panier: {}, remarque: '', hist: [], freq: {} };
+  try { return Object.assign(d, JSON.parse(localStorage.getItem(LS) || '{}')); } catch (e) { return d; }
+}
+function sauver() { localStorage.setItem(LS, JSON.stringify(S)); }
+
+/* ---------- Formats ---------- */
+function eur(x) {
+  if (x == null || isNaN(x)) return '—';
+  const n = Math.round(x * 100) / 100, neg = n < 0, s = Math.abs(n).toFixed(2).split('.');
+  return (neg ? '-' : '') + s[0].replace(/\B(?=(\d{3})+(?!\d))/g, ' ') + ',' + s[1] + ' €';
+}
+const pad = n => String(n).padStart(2, '0');
+function dateFr(d, h) { d = new Date(d); return pad(d.getDate()) + '/' + pad(d.getMonth() + 1) + '/' + d.getFullYear() + (h ? ' à ' + pad(d.getHours()) + 'h' + pad(d.getMinutes()) : ''); }
+function dateCourte(d) { d = new Date(d); return pad(d.getDate()) + '/' + pad(d.getMonth() + 1); }
+function initiales(nom) { return String(nom || '?').replace(/[^A-Za-zÀ-ÿ ]/g, ' ').split(/\s+/).filter(Boolean).map(w => w[0].toUpperCase()).join('').slice(0, 2); }
+function moi() { return CFG.personnes.find(p => p.nom === S.moi) || null; }
+function toast(t) { const e = $('#toast'); e.textContent = t; e.classList.add('on'); clearTimeout(e._t); e._t = setTimeout(() => e.classList.remove('on'), 2600); }
+function multLabel(a) { return a.mult > 1 ? 'par ' + a.mult + (a.u === 'ml' ? ' ml' : '') : ''; }
+function uniteCourte(a) { return a.u === 'ml' ? 'ml' : a.u === 'm²' ? 'm²' : a.u; }
+
+/* ---------- Quantités (multiples du minimum) ---------- */
+function qte(id) { return S.panier[id] || 0; }
+function setQ(id, q, silence) {
+  const a = ART[id]; q = Math.max(0, Math.floor(+q || 0));
+  if (q > 0 && q % a.mult) { const r = Math.ceil(q / a.mult) * a.mult; if (!silence) toast('Arrondi à ' + r + ' (commande par ' + a.mult + ')'); q = r; }
+  if (q) S.panier[id] = q; else delete S.panier[id];
+  sauver(); majArticle(id); majBasket();
+}
+function plus(id) { const a = ART[id], q = qte(id); setQ(id, q < a.mult ? a.mult : q + a.mult, true); }
+function moins(id) { const a = ART[id]; setQ(id, Math.max(0, qte(id) - a.mult), true); }
+
+/* ---------- Statistiques (fréquents, dernière commande) ---------- */
+function score(id) { return (S.freq[id] || 0) + ((EQ.art[id] && EQ.art[id].n) || 0); }
+function derniere(id) {
+  let best = null;
+  S.hist.forEach(c => c.lignes.forEach(l => { if (l.id === id && (!best || c.date > best.d)) best = { d: c.date, qui: c.qui, q: l.q }; }));
+  const e = EQ.art[id]; if (e && e.d && (!best || e.d > best.d)) best = e;
+  return best;
+}
+
+/* ---------- Rendu de la liste ---------- */
+function carte(a) {
+  const q = qte(a.id), col = FOUR[a.four] || '#9aa3ad', last = derniere(a.id);
+  const prix = a.pu == null ? '<span style="color:var(--warn)">prix à confirmer</span>' : '<b>' + eur(a.pu) + '</b>' + (a.det ? ' · ' + esc(a.det) : '');
+  return '<div class="art' + (q ? ' pris' : '') + '" data-id="' + esc(a.id) + '">' +
+    '<div class="bar" style="background:' + col + '"></div><div class="bd">' +
+    '<div class="l1">' + (a.code ? '<span class="code">' + esc(a.code) + '</span>' : '') + '<span class="four" style="color:' + col + '">' + esc(a.four) + '</span>' + (a.mult > 1 ? '<span class="mult">' + multLabel(a) + '</span>' : '') + '</div>' +
+    '<div class="des">' + esc(a.des) + '</div>' +
+    '<div class="l3">' + esc(a.u === 'ml' || a.u === 'm²' ? 'au ' + a.u : a.cond) + ' · ' + prix + (a.ref ? ' · réf. ' + esc(a.ref) : '') + '</div>' +
+    (last ? '<div class="eq">↺ Commandé le ' + dateCourte(last.d) + ' par ' + esc(last.qui) + ' (' + last.q + ')</div>' : '') +
+    '</div><div class="qty"><button class="moins" aria-label="moins"' + (q ? '' : ' disabled') + '>−</button>' +
+    '<input inputmode="numeric" pattern="[0-9]*" value="' + (q || '') + '" placeholder="0"' + (q ? ' class="on"' : '') + ' aria-label="quantité">' +
+    '<button class="plus" aria-label="plus">+</button></div></div>';
+}
+
+function filtrer() {
+  const q = norm(V.q).trim(), mots = q.split(/\s+/).filter(Boolean);
+  return CAT.articles.filter(a => {
+    if (mots.length) { const t = norm(a.code + ' ' + a.des + ' ' + a.ref + ' ' + a.four + ' ' + a.cond); if (!mots.every(m => t.includes(m))) return false; }
+    else if (V.vue !== 'cmd' && a.cat !== V.cat) return false;
+    if (V.vue === 'cmd' && !qte(a.id)) return false;
+    if (V.vue === 'freq' && !score(a.id)) return false;
+    if (V.four && a.four !== V.four) return false;
+    return true;
+  });
+}
+
+function rendre() {
+  // catalogues
+  $('#seg').innerHTML = CAT.catalogues.map(c => '<button data-cat="' + c.id + '" class="' + (V.cat === c.id && !V.q && V.vue !== 'cmd' ? 'on' : '') + '">' + esc(c.nom) + '</button>').join('');
+  // puces
+  const nbCmd = Object.keys(S.panier).length, cat = CAT.catalogues.find(c => c.id === V.cat);
+  let h = '<button class="chip' + (V.vue === 'tout' ? ' on' : '') + '" data-vue="tout">Tout</button>' +
+    '<button class="chip' + (V.vue === 'cmd' ? ' on' : '') + '" data-vue="cmd">🛒 Ma commande' + (nbCmd ? ' <b>' + nbCmd + '</b>' : '') + '</button>' +
+    '<button class="chip' + (V.vue === 'freq' ? ' on' : '') + '" data-vue="freq">⭐ Fréquents</button>';
+  if (V.vue === 'tout' && !V.q) h += cat.familles.map(f => '<button class="chip" data-fam="' + f.num + '">' + esc(f.nom) + '</button>').join('');
+  $('#chips').innerHTML = h;
+  const fs = [...new Set(CAT.articles.filter(a => V.q || V.vue === 'cmd' || a.cat === V.cat).map(a => a.four))];
+  $('#fours').innerHTML = '<button class="chip' + (!V.four ? ' on' : '') + '" data-four="">Tous fournisseurs</button>' +
+    CAT.fournisseurs.filter(f => fs.includes(f.nom)).map(f => '<button class="chip' + (V.four === f.nom ? ' on' : '') + '" data-four="' + esc(f.nom) + '"><span class="d" style="background:' + f.couleur + '"></span>' + esc(f.nom) + '</button>').join('');
+  // liste
+  const arts = filtrer();
+  let html = '';
+  if (V.vue === 'freq') arts.sort((x, y) => score(y.id) - score(x.id));
+  if (V.vue === 'tout' && !V.q && !V.four) {
+    const top = CAT.articles.filter(a => a.cat === V.cat && score(a.id)).sort((x, y) => score(y.id) - score(x.id)).slice(0, 6);
+    if (top.length) html += '<div class="freqbox"><div class="fam"><span class="n">★</span><h2>Les plus commandés</h2></div>' + top.map(carte).join('') + '</div>';
+  }
+  if (!arts.length) html += '<div class="vide">' + (V.vue === 'cmd' ? 'Ta commande est vide.<br>Touche <b>+</b> sur un article pour l\'ajouter.' : V.vue === 'freq' ? 'Aucun article commandé pour l\'instant.<br>Les plus commandés apparaîtront ici.' : 'Aucun article trouvé.') + '</div>';
+  else if (V.vue === 'freq') html += arts.map(carte).join('');
+  else {
+    let cur = '';
+    arts.forEach(a => {
+      const k = a.cat + a.fam;
+      if (k !== cur) {
+        cur = k;
+        const n = arts.filter(x => x.cat + x.fam === k).length;
+        html += '<div class="fam" id="fam-' + k + '"><span class="n">' + a.fam + '</span><h2>' + esc(FAMNOM[k]) + '</h2><span class="c">' + n + ' art.</span></div>';
+      }
+      html += carte(a);
+    });
+  }
+  $('#liste').innerHTML = html;
+  majBasket(); majEntete();
+}
+
+function majArticle(id) {
+  document.querySelectorAll('.art[data-id="' + CSS.escape(id) + '"]').forEach(el => {
+    const q = qte(id), inp = el.querySelector('input');
+    el.classList.toggle('pris', !!q);
+    if (document.activeElement !== inp) inp.value = q || '';
+    inp.classList.toggle('on', !!q);
+    el.querySelector('.moins').disabled = !q;
+  });
+  const nb = Object.keys(S.panier).length, b = document.querySelector('[data-vue="cmd"]');
+  if (b) b.innerHTML = '🛒 Ma commande' + (nb ? ' <b>' + nb + '</b>' : '');
+}
+
+function totalPanier() {
+  let t = 0, sansPrix = 0;
+  Object.keys(S.panier).forEach(id => { const a = ART[id]; if (!a) return; if (a.pu == null) sansPrix++; else t += a.pu * S.panier[id]; });
+  return { t, sansPrix };
+}
+function majBasket() {
+  const ids = Object.keys(S.panier).filter(id => ART[id]);
+  $('#basket').classList.toggle('on', ids.length > 0);
+  $('#bNb').textContent = ids.length;
+  $('#bTot').textContent = '≈ ' + eur(totalPanier().t) + ' HT';
+}
+function majEntete() {
+  const p = moi();
+  $('#moiIni').textContent = p ? initiales(p.nom) : '?';
+  $('#moiNom').textContent = p ? p.nom : 'Qui ?';
+  const att = S.hist.filter(c => c.statut === 'attente').length;
+  $('#sousTitre').textContent = att ? '⏳ ' + att + ' commande' + (att > 1 ? 's' : '') + ' en attente d\'envoi' : CFG.agence.replace(/^Agence de /, '') + ' · fiche du ' + CAT.maj.slice(0, 5);
+}
+
+/* ---------- Événements de la liste ---------- */
+$('#liste').addEventListener('click', e => {
+  const art = e.target.closest('.art'); if (!art) return;
+  const id = art.dataset.id;
+  if (e.target.closest('.plus')) plus(id);
+  else if (e.target.closest('.moins')) moins(id);
+});
+$('#liste').addEventListener('focusin', e => { if (e.target.matches('.qty input')) setTimeout(() => e.target.select(), 0); });
+$('#liste').addEventListener('change', e => { if (e.target.matches('.qty input')) { const id = e.target.closest('.art').dataset.id; setQ(id, e.target.value); e.target.value = qte(id) || ''; } });
+$('#liste').addEventListener('keydown', e => { if (e.key === 'Enter' && e.target.matches('.qty input')) e.target.blur(); });
+$('#seg').addEventListener('click', e => { const b = e.target.closest('[data-cat]'); if (!b) return; V.cat = b.dataset.cat; V.q = ''; $('#q').value = ''; $('#qx').style.display = 'none'; if (V.vue === 'cmd') V.vue = 'tout'; V.four = ''; rendre(); scrollTo(0, 0); });
+$('#chips').addEventListener('click', e => {
+  const b = e.target.closest('button'); if (!b) return;
+  if (b.dataset.vue) { V.vue = b.dataset.vue; rendre(); scrollTo(0, 0); }
+  else if (b.dataset.fam) { const el = document.getElementById('fam-' + V.cat + b.dataset.fam); if (el) { const y = el.getBoundingClientRect().top + scrollY - $('header').offsetHeight - 6; scrollTo({ top: y, behavior: 'smooth' }); } }
+});
+$('#fours').addEventListener('click', e => { const b = e.target.closest('[data-four]'); if (!b) return; V.four = b.dataset.four; rendre(); scrollTo(0, 0); });
+let qt; $('#q').addEventListener('input', e => { V.q = e.target.value; $('#qx').style.display = V.q ? 'block' : 'none'; clearTimeout(qt); qt = setTimeout(() => { rendre(); scrollTo(0, 0); }, 120); });
+$('#qx').addEventListener('click', () => { V.q = ''; $('#q').value = ''; $('#qx').style.display = 'none'; rendre(); });
+
+/* ---------- Feuilles ---------- */
+function ouvrir(id) { $(id).classList.add('on'); document.body.style.overflow = 'hidden'; }
+function fermer(id) { $(id).classList.remove('on'); if (!document.querySelector('.sheet.on')) document.body.style.overflow = ''; }
+document.querySelectorAll('.sheet').forEach(sh => sh.addEventListener('click', e => { if (e.target === sh || e.target.closest('[data-close]')) { if (sh.id === 'shMoi' && !S.moi) return; fermer('#' + sh.id); if (sh.id === 'shPanier') rendre(); } }));
+
+/* Qui suis-je */
+function ouvrirMoi() {
+  $('#people').innerHTML = CFG.personnes.map(p => '<button data-nom="' + esc(p.nom) + '" class="' + (S.moi === p.nom ? 'on' : '') + '"><i>' + initiales(p.nom) + '</i><span>' + esc(p.nom) + '<small>' + esc(p.mail) + '</small></span></button>').join('');
+  ouvrir('#shMoi');
+}
+$('#people').addEventListener('click', e => { const b = e.target.closest('[data-nom]'); if (!b) return; S.moi = b.dataset.nom; sauver(); fermer('#shMoi'); majEntete(); if ($('#shPanier').classList.contains('on')) rendrePanier(); toast('Bonjour ' + S.moi + ' 👋'); });
+$('#btnMoi').addEventListener('click', ouvrirMoi);
+
+/* ---------- Ma commande ---------- */
+function lignesPanier() {
+  return Object.keys(S.panier).filter(id => ART[id]).map(id => { const a = ART[id]; return { id, code: a.code, des: a.des, ref: a.ref, cpte: a.cpte, four: a.four, u: uniteCourte(a), mult: a.mult, q: S.panier[id], pu: a.pu }; })
+    .sort((x, y) => (x.four === 'À définir') - (y.four === 'À définir') || x.four.localeCompare(y.four) || ORDRE[x.id] - ORDRE[y.id]);
+}
+function parFournisseur(lignes) {
+  const g = []; lignes.forEach(l => { let x = g.find(k => k.four === l.four); if (!x) g.push(x = { four: l.four, lignes: [], t: 0 }); x.lignes.push(l); if (l.pu != null) x.t += l.pu * l.q; }); return g;
+}
+function rendrePanier() {
+  const p = moi(), L = lignesPanier(), G = parFournisseur(L), T = totalPanier();
+  let h = '<div class="card meta"><div><label>Commandé par</label><b>' + (p ? esc(p.nom) : '<a href="#" id="lnkMoi">choisir…</a>') + '</b>' + (p ? ' <a href="#" id="lnkMoi" class="small">changer</a>' : '') + '</div><div><label>Date</label><b>' + dateFr(Date.now()) + '</b></div>' +
+    '<div style="grid-column:1/3"><label>Envoyé à</label>' + (p ? esc(p.mail) : '—') + '</div>' +
+    '<div style="grid-column:1/3"><label>Remarque (facultatif)</label><textarea id="remarque" rows="2" placeholder="Ex. : urgent, livraison au dépôt jeudi…">' + esc(S.remarque) + '</textarea></div></div>';
+  if (!L.length) h += '<div class="vide">Ta commande est vide.</div>';
+  if (T.sansPrix) h += '<div class="alert">⚠️ ' + T.sansPrix + ' article(s) sans prix : le total ne les compte pas.</div>';
+  G.forEach(g => {
+    const col = FOUR[g.four] || '#9aa3ad';
+    h += '<div class="grp"><div class="gh" style="background:' + col + '14;border-left:5px solid ' + col + '"><span style="color:' + col + '">' + esc(g.four) + '</span><small>' + g.lignes.length + ' art.</small><span class="s">' + eur(g.t) + '</span></div>' +
+      g.lignes.map(l => '<div class="ln art" data-id="' + esc(l.id) + '"><div class="i"><div class="d">' + (l.code ? '<span class="code">' + esc(l.code) + '</span> ' : '') + esc(l.des) + '</div><div class="m">' + esc(l.u) + (l.mult > 1 ? ' · par ' + l.mult : '') + ' · ' + (l.pu == null ? 'prix à confirmer' : eur(l.pu) + ' → <b>' + eur(l.pu * l.q) + '</b>') + '</div></div>' +
+        '<div class="qty"><button class="moins">−</button><input inputmode="numeric" pattern="[0-9]*" class="on" value="' + l.q + '"><button class="plus">+</button></div></div>').join('') + '</div>';
+  });
+  if (L.length) h += '<div class="card"><div class="total"><span>Total estimé HT</span><b>' + eur(T.t) + '</b></div><div class="note">Prix indicatifs de la fiche du ' + CAT.maj + '. Le PDF est trié par fournisseur pour la saisie dans le logiciel.</div></div>';
+  $('#panierBody').innerHTML = h;
+  const lk = $('#lnkMoi'); if (lk) lk.onclick = ev => { ev.preventDefault(); ouvrirMoi(); };
+  $('#remarque').oninput = ev => { S.remarque = ev.target.value; sauver(); };
+  $('#btnEnvoyer').disabled = !L.length; $('#btnEnvoyer').style.opacity = L.length ? 1 : .5;
+  $('#btnEnvoyer').innerHTML = CFG.scriptUrl ? '📨 Envoyer le bon de commande' : '📨 Envoyer le bon (PDF)';
+}
+$('#btnPanier').addEventListener('click', () => { rendrePanier(); ouvrir('#shPanier'); });
+$('#panierBody').addEventListener('click', e => {
+  const ln = e.target.closest('.ln'); if (!ln) return; const id = ln.dataset.id;
+  if (e.target.closest('.plus')) { plus(id); rendrePanier(); }
+  else if (e.target.closest('.moins')) { moins(id); rendrePanier(); }
+});
+$('#panierBody').addEventListener('change', e => { if (e.target.matches('.qty input')) { setQ(e.target.closest('.ln').dataset.id, e.target.value); rendrePanier(); } });
+$('#btnVider').addEventListener('click', () => { if (!Object.keys(S.panier).length) return; if (confirm('Vider toute la commande ?')) { S.panier = {}; S.remarque = ''; sauver(); rendrePanier(); rendre(); } });
+$('#btnCopier').addEventListener('click', async () => {
+  const c = construireCommande(); if (!c) return;
+  try { await navigator.clipboard.writeText(texteCommande(c)); toast('Commande copiée ✔'); } catch (e) { prompt('Copie impossible automatiquement, sélectionne le texte :', texteCommande(c)); }
+});
+$('#btnApercu').addEventListener('click', () => { const c = construireCommande(); if (c) voirPdf(c); });
+$('#btnEnvoyer').addEventListener('click', () => envoyer());
+
+function numero(p, d) { d = new Date(d); return 'CS-' + String(d.getFullYear()).slice(2) + pad(d.getMonth() + 1) + pad(d.getDate()) + '-' + pad(d.getHours()) + pad(d.getMinutes()) + pad(d.getSeconds()) + '-' + initiales(p ? p.nom : '?'); }
+function construireCommande() {
+  const L = lignesPanier(); if (!L.length) { toast('La commande est vide'); return null; }
+  const p = moi(); const d = Date.now();
+  return { num: numero(p, d), date: d, qui: p ? p.nom : '?', mail: p ? p.mail : '', remarque: (S.remarque || '').trim(), lignes: L, total: Math.round(totalPanier().t * 100) / 100, maj: CAT.maj };
+}
+function texteCommande(c) {
+  let t = 'COMMANDE STOCK SINEO — ' + c.num + '\n' + dateFr(c.date, 1) + ' — ' + c.qui + '\n' + (c.remarque ? 'Remarque : ' + c.remarque + '\n' : '') + '\n';
+  parFournisseur(c.lignes).forEach(g => { t += '■ ' + g.four.toUpperCase() + ' (' + eur(g.t) + ')\n'; g.lignes.forEach(l => { t += '  ' + l.q + ' × ' + l.u + ' — ' + (l.code ? l.code + ' ' : '') + l.des + (l.ref ? ' (réf. ' + l.ref + ')' : '') + '\n'; }); t += '\n'; });
+  return t + 'Total estimé HT : ' + eur(c.total) + '\n';
+}
+function htmlCommande(c) {
+  let h = '<div style="font-family:Arial,sans-serif;color:#1b2430"><div style="background:#154f8a;color:#fff;padding:12px 16px;border-bottom:4px solid #c8293e"><b style="font-size:17px">Commande stock Sineo</b><br><span style="font-size:13px">' + esc(c.num) + ' · ' + dateFr(c.date, 1) + ' · ' + esc(c.qui) + '</span></div>';
+  if (c.remarque) h += '<p style="background:#fff4dc;padding:8px 12px"><b>Remarque :</b> ' + esc(c.remarque) + '</p>';
+  parFournisseur(c.lignes).forEach(g => {
+    const col = FOUR[g.four] || '#9aa3ad';
+    h += '<h3 style="margin:16px 0 4px;color:' + col + ';border-left:5px solid ' + col + ';padding-left:8px">' + esc(g.four) + ' <span style="font-weight:normal;color:#6b7683;font-size:13px">— ' + eur(g.t) + ' HT</span></h3><table style="border-collapse:collapse;width:100%;font-size:13px">';
+    h += '<tr style="background:#eef2f7;text-align:left"><th style="padding:4px 6px">Code</th><th style="padding:4px 6px">Désignation</th><th style="padding:4px 6px">Réf.</th><th style="padding:4px 6px;text-align:right">Qté</th><th style="padding:4px 6px">Unité</th></tr>';
+    g.lignes.forEach(l => h += '<tr style="border-bottom:1px solid #e3e8ee"><td style="padding:4px 6px"><b>' + esc(l.code) + '</b></td><td style="padding:4px 6px">' + esc(l.des) + '</td><td style="padding:4px 6px">' + esc(l.ref) + '</td><td style="padding:4px 6px;text-align:right"><b>' + l.q + '</b></td><td style="padding:4px 6px">' + esc(l.u) + '</td></tr>');
+    h += '</table>';
+  });
+  return h + '<p style="font-size:15px"><b>Total estimé HT : ' + eur(c.total) + '</b></p><p style="color:#6b7683;font-size:12px">Bon PDF en pièce jointe, trié par fournisseur. Prix indicatifs de la fiche du ' + esc(c.maj) + '.</p></div>';
+}
+
+/* ---------- Envoi ---------- */
+function nomPdf(c) { return 'Commande stock ' + c.num + '.pdf'; }
+function busy(t) { $('#busyTxt').textContent = t || ''; $('#busy').classList.toggle('on', !!t); }
+
+async function envoyer() {
+  const p = moi(); if (!p) { ouvrirMoi(); return; }
+  const c = construireCommande(); if (!c) return;
+  const pdf = genererPdf(c);
+  if (CFG.scriptUrl) {
+    busy('Envoi en cours…');
+    let ok = false;
+    try { ok = await posterScript(c, pdf); } catch (e) { ok = false; }
+    busy('');
+    enregistrer(c, ok ? 'envoye' : 'attente');
+    fini(c, ok ? 'envoye' : 'attente');
+  } else {
+    const file = new File([pdf], nomPdf(c), { type: 'application/pdf' });
+    if (navigator.canShare && navigator.canShare({ files: [file] })) {
+      try {
+        await navigator.share({ files: [file], title: 'Commande stock ' + c.num, text: 'Commande stock ' + c.num + ' — ' + c.qui + '\nÀ envoyer à : ' + c.mail });
+        enregistrer(c, 'partage'); fini(c, 'partage');
+      } catch (e) { if (e.name !== 'AbortError') { telecharger(pdf, nomPdf(c)); ouvrirMail(c); enregistrer(c, 'partage'); fini(c, 'partage'); } }
+    } else { telecharger(pdf, nomPdf(c)); ouvrirMail(c); enregistrer(c, 'partage'); fini(c, 'partage'); }
+  }
+}
+function u8b64(u8) { let s = ''; for (let i = 0; i < u8.length; i += 0x8000) s += String.fromCharCode.apply(null, u8.subarray(i, i + 0x8000)); return btoa(s); }
+async function posterScript(c, pdf) {
+  const corps = { action: 'envoyer', cle: CFG.cle, commande: c, a: c.mail, sujet: 'Commande stock ' + c.num + ' — ' + c.qui + ' — ' + eur(c.total) + ' HT', html: htmlCommande(c), texte: texteCommande(c), pdf: u8b64(pdf), nomPdf: nomPdf(c) };
+  const ctl = new AbortController(); const to = setTimeout(() => ctl.abort(), 30000);
+  const r = await fetch(CFG.scriptUrl, { method: 'POST', body: JSON.stringify(corps), headers: { 'Content-Type': 'text/plain;charset=utf-8' }, signal: ctl.signal });
+  clearTimeout(to);
+  const j = await r.json();
+  if (j && j.ok) { if (j.equipe) majEquipe(j.equipe); return true; }
+  throw new Error((j && j.erreur) || 'Réponse inattendue');
+}
+function enregistrer(c, statut) {
+  c.statut = statut; S.hist.unshift(c); S.hist = S.hist.slice(0, 60);
+  c.lignes.forEach(l => S.freq[l.id] = (S.freq[l.id] || 0) + 1);
+  S.panier = {}; S.remarque = ''; sauver(); majEntete();
+}
+function fini(c, statut) {
+  fermer('#shPanier'); V.vue = 'tout'; rendre();
+  const txt = statut === 'envoye' ? ['✓', '', 'Commande envoyée', 'Le bon PDF <b>' + esc(c.num) + '</b> est parti à <b>' + esc(c.mail) + '</b>.']
+    : statut === 'attente' ? ['⏳', 'w', 'Envoi en attente', 'Pas de réseau pour l\'instant : la commande <b>' + esc(c.num) + '</b> est gardée sur le téléphone. Elle partira toute seule dès que le réseau revient (ou depuis le menu ☰).']
+    : ['✓', '', 'Bon de commande prêt', 'Le PDF <b>' + esc(c.num) + '</b> a été transmis. Vérifie que le mail est bien parti à <b>' + esc(c.mail) + '</b>.'];
+  $('#finiBody').innerHTML = '<div class="done"><div class="ck ' + txt[1] + '">' + txt[0] + '</div><h2>' + txt[2] + '</h2><p>' + txt[3] + '</p><p class="small">' + c.lignes.length + ' article(s) · ' + eur(c.total) + ' HT</p></div>' +
+    '<button class="btn" id="finiOk">Nouvelle commande</button><div class="row"><button class="btn ghost small" id="finiPdf">📄 Revoir le PDF</button></div>';
+  ouvrir('#shFini');
+  $('#finiOk').onclick = () => { fermer('#shFini'); V.vue = 'tout'; rendre(); scrollTo(0, 0); };
+  $('#finiPdf').onclick = () => voirPdf(c);
+}
+function telecharger(u8, nom) {
+  const url = URL.createObjectURL(new Blob([u8], { type: 'application/pdf' }));
+  const a = document.createElement('a'); a.href = url; a.download = nom; document.body.appendChild(a); a.click(); a.remove();
+  setTimeout(() => URL.revokeObjectURL(url), 60000);
+}
+function ouvrirMail(c) {
+  const corps = texteCommande(c) + '\n(Joindre le PDF « ' + nomPdf(c) + ' » qui vient d\'être téléchargé.)';
+  location.href = 'mailto:' + encodeURIComponent(c.mail) + '?subject=' + encodeURIComponent('Commande stock ' + c.num) + '&body=' + encodeURIComponent(corps);
+}
+function voirPdf(c) {
+  const u8 = genererPdf(c), url = URL.createObjectURL(new Blob([u8], { type: 'application/pdf' }));
+  const w = window.open(url, '_blank'); if (!w) telecharger(u8, nomPdf(c));
+}
+
+/* Renvoi automatique des commandes en attente */
+let renvoiEnCours = false;
+async function renvoyerAttente(manuel) {
+  if (!CFG.scriptUrl || renvoiEnCours) return;
+  const att = S.hist.filter(c => c.statut === 'attente'); if (!att.length) return;
+  renvoiEnCours = true; let n = 0;
+  for (const c of att) { try { if (await posterScript(c, genererPdf(c))) { c.statut = 'envoye'; n++; sauver(); } } catch (e) { } }
+  renvoiEnCours = false; majEntete();
+  if (n) toast(n + ' commande(s) en attente envoyée(s) ✔'); else if (manuel) toast('Toujours pas de réseau');
+}
+window.addEventListener('online', () => renvoyerAttente());
+
+/* Données partagées de l'équipe (si le script est installé) */
+function majEquipe(e) { EQ = { art: e.art || {}, cmds: e.cmds || [], maj: Date.now() }; localStorage.setItem(LSEQ, JSON.stringify(EQ)); }
+async function chargerEquipe() {
+  if (!CFG.scriptUrl || !navigator.onLine) return;
+  try {
+    const r = await fetch(CFG.scriptUrl + '?action=equipe&cle=' + encodeURIComponent(CFG.cle));
+    const j = await r.json(); if (j && j.ok) { majEquipe(j.equipe); if (!document.querySelector('.sheet.on') && document.activeElement.tagName !== 'INPUT') rendre(); }
+  } catch (e) { }
+}
+
+/* ---------- Menu & historique ---------- */
+function statutTag(s) { return s === 'envoye' ? '<span class="tag ok">envoyée</span>' : s === 'attente' ? '<span class="tag wait">en attente</span>' : s === 'equipe' ? '<span class="tag eq">équipe</span>' : '<span class="tag part">PDF partagé</span>'; }
+function rendreMenu() {
+  const p = moi(), att = S.hist.filter(c => c.statut === 'attente').length;
+  let h = '<button class="list-item" id="mMoi"><span style="font-size:22px">👤</span><span class="i"><span class="t">' + (p ? esc(p.nom) : 'Choisir qui je suis') + '</span><div class="s">' + (p ? esc(p.mail) + ' · changer' : '') + '</div></span></button>';
+  if (att) h += '<button class="list-item" id="mRenvoi"><span style="font-size:22px">⏳</span><span class="i"><span class="t">Envoyer les ' + att + ' commande(s) en attente</span><div class="s">Elles partent aussi toutes seules quand le réseau revient</div></span></button>';
+  h += '<div class="h4">Mes commandes</div>';
+  h += S.hist.length ? S.hist.slice(0, 30).map((c, i) => '<button class="list-item" data-h="' + i + '"><span class="i"><span class="t">' + dateFr(c.date, 1) + '</span><div class="s">' + esc(c.num) + ' · ' + c.lignes.length + ' art. · ' + eur(c.total) + '</div></span>' + statutTag(c.statut) + '</button>').join('') : '<p class="small">Aucune commande passée depuis ce téléphone.</p>';
+  if (CFG.scriptUrl) {
+    const mesNums = new Set(S.hist.map(c => c.num)), autres = (EQ.cmds || []).filter(c => !mesNums.has(c.num));
+    h += '<div class="h4">Commandes de l\'équipe</div>' + (autres.length ? autres.slice(0, 20).map((c, i) => '<button class="list-item" data-e="' + i + '"><span class="i"><span class="t">' + dateFr(c.date, 1) + ' · ' + esc(c.qui) + '</span><div class="s">' + esc(c.num) + ' · ' + (c.lignes || []).length + ' art. · ' + eur(c.total) + '</div></span>' + statutTag('equipe') + '</button>').join('') : '<p class="small">Rien pour l\'instant.</p>');
+  }
+  h += '<div class="h4">Infos</div><div class="card small">' +
+    '📦 Catalogue : fiche du <b>' + esc(CAT.maj) + '</b> · ' + CAT.articles.length + ' articles<br>' +
+    (CFG.scriptUrl ? '✅ Envoi automatique du mail activé' : '📤 Envoi par le menu de partage du téléphone (envoi automatique pas encore branché)') + '<br><br>' +
+    '<b>Installer sur l\'écran d\'accueil</b><br>iPhone : dans Safari, bouton Partager ⬆️ puis « Sur l\'écran d\'accueil ».<br>Android : dans Chrome, menu ⋮ puis « Ajouter à l\'écran d\'accueil ».</div>';
+  $('#menuBody').innerHTML = h;
+  $('#mMoi').onclick = () => { fermer('#shMenu'); ouvrirMoi(); };
+  const r = $('#mRenvoi'); if (r) r.onclick = async () => { busy('Envoi en cours…'); await renvoyerAttente(true); busy(''); rendreMenu(); };
+  $('#menuBody').querySelectorAll('[data-h]').forEach(b => b.onclick = () => detail(S.hist[+b.dataset.h], true));
+  const autres = (EQ.cmds || []).filter(c => !new Set(S.hist.map(x => x.num)).has(c.num));
+  $('#menuBody').querySelectorAll('[data-e]').forEach(b => b.onclick = () => detail(autres[+b.dataset.e], false));
+}
+$('#btnMenu').addEventListener('click', () => { rendreMenu(); ouvrir('#shMenu'); chargerEquipe().then(() => { if ($('#shMenu').classList.contains('on')) rendreMenu(); }); });
+
+function detail(c, mienne) {
+  c.lignes = c.lignes || [];
+  $('#cmdTitre').textContent = c.num;
+  let h = '<div class="card meta"><div><label>Date</label><b>' + dateFr(c.date, 1) + '</b></div><div><label>Par</label><b>' + esc(c.qui) + '</b></div><div><label>Statut</label>' + statutTag(mienne ? c.statut : 'equipe') + '</div><div><label>Total estimé</label><b>' + eur(c.total) + '</b></div>' + (c.remarque ? '<div style="grid-column:1/3"><label>Remarque</label>' + esc(c.remarque) + '</div>' : '') + '</div>';
+  parFournisseur(c.lignes).forEach(g => {
+    const col = FOUR[g.four] || '#9aa3ad';
+    h += '<div class="grp"><div class="gh" style="background:' + col + '14;border-left:5px solid ' + col + '"><span style="color:' + col + '">' + esc(g.four) + '</span><span class="s">' + eur(g.t) + '</span></div>' + g.lignes.map(l => '<div class="ln"><div class="i"><div class="d">' + (l.code ? '<span class="code">' + esc(l.code) + '</span> ' : '') + esc(l.des) + '</div><div class="m">' + esc(l.u) + '</div></div><b style="font-size:17px;padding-right:6px">' + l.q + '</b></div>').join('') + '</div>';
+  });
+  $('#cmdBody').innerHTML = h;
+  $('#cmdPied').innerHTML = '<button class="btn" id="dRecmd">🔁 Recommander la même chose</button><div class="row"><button class="btn ghost small" id="dPdf">📄 PDF</button>' + (mienne && c.statut !== 'envoye' && CFG.scriptUrl ? '<button class="btn ghost small" id="dEnv">📨 Envoyer</button>' : '') + (mienne && !CFG.scriptUrl ? '<button class="btn ghost small" id="dPart">📤 Partager</button>' : '') + '</div>';
+  ouvrir('#shCmd');
+  $('#dPdf').onclick = () => voirPdf(c);
+  $('#dRecmd').onclick = () => {
+    let n = 0; c.lignes.forEach(l => { if (ART[l.id]) { S.panier[l.id] = (S.panier[l.id] || 0) + l.q; n++; } });
+    sauver(); fermer('#shCmd'); fermer('#shMenu'); V.vue = 'cmd'; rendre(); scrollTo(0, 0); toast(n + ' article(s) ajouté(s) à ta commande');
+  };
+  const de = $('#dEnv'); if (de) de.onclick = async () => { busy('Envoi en cours…'); let ok = false; try { ok = await posterScript(c, genererPdf(c)); } catch (e) { } busy(''); if (ok) { c.statut = 'envoye'; sauver(); toast('Commande envoyée ✔'); fermer('#shCmd'); rendreMenu(); majEntete(); } else toast('Envoi impossible pour l\'instant'); };
+  const dp = $('#dPart'); if (dp) dp.onclick = async () => { const f = new File([genererPdf(c)], nomPdf(c), { type: 'application/pdf' }); if (navigator.canShare && navigator.canShare({ files: [f] })) { try { await navigator.share({ files: [f], title: c.num }); } catch (e) { } } else { telecharger(genererPdf(c), nomPdf(c)); ouvrirMail(c); } };
+}
+
+/* =====================================================================
+   Générateur PDF (sans bibliothèque) — A4 portrait, Helvetica
+   ===================================================================== */
+const W_REG = [278,278,355,556,556,889,667,191,333,333,389,584,278,333,278,278,556,556,556,556,556,556,556,556,556,556,278,278,584,584,584,556,1015,667,667,722,722,667,611,778,722,278,500,667,556,833,722,778,667,778,722,667,611,722,667,944,667,667,611,278,278,278,469,556,333,556,556,500,556,556,278,556,556,222,222,500,222,833,556,556,556,556,333,500,278,556,500,722,500,500,500,334,260,334,584];
+const W_BOLD = [278,333,474,556,556,889,722,238,333,333,389,584,278,333,278,278,556,556,556,556,556,556,556,556,556,556,333,333,584,584,584,611,975,722,722,722,722,667,611,778,722,278,556,722,611,833,722,778,667,778,722,667,611,722,667,944,667,667,611,333,278,333,584,556,333,556,611,556,611,556,333,611,611,278,278,556,278,889,611,611,611,611,389,556,333,611,556,778,556,556,500,389,280,389,584];
+const WIN = { '€':0x80,'‚':0x82,'„':0x84,'…':0x85,'‰':0x89,'Œ':0x8C,'‘':0x91,'’':0x92,'“':0x93,'”':0x94,'•':0x95,'–':0x96,'—':0x97,'™':0x99,'œ':0x9C,'Ÿ':0x9F };
+const WSPE = { '€':556,'…':1000,'‘':222,'’':222,'“':333,'”':333,'•':350,'–':556,'—':1000,'«':556,'»':556,'·':278,'×':584,'²':333,'°':400,'Œ':1000,'œ':944,'\u00a0':278 };
+function cw(ch, bold) {
+  const c = ch.charCodeAt(0);
+  if (c >= 32 && c <= 126) return (bold ? W_BOLD : W_REG)[c - 32];
+  if (WSPE[ch]) return WSPE[ch];
+  const b = ch.normalize('NFD')[0]; const k = b.charCodeAt(0);
+  if (k >= 32 && k <= 126) return (bold ? W_BOLD : W_REG)[k - 32];
+  return 556;
+}
+function tw(s, size, bold) { let w = 0; for (const ch of String(s)) w += cw(ch, bold); return w * size / 1000; }
+function winAnsi(s) {
+  let o = ''; for (const ch of String(s).replace(/[\u202f\u2009]/g, ' ')) { const c = ch.charCodeAt(0); let b = c <= 255 ? c : WIN[ch]; if (b == null) b = 63; if (b === 40 || b === 41 || b === 92) o += '\\'; o += String.fromCharCode(b); } return o;
+}
+function couper(s, size, bold, max) { s = String(s || ''); if (tw(s, size, bold) <= max) return s; while (s.length > 1 && tw(s + '…', size, bold) > max) s = s.slice(0, -1); return s.trimEnd() + '…'; }
+function rgb(hex, mix) { const n = parseInt(hex.slice(1), 16); let r = (n >> 16) / 255, g = (n >> 8 & 255) / 255, b = (n & 255) / 255; if (mix) { r = r + (1 - r) * mix; g = g + (1 - g) * mix; b = b + (1 - b) * mix; } return [r, g, b].map(v => v.toFixed(3)).join(' '); }
+function jpegInfo(u8) { let i = 2; while (i < u8.length) { if (u8[i] !== 0xFF) { i++; continue; } const m = u8[i + 1], len = (u8[i + 2] << 8) + u8[i + 3]; if (m >= 0xC0 && m <= 0xC3) return { h: (u8[i + 5] << 8) + u8[i + 6], w: (u8[i + 7] << 8) + u8[i + 8] }; i += 2 + len; } return { w: 600, h: 236 }; }
+let LOGO_U8 = null;
+function logoU8() { if (!LOGO_U8) { const b = atob(window.LOGO_JPG); LOGO_U8 = new Uint8Array(b.length); for (let i = 0; i < b.length; i++) LOGO_U8[i] = b.charCodeAt(i); } return LOGO_U8; }
+
+function genererPdf(c) {
+  const PW = 595.28, PH = 841.89, M = 32, NAVY = '#154f8a', RED = '#c8293e', GRIS = '#6b7683';
+  const pages = []; let ops = [], y = 0;
+  const Y = v => (PH - v).toFixed(2);
+  const rect = (x, yy, w, h, col, mix) => ops.push(rgb(col, mix) + ' rg ' + x.toFixed(2) + ' ' + (PH - yy - h).toFixed(2) + ' ' + w.toFixed(2) + ' ' + h.toFixed(2) + ' re f');
+  const line = (x1, yy, x2, col, wdt) => ops.push(rgb(col) + ' RG ' + (wdt || .5) + ' w ' + x1.toFixed(2) + ' ' + Y(yy) + ' m ' + x2.toFixed(2) + ' ' + Y(yy) + ' l S');
+  const txt = (s, x, yy, size, opt) => {
+    opt = opt || {}; const bold = !!opt.b; let str = String(s == null ? '' : s);
+    if (opt.max) str = couper(str, size, bold, opt.max);
+    let xx = x; if (opt.r) xx = x - tw(str, size, bold); else if (opt.c) xx = x - tw(str, size, bold) / 2;
+    ops.push('BT ' + rgb(opt.col || '#1b2430') + ' rg /' + (bold ? 'F2' : 'F1') + ' ' + size + ' Tf ' + xx.toFixed(2) + ' ' + Y(yy) + ' Td (' + winAnsi(str) + ') Tj ET');
+  };
+  // colonnes
+  const C = [
+    { k: 'code', t: 'Code', w: 52 }, { k: 'des', t: 'Désignation', w: 168 }, { k: 'ref', t: 'Réf. fourn.', w: 76 }, { k: 'cpte', t: 'Cpte', w: 28 },
+    { k: 'q', t: 'Qté', w: 32, r: 1 }, { k: 'u', t: 'Unité', w: 66 }, { k: 'pu', t: 'P.U. HT', w: 45, r: 1 }, { k: 'tot', t: 'Total HT', w: 64, r: 1 }];
+  let x0 = M; C.forEach(col => { col.x = x0; x0 += col.w; });
+  const LARG = PW - 2 * M;
+  const logo = jpegInfo(logoU8()), LH = 44, LW = logo.w * LH / logo.h;
+
+  function nouvellePage(premiere) {
+    if (ops.length) pages.push(ops);
+    ops = [];
+    if (premiere) {
+      ops.push('q ' + LW.toFixed(2) + ' 0 0 ' + LH + ' ' + M + ' ' + (PH - 28 - LH).toFixed(2) + ' cm /Im1 Do Q');
+      txt('BON DE COMMANDE STOCK', PW - M, 44, 17, { b: 1, r: 1, col: NAVY });
+      txt('N° ' + c.num, PW - M, 60, 10.5, { b: 1, r: 1 });
+      txt('Document interne — à saisir dans le logiciel de commande', PW - M, 73, 8, { r: 1, col: GRIS });
+      rect(M, 84, LARG, 2.2, NAVY); rect(M, 84, 70, 2.2, RED);
+      const G = parFournisseur(c.lignes);
+      const info = [['Date', dateFr(c.date)], ['Commandé par', c.qui], ['Agence', CFG.agence.replace(/^Agence de /, '')], ['Fournisseurs', String(G.length)], ['Articles', String(c.lignes.length)]];
+      const bw = LARG / info.length;
+      info.forEach((it, i) => { rect(M + i * bw + (i ? 3 : 0), 94, bw - 3, 34, NAVY, .93); txt(it[0].toUpperCase(), M + i * bw + 9, 106, 7, { col: GRIS, b: 1 }); txt(it[1], M + i * bw + 9, 121, 10.5, { b: 1, max: bw - 16 }); });
+      y = 138;
+      if (c.remarque) { rect(M, y, LARG, 22, '#e5a11b', .85); txt('Remarque : ', M + 8, y + 14.5, 9, { b: 1 }); txt(c.remarque, M + 8 + tw('Remarque : ', 9, 1), y + 14.5, 9, { max: LARG - 70 }); y += 28; }
+      y += 6;
+    } else {
+      txt('Bon de commande stock — N° ' + c.num + ' (suite)', M, 40, 9, { b: 1, col: NAVY });
+      rect(M, 46, LARG, 1.2, NAVY);
+      y = 58;
+    }
+  }
+  function entete(four) {
+    rect(M, y, LARG, 15, '#eef2f7');
+    C.forEach(col => txt(col.t, col.r ? col.x + col.w - 4 : col.x + 4, y + 10.5, 7.5, { b: 1, col: GRIS, r: col.r }));
+    y += 15;
+  }
+  function place(h) { if (y + h > PH - 46) { nouvellePage(false); return true; } return false; }
+
+  nouvellePage(true);
+  parFournisseur(c.lignes).forEach(g => {
+    const col = FOUR[g.four] || '#9aa3ad';
+    place(26 + 15 + 17);
+    rect(M, y, LARG, 22, col, .88); rect(M, y, 5, 22, col);
+    txt(g.four.toUpperCase(), M + 12, y + 15, 11, { b: 1, col });
+    txt(g.lignes.length + ' article' + (g.lignes.length > 1 ? 's' : '') + '   ·   sous-total ' + eur(g.t) + ' HT', PW - M - 8, y + 15, 9, { b: 1, r: 1, col: '#1b2430' });
+    y += 24; entete();
+    g.lignes.forEach((l, i) => {
+      if (place(17)) { txt(g.four.toUpperCase() + ' (suite)', M + 4, y + 9, 9, { b: 1, col }); y += 13; entete(); }
+      if (i % 2) rect(M, y, LARG, 17, '#f6f8fb');
+      const v = { code: l.code || '—', des: l.des, ref: l.ref || '—', cpte: l.cpte || '', q: String(l.q), u: l.u, pu: l.pu == null ? 'à confirmer' : eur(l.pu), tot: l.pu == null ? '—' : eur(l.pu * l.q) };
+      C.forEach(cc => {
+        const bold = cc.k === 'code' || cc.k === 'q' || cc.k === 'tot';
+        const size = cc.k === 'q' ? 10.5 : cc.k === 'des' ? 8.6 : 8;
+        txt(v[cc.k], cc.r ? cc.x + cc.w - 4 : cc.x + 4, y + 11.6, size, { b: bold, r: cc.r, max: cc.w - 7, col: cc.k === 'code' ? NAVY : cc.k === 'ref' || cc.k === 'cpte' ? GRIS : '#1b2430' });
+      });
+      line(M, y + 17, PW - M, '#e3e8ee', .4);
+      y += 17;
+    });
+    y += 12;
+  });
+  place(60);
+  rect(PW - M - 230, y, 230, 30, NAVY);
+  txt('TOTAL ESTIMÉ HT', PW - M - 220, y + 19, 9.5, { b: 1, col: '#ffffff' });
+  txt(eur(c.total), PW - M - 10, y + 20, 14, { b: 1, r: 1, col: '#ffffff' });
+  rect(PW - M - 230, y + 30, 230, 2.5, RED);
+  txt('Prix indicatifs de la fiche stock du ' + c.maj + ' — le tarif fournisseur fait foi.', M, y + 19, 7.5, { col: GRIS, max: LARG - 250 });
+  pages.push(ops);
+
+  // pied de page
+  const n = pages.length;
+  pages.forEach((p, i) => {
+    ops = p;
+    line(M, PH - 30, PW - M, '#c9d6e4', .5);
+    txt('Sineo Messent · Commande stock · ' + c.num + ' · ' + c.qui, M, PH - 19, 7.5, { col: GRIS });
+    txt('Page ' + (i + 1) + ' / ' + n, PW - M, PH - 19, 7.5, { r: 1, col: GRIS });
+  });
+
+  // assemblage
+  const enc = new TextEncoder(), parts = [], offs = []; let len = 0;
+  const bin = s => { const u = new Uint8Array(s.length); for (let i = 0; i < s.length; i++) u[i] = s.charCodeAt(i) & 255; return u; };
+  const add = u => { parts.push(u); len += u.length; };
+  const obj = (num, body) => { offs[num] = len; add(bin(num + ' 0 obj\n')); if (typeof body === 'string') add(bin(body)); else body.forEach(add); add(bin('\nendobj\n')); };
+  add(bin('%PDF-1.4\n%\xE2\xE3\xCF\xD3\n'));
+  const nP = pages.length, firstPage = 6, kids = [];
+  for (let i = 0; i < nP; i++) kids.push((firstPage + i * 2) + ' 0 R');
+  obj(1, '<< /Type /Catalog /Pages 2 0 R >>');
+  obj(2, '<< /Type /Pages /Kids [' + kids.join(' ') + '] /Count ' + nP + ' >>');
+  obj(3, '<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>');
+  obj(4, '<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold /Encoding /WinAnsiEncoding >>');
+  const L8 = logoU8();
+  obj(5, [bin('<< /Type /XObject /Subtype /Image /Width ' + logo.w + ' /Height ' + logo.h + ' /ColorSpace /DeviceRGB /BitsPerComponent 8 /Filter /DCTDecode /Length ' + L8.length + ' >>\nstream\n'), L8, bin('\nendstream')]);
+  pages.forEach((p, i) => {
+    const pn = firstPage + i * 2, cn = pn + 1, s = bin(p.join('\n'));
+    obj(pn, '<< /Type /Page /Parent 2 0 R /MediaBox [0 0 ' + PW + ' ' + PH + '] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> /XObject << /Im1 5 0 R >> >> /Contents ' + cn + ' 0 R >>');
+    obj(cn, [bin('<< /Length ' + s.length + ' >>\nstream\n'), s, bin('\nendstream')]);
+  });
+  const nObj = firstPage + nP * 2, xref = len;
+  let x = 'xref\n0 ' + nObj + '\n0000000000 65535 f \n';
+  for (let i = 1; i < nObj; i++) x += String(offs[i]).padStart(10, '0') + ' 00000 n \n';
+  x += 'trailer\n<< /Size ' + nObj + ' /Root 1 0 R /Info << /Title (' + winAnsi('Commande stock ' + c.num) + ') /Producer (Commande stock Sineo) >> >>\nstartxref\n' + xref + '\n%%EOF';
+  add(bin(x));
+  const out = new Uint8Array(len); let o = 0; parts.forEach(u => { out.set(u, o); o += u.length; });
+  return out;
+}
+
+/* ---------- Démarrage ---------- */
+$('#logo').src = 'data:image/jpeg;base64,' + window.LOGO_JPG;
+rendre();
+if (!S.moi) ouvrirMoi();
+renvoyerAttente(); chargerEquipe();
+document.addEventListener('visibilitychange', () => { if (!document.hidden) { renvoyerAttente(); chargerEquipe(); } });
+if ('serviceWorker' in navigator && location.protocol.startsWith('http')) {
+  navigator.serviceWorker.register('sw.js').catch(() => { });
+}
+window.__app = { S, genererPdf, construireCommande, setQ };
+</script>
+</body>
+</html>
