@@ -227,6 +227,17 @@ const norm = s => String(s || '').normalize('NFD').replace(/[\u0300-\u036f]/g, '
 
 let S = charger();
 let EQ = JSON.parse(localStorage.getItem(LSEQ) || '{"art":{},"cmds":[]}');
+/* Les codes articles ont changé avec la fiche du 22/12/2026 : on reporte l'ancien code sur le nouveau
+   (commande en cours, articles fréquents, historique du téléphone et de l'équipe). */
+const NOUV = CAT.anciens || {};
+const nouvId = id => NOUV[id] || id;
+function reporterCles(o, fusion) { Object.keys(o || {}).forEach(k => { const n = nouvId(k); if (n !== k) { o[n] = n in o ? fusion(o[n], o[k]) : o[k]; delete o[k]; } }); return o; }
+function reporterCmds(cmds) { (cmds || []).forEach(c => (c.lignes || []).forEach(l => { l.id = nouvId(l.id); })); }
+function reporterEquipe(e) {
+  reporterCles(e.art, (a, b) => { const r = Object.assign({}, a.d >= b.d ? a : b); r.n = a.n + b.n; return r; });
+  reporterCmds(e.cmds); return e;
+}
+reporterCles(S.panier, (a, b) => a + b); reporterCles(S.freq, (a, b) => a + b); reporterCmds(S.hist); reporterEquipe(EQ); sauver();
 const V = { cat: 'stock', vue: 'tout', four: '', q: '' };
 
 function charger() {
@@ -301,7 +312,7 @@ function rendre() {
   // catalogues
   $('#seg').innerHTML = CAT.catalogues.map(c => '<button data-cat="' + c.id + '" class="' + (V.cat === c.id && !V.q && V.vue !== 'cmd' ? 'on' : '') + '">' + esc(c.nom) + '</button>').join('');
   // puces
-  const nbCmd = Object.keys(S.panier).length, cat = CAT.catalogues.find(c => c.id === V.cat);
+  const nbCmd = Object.keys(S.panier).filter(id => ART[id]).length, cat = CAT.catalogues.find(c => c.id === V.cat);
   let h = '<button class="chip' + (V.vue === 'tout' ? ' on' : '') + '" data-vue="tout">Tout</button>' +
     '<button class="chip' + (V.vue === 'cmd' ? ' on' : '') + '" data-vue="cmd">🛒 Ma commande' + (nbCmd ? ' <b>' + nbCmd + '</b>' : '') + '</button>' +
     '<button class="chip' + (V.vue === 'freq' ? ' on' : '') + '" data-vue="freq">⭐ Fréquents</button>';
@@ -344,7 +355,7 @@ function majArticle(id) {
     inp.classList.toggle('on', !!q);
     el.querySelector('.moins').disabled = !q;
   });
-  const nb = Object.keys(S.panier).length, b = document.querySelector('[data-vue="cmd"]');
+  const nb = Object.keys(S.panier).filter(id => ART[id]).length, b = document.querySelector('[data-vue="cmd"]');
   if (b) b.innerHTML = '🛒 Ma commande' + (nb ? ' <b>' + nb + '</b>' : '');
 }
 
@@ -545,7 +556,7 @@ async function renvoyerAttente(manuel) {
 window.addEventListener('online', () => renvoyerAttente());
 
 /* Données partagées de l'équipe (si le script est installé) */
-function majEquipe(e) { EQ = { art: e.art || {}, cmds: e.cmds || [], maj: Date.now() }; localStorage.setItem(LSEQ, JSON.stringify(EQ)); }
+function majEquipe(e) { EQ = { art: e.art || {}, cmds: e.cmds || [], maj: Date.now() }; reporterEquipe(EQ); localStorage.setItem(LSEQ, JSON.stringify(EQ)); }
 async function chargerEquipe() {
   if (!CFG.scriptUrl || !navigator.onLine) return;
   try {

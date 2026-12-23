@@ -1,7 +1,7 @@
-/* Généré par generer_catalogue.py le 18/12/2026 16:45 — ne pas modifier à la main */
+/* Généré par generer_catalogue.py le 23/12/2026 15:53 — ne pas modifier à la main */
 window.CATALOGUE = {
-"maj": "17/12/2026",
-"genere": "18/12/2026 16:45",
+"maj": "22/12/2026",
+"genere": "23/12/2026 15:53",
 "catalogues": [
 {
 "id": "stock",
@@ -21,7 +21,7 @@ window.CATALOGUE = {
 },
 {
 "num": "04",
-"nom": "Moulures, plinthes & seuils"
+"nom": "Moulures"
 },
 {
 "num": "05",
@@ -84,6 +84,10 @@ window.CATALOGUE = {
 {
 "num": "08",
 "nom": "Sols"
+},
+{
+"num": "09",
+"nom": "Plinthes et seuils"
 }
 ]
 }
@@ -106,10 +110,6 @@ window.CATALOGUE = {
 "couleur": "#4a5560"
 },
 {
-"nom": "Leroy Merlin",
-"couleur": "#16a3a3"
-},
-{
 "nom": "Point P",
 "couleur": "#d23a3a"
 },
@@ -120,16 +120,12 @@ window.CATALOGUE = {
 {
 "nom": "Tollens",
 "couleur": "#8a5a2b"
-},
-{
-"nom": "À définir",
-"couleur": "#9aa3ad"
 }
 ],
 "articles": [
 {
-"id": "aps002",
-"code": "aps002",
+"id": "as001",
+"code": "as001",
 "des": "Néomat isol",
 "ref": "30B3NBC15L",
 "cpte": "5180",
@@ -143,8 +139,8 @@ window.CATALOGUE = {
 "cat": "stock"
 },
 {
-"id": "aps003",
-"code": "aps003",
+"id": "as002",
+"code": "as002",
 "des": "Pantex mat",
 "ref": "30B6NBC15L",
 "cpte": "5180",
@@ -158,8 +154,8 @@ window.CATALOGUE = {
 "cat": "stock"
 },
 {
-"id": "app006",
-"code": "app006",
+"id": "as003",
+"code": "as003",
 "des": "Enduit reboucheur 12kg",
 "ref": "ENDUITREBOU",
 "cpte": "5180",
@@ -173,8 +169,8 @@ window.CATALOGUE = {
 "cat": "stock"
 },
 {
-"id": "app010",
-"code": "app010",
+"id": "as004",
+"code": "as004",
 "des": "Enduit cellulosique 10kg",
 "ref": "CEL10",
 "cpte": "5180",
@@ -188,8 +184,8 @@ window.CATALOGUE = {
 "cat": "stock"
 },
 {
-"id": "ap109",
-"code": "ap109",
+"id": "as005",
+"code": "as005",
 "des": "Enduit en pâte 25kg - Agir 2 en 1",
 "ref": "ENDUIT2EN125",
 "cpte": "5180",
@@ -203,8 +199,8 @@ window.CATALOGUE = {
 "cat": "stock"
 },
 {
-"id": "MAP25",
-"code": "MAP25",
+"id": "as011",
+"code": "as011",
 "des": "MAP",
 "ref": "268817",
 "cpte": "5180",
@@ -218,8 +214,8 @@ window.CATALOGUE = {
 "cat": "stock"
 },
 {
-"id": "ap093",
-"code": "ap093",
+"id": "as006",
+"code": "as006",
 "des": "Toile de verre maille prépeinte Harmony 229",
 "ref": "VITRULAN 100885",
 "cpte": "5180",
@@ -233,8 +229,8 @@ window.CATALOGUE = {
 "cat": "stock"
 },
 {
-"id": "app023",
-"code": "app023",
+"id": "as007",
+"code": "as007",
 "des": "Toile de verre maille plafond mono",
 "ref": "VITRULAN 100927",
 "cpte": "5180",
@@ -248,8 +244,8 @@ window.CATALOGUE = {
 "cat": "stock"
 },
 {
-"id": "TVVC",
-"code": "TVVC",
+"id": "as008",
+"code": "as008",
 "des": "Toile de verre voile cellulose",
 "ref": "VITRULAN 102652",
 "cpte": "5180",
@@ -263,8 +259,8 @@ window.CATALOGUE = {
 "cat": "stock"
 },
 {
-"id": "TVJAC",
-"code": "TVJAC",
+"id": "as009",
+"code": "as009",
 "des": "Toile de verre jacquard",
 "ref": "VITRULAN 100919PG",
 "cpte": "5180",
@@ -278,8 +274,8 @@ window.CATALOGUE = {
 "cat": "stock"
 },
 {
-"id": "BR30",
-"code": "BR30",
+"id": "sc001",
+"code": "sc001",
 "des": "Brosse radiateur 30mm",
 "ref": "947530",
 "cpte": "111",
@@ -293,8 +289,8 @@ window.CATALOGUE = {
 "cat": "stock"
 },
 {
-"id": "BR40",
-"code": "BR40",
+"id": "sc002",
+"code": "sc002",
 "des": "Brosse radiateur 40mm",
 "ref": "947540",
 "cpte": "111",
@@ -308,8 +304,8 @@ window.CATALOGUE = {
 "cat": "stock"
 },
 {
-"id": "BRCH2",
-"code": "BRCH2",
+"id": "sc003",
+"code": "sc003",
 "des": "Brosse à réchampir taille 2",
 "ref": "170029",
 "cpte": "111",
@@ -323,8 +319,8 @@ window.CATALOGUE = {
 "cat": "stock"
 },
 {
-"id": "BRCH4",
-"code": "BRCH4",
+"id": "sc004",
+"code": "sc004",
 "des": "Brosse à réchampir taille 4",
 "ref": "170049",
 "cpte": "111",
@@ -338,8 +334,8 @@ window.CATALOGUE = {
 "cat": "stock"
 },
 {
-"id": "MC180",
-"code": "MC180",
+"id": "sc005",
+"code": "sc005",
 "des": "Monture clip 180mm",
 "ref": "1993180",
 "cpte": "111",
@@ -353,8 +349,8 @@ window.CATALOGUE = {
 "cat": "stock"
 },
 {
-"id": "MC80",
-"code": "MC80",
+"id": "sc006",
+"code": "sc006",
 "des": "Monture clip 80mm",
 "ref": "1992029",
 "cpte": "111",
@@ -368,8 +364,8 @@ window.CATALOGUE = {
 "cat": "stock"
 },
 {
-"id": "RL18012",
-"code": "RL18012",
+"id": "sc007",
+"code": "sc007",
 "des": "Rouleau 180mm - 12mm",
 "ref": "866180",
 "cpte": "111",
@@ -383,8 +379,8 @@ window.CATALOGUE = {
 "cat": "stock"
 },
 {
-"id": "RL18018",
-"code": "RL18018",
+"id": "sc008",
+"code": "sc008",
 "des": "Rouleau 180mm - 18mm",
 "ref": "973580",
 "cpte": "111",
@@ -398,53 +394,8 @@ window.CATALOGUE = {
 "cat": "stock"
 },
 {
-"id": "RL11012",
-"code": "RL11012",
-"des": "Rouleau 110mm - 12mm",
-"ref": "4991510",
-"cpte": "111",
-"cond": "1 u.",
-"four": "Bouchard",
-"fam": "02",
-"u": "1 u.",
-"pu": 0.53,
-"det": "",
-"mult": 10,
-"cat": "stock"
-},
-{
-"id": "CT7",
-"code": "CT7",
-"des": "Camion tullier 7 L + recharge",
-"ref": "2685000",
-"cpte": "111",
-"cond": "Lot camion + recharge",
-"four": "Bouchard",
-"fam": "02",
-"u": "Lot camion + recharge",
-"pu": 17.27,
-"det": "",
-"mult": 1,
-"cat": "stock"
-},
-{
-"id": "CT7R",
-"code": "CT7R",
-"des": "Recharge camion tullier 7 L X5",
-"ref": "2684000",
-"cpte": "111",
-"cond": "Lot 5 recharges",
-"four": "Bouchard",
-"fam": "02",
-"u": "Lot 5 recharges",
-"pu": 12.41,
-"det": "",
-"mult": 1,
-"cat": "stock"
-},
-{
-"id": "LSO",
-"code": "LSO",
+"id": "sc039",
+"code": "sc039",
 "des": "Lame de scie oscillante bois",
 "ref": "356949",
 "cpte": "111",
@@ -458,8 +409,8 @@ window.CATALOGUE = {
 "cat": "stock"
 },
 {
-"id": "LSSI",
-"code": "LSSI",
+"id": "sc040",
+"code": "sc040",
 "des": "Lame de scie sauteuse inversée",
 "ref": "356775",
 "cpte": "111",
@@ -473,8 +424,8 @@ window.CATALOGUE = {
 "cat": "stock"
 },
 {
-"id": "LSSF",
-"code": "LSSF",
+"id": "sc041",
+"code": "sc041",
 "des": "Lame de scie sauteuse finition",
 "ref": "356767",
 "cpte": "111",
@@ -488,8 +439,8 @@ window.CATALOGUE = {
 "cat": "stock"
 },
 {
-"id": "MOUD2",
-"code": "MOUD2",
+"id": "sc050",
+"code": "sc050",
 "des": "Moulure plafond Nomstyl D en 2 ml",
 "ref": "254006",
 "cpte": "111",
@@ -503,323 +454,8 @@ window.CATALOGUE = {
 "cat": "stock"
 },
 {
-"id": "PL10D",
-"code": "PL10D",
-"des": "Plinthes prépeinte 10cm - bord droit",
-"ref": "453472",
-"cpte": "111",
-"cond": "Barre 2,23 m",
-"four": "Grassin",
-"fam": "04",
-"u": "Barre 2,23 m",
-"pu": 4.94,
-"det": "",
-"mult": 1,
-"cat": "stock"
-},
-{
-"id": "PL10R",
-"code": "PL10R",
-"des": "Plinthes prépeinte 10cm - bord rond",
-"ref": "453473",
-"cpte": "111",
-"cond": "Barre 2,23 m",
-"four": "Grassin",
-"fam": "04",
-"u": "Barre 2,23 m",
-"pu": 4.94,
-"det": "",
-"mult": 1,
-"cat": "stock"
-},
-{
-"id": "PL8D",
-"code": "PL8D",
-"des": "Plinthes prépeinte 8cm - bord droit",
-"ref": "453470",
-"cpte": "111",
-"cond": "Barre 2,23 m",
-"four": "Grassin",
-"fam": "04",
-"u": "Barre 2,23 m",
-"pu": 4.37,
-"det": "",
-"mult": 1,
-"cat": "stock"
-},
-{
-"id": "PL8R",
-"code": "PL8R",
-"des": "Plinthes prépeinte 8cm - bord rond",
-"ref": "453471",
-"cpte": "111",
-"cond": "Barre 2,23 m",
-"four": "Grassin",
-"fam": "04",
-"u": "Barre 2,23 m",
-"pu": 4.37,
-"det": "",
-"mult": 1,
-"cat": "stock"
-},
-{
-"id": "CPL",
-"code": "CPL",
-"des": "Contre plinthes prépeinte",
-"ref": "265434",
-"cpte": "111",
-"cond": "Barre 2,40 m",
-"four": "Grassin",
-"fam": "04",
-"u": "Barre 2,40 m",
-"pu": 3.5,
-"det": "",
-"mult": 1,
-"cat": "stock"
-},
-{
-"id": "SPA09",
-"code": "SPA09",
-"des": "Seuil plat percé ALU 40mm 0,90ml",
-"ref": "214631",
-"cpte": "111",
-"cond": "1 u.",
-"four": "Grassin",
-"fam": "04",
-"u": "1 u.",
-"pu": 8.33,
-"det": "",
-"mult": 1,
-"cat": "stock"
-},
-{
-"id": "SPA27",
-"code": "SPA27",
-"des": "Seuil plat percé ALU 40mm 2,70ml",
-"ref": "214633",
-"cpte": "111",
-"cond": "1 u.",
-"four": "Grassin",
-"fam": "04",
-"u": "1 u.",
-"pu": 24.48,
-"det": "",
-"mult": 1,
-"cat": "stock"
-},
-{
-"id": "SPT09",
-"code": "SPT09",
-"des": "Seuil plat percé titane 40mm 0,90ml",
-"ref": "214632",
-"cpte": "111",
-"cond": "1 u.",
-"four": "Grassin",
-"fam": "04",
-"u": "1 u.",
-"pu": 10.25,
-"det": "",
-"mult": 1,
-"cat": "stock"
-},
-{
-"id": "SPT27",
-"code": "SPT27",
-"des": "Seuil plat percé titane 40mm 2,70 ml",
-"ref": "214634",
-"cpte": "111",
-"cond": "1 u.",
-"four": "Grassin",
-"fam": "04",
-"u": "1 u.",
-"pu": 28.87,
-"det": "",
-"mult": 1,
-"cat": "stock"
-},
-{
-"id": "SEA09",
-"code": "SEA09",
-"des": "Seuil extra plat adhésif ALU 40mm 0,90ml",
-"ref": "420988",
-"cpte": "111",
-"cond": "1 u.",
-"four": "Grassin",
-"fam": "04",
-"u": "1 u.",
-"pu": 9.36,
-"det": "",
-"mult": 1,
-"cat": "stock"
-},
-{
-"id": "SEA27",
-"code": "SEA27",
-"des": "Seuil extra plat adhésif ALU 40mm 2,70ml",
-"ref": "214597",
-"cpte": "111",
-"cond": "1 u.",
-"four": "Grassin",
-"fam": "04",
-"u": "1 u.",
-"pu": 26.18,
-"det": "",
-"mult": 1,
-"cat": "stock"
-},
-{
-"id": "SET09",
-"code": "SET09",
-"des": "Seuil extra plat adhésif titane 40mm 0,90ml",
-"ref": "435956",
-"cpte": "111",
-"cond": "1 u.",
-"four": "Grassin",
-"fam": "04",
-"u": "1 u.",
-"pu": 11.01,
-"det": "",
-"mult": 1,
-"cat": "stock"
-},
-{
-"id": "SET27",
-"code": "SET27",
-"des": "Seuil extra plat adhésif titane 40mm 2,70ml",
-"ref": "214598",
-"cpte": "111",
-"cond": "1 u.",
-"four": "Grassin",
-"fam": "04",
-"u": "1 u.",
-"pu": 35.44,
-"det": "",
-"mult": 1,
-"cat": "stock"
-},
-{
-"id": "SMPA09",
-"code": "SMPA09",
-"des": "Seuil multi-niveau percé ALU 40mm 0,90ml",
-"ref": "214624",
-"cpte": "111",
-"cond": "1 u.",
-"four": "Grassin",
-"fam": "04",
-"u": "1 u.",
-"pu": 11.27,
-"det": "",
-"mult": 1,
-"cat": "stock"
-},
-{
-"id": "SMPA27",
-"code": "SMPA27",
-"des": "Seuil multi-niveau percé ALU 40mm 2,70ml",
-"ref": "214626",
-"cpte": "111",
-"cond": "1 u.",
-"four": "Grassin",
-"fam": "04",
-"u": "1 u.",
-"pu": 30.11,
-"det": "",
-"mult": 1,
-"cat": "stock"
-},
-{
-"id": "SMPT09",
-"code": "SMPT09",
-"des": "Seuil multi-niveau percé titane 40mm 0,90ml",
-"ref": "214625",
-"cpte": "111",
-"cond": "1 u.",
-"four": "Grassin",
-"fam": "04",
-"u": "1 u.",
-"pu": 12.19,
-"det": "",
-"mult": 1,
-"cat": "stock"
-},
-{
-"id": "SMPT27",
-"code": "SMPT27",
-"des": "Seuil multi-niveau percé titane 40mm 2,70 ml",
-"ref": "214627",
-"cpte": "111",
-"cond": "1 u.",
-"four": "Grassin",
-"fam": "04",
-"u": "1 u.",
-"pu": 30.84,
-"det": "",
-"mult": 1,
-"cat": "stock"
-},
-{
-"id": "SMAA09",
-"code": "SMAA09",
-"des": "Seuil multi-niveau adhésif ALU 40mm 0,90ml",
-"ref": "214621",
-"cpte": "111",
-"cond": "1 u.",
-"four": "Grassin",
-"fam": "04",
-"u": "1 u.",
-"pu": 12.53,
-"det": "",
-"mult": 1,
-"cat": "stock"
-},
-{
-"id": "SMAA27",
-"code": "SMAA27",
-"des": "Seuil multi-niveau adhésif ALU 40mm 2,70ml",
-"ref": "214622",
-"cpte": "111",
-"cond": "1 u.",
-"four": "Grassin",
-"fam": "04",
-"u": "1 u.",
-"pu": 30.04,
-"det": "",
-"mult": 1,
-"cat": "stock"
-},
-{
-"id": "SMAT09",
-"code": "SMAT09",
-"des": "Seuil multi-niveau adhésif titane 40mm 0,90ml",
-"ref": "214620",
-"cpte": "111",
-"cond": "1 u.",
-"four": "Grassin",
-"fam": "04",
-"u": "1 u.",
-"pu": 13.66,
-"det": "",
-"mult": 1,
-"cat": "stock"
-},
-{
-"id": "SMAT27",
-"code": "SMAT27",
-"des": "Seuil multi-niveau adhésif titane 40mm 2,70 ml",
-"ref": "214623",
-"cpte": "111",
-"cond": "1 u.",
-"four": "Grassin",
-"fam": "04",
-"u": "1 u.",
-"pu": 33.09,
-"det": "",
-"mult": 1,
-"cat": "stock"
-},
-{
-"id": "AF80",
-"code": "AF80",
+"id": "sc072",
+"code": "sc072",
 "des": "Abrasif feuille GR 80 -paquet 25",
 "ref": "210818",
 "cpte": "111",
@@ -833,8 +469,8 @@ window.CATALOGUE = {
 "cat": "stock"
 },
 {
-"id": "AF120",
-"code": "AF120",
+"id": "sc009",
+"code": "sc009",
 "des": "Abrasif feuille GR 120 - paquet de 50",
 "ref": "210819",
 "cpte": "111",
@@ -848,8 +484,8 @@ window.CATALOGUE = {
 "cat": "stock"
 },
 {
-"id": "AF180",
-"code": "AF180",
+"id": "sc010",
+"code": "sc010",
 "des": "Abrasif feuille GR 180 - paquet de 50",
 "ref": "210820",
 "cpte": "111",
@@ -863,8 +499,8 @@ window.CATALOGUE = {
 "cat": "stock"
 },
 {
-"id": "DP15040",
-"code": "DP15040",
+"id": "sc011",
+"code": "sc011",
 "des": "Disque Primex diam 150 GR 40",
 "ref": "PRIMEX 4008126",
 "cpte": "111",
@@ -878,8 +514,8 @@ window.CATALOGUE = {
 "cat": "stock"
 },
 {
-"id": "DP15080",
-"code": "DP15080",
+"id": "sc012",
+"code": "sc012",
 "des": "Disque Primex diam 150 GR 80",
 "ref": "PRIMEX 4008128",
 "cpte": "111",
@@ -893,8 +529,8 @@ window.CATALOGUE = {
 "cat": "stock"
 },
 {
-"id": "DP150120",
-"code": "DP150120",
+"id": "sc013",
+"code": "sc013",
 "des": "Disque Primex diam 150 GR 120",
 "ref": "PRIMEX 4008130",
 "cpte": "111",
@@ -908,8 +544,8 @@ window.CATALOGUE = {
 "cat": "stock"
 },
 {
-"id": "DP150180",
-"code": "DP150180",
+"id": "sc014",
+"code": "sc014",
 "des": "Disque Primex diam 150 GR 180",
 "ref": "PRIMEX 4008132",
 "cpte": "111",
@@ -923,8 +559,8 @@ window.CATALOGUE = {
 "cat": "stock"
 },
 {
-"id": "DP22580",
-"code": "DP22580",
+"id": "sc015",
+"code": "sc015",
 "des": "Disque Primex diam 225 GR 80",
 "ref": "PRIMEX 4008146",
 "cpte": "111",
@@ -938,8 +574,8 @@ window.CATALOGUE = {
 "cat": "stock"
 },
 {
-"id": "DP225120",
-"code": "DP225120",
+"id": "sc016",
+"code": "sc016",
 "des": "Disque Primex diam 225 GR 120",
 "ref": "PRIMEX 4008148",
 "cpte": "111",
@@ -953,8 +589,8 @@ window.CATALOGUE = {
 "cat": "stock"
 },
 {
-"id": "DP225180",
-"code": "DP225180",
+"id": "sc017",
+"code": "sc017",
 "des": "Disque Primex diam 225 GR 180",
 "ref": "PRIMEX 4008150",
 "cpte": "111",
@@ -968,8 +604,8 @@ window.CATALOGUE = {
 "cat": "stock"
 },
 {
-"id": "RM50",
-"code": "RM50",
+"id": "sc018",
+"code": "sc018",
 "des": "Ruban masquage classique 50mm",
 "ref": "43250000400",
 "cpte": "111",
@@ -983,8 +619,8 @@ window.CATALOGUE = {
 "cat": "stock"
 },
 {
-"id": "RMR25",
-"code": "RMR25",
+"id": "sc019",
+"code": "sc019",
 "des": "Ruban masquage rose 25mm",
 "ref": "43330001801",
 "cpte": "111",
@@ -998,8 +634,8 @@ window.CATALOGUE = {
 "cat": "stock"
 },
 {
-"id": "RMR50",
-"code": "RMR50",
+"id": "sc020",
+"code": "sc020",
 "des": "Ruban masquage rose 50mm",
 "ref": "43330002101",
 "cpte": "111",
@@ -1013,8 +649,8 @@ window.CATALOGUE = {
 "cat": "stock"
 },
 {
-"id": "STO",
-"code": "STO",
+"id": "sc021",
+"code": "sc021",
 "des": "Scotch toile orange",
 "ref": "918-80048",
 "cpte": "111",
@@ -1028,8 +664,8 @@ window.CATALOGUE = {
 "cat": "stock"
 },
 {
-"id": "POLY",
-"code": "POLY",
+"id": "sc022",
+"code": "sc022",
 "des": "Polyane - quantité mini 150 bobineaux",
 "ref": "100530",
 "cpte": "111",
@@ -1043,8 +679,8 @@ window.CATALOGUE = {
 "cat": "stock"
 },
 {
-"id": "RMR38",
-"code": "RMR38",
+"id": "sc023",
+"code": "sc023",
 "des": "Ruban masquage rose 38mm",
 "ref": "43330002001",
 "cpte": "111",
@@ -1058,8 +694,8 @@ window.CATALOGUE = {
 "cat": "stock"
 },
 {
-"id": "SGRAV",
-"code": "SGRAV",
+"id": "sc042",
+"code": "sc042",
 "des": "Sac à gravats (rouleau de 10)",
 "ref": "401927",
 "cpte": "111",
@@ -1073,8 +709,8 @@ window.CATALOGUE = {
 "cat": "stock"
 },
 {
-"id": "SP110",
-"code": "SP110",
+"id": "sc024",
+"code": "sc024",
 "des": "Sac poubelle 110 L - carton 8 rouleau",
 "ref": "110620",
 "cpte": "111",
@@ -1088,8 +724,8 @@ window.CATALOGUE = {
 "cat": "stock"
 },
 {
-"id": "SAM",
-"code": "SAM",
+"id": "sc025",
+"code": "sc025",
 "des": "Sac aspirateur Mirka ou Nilfisk",
 "ref": "502235",
 "cpte": "111",
@@ -1103,23 +739,8 @@ window.CATALOGUE = {
 "cat": "stock"
 },
 {
-"id": "X85",
-"code": "",
-"des": "Sac aspirateur Kärcher WD2 et WD3",
-"ref": "",
-"cpte": "111",
-"cond": "",
-"four": "Leroy Merlin",
-"fam": "06",
-"u": "u.",
-"pu": null,
-"det": "",
-"mult": 1,
-"cat": "stock"
-},
-{
-"id": "SIT",
-"code": "SIT",
+"id": "sc073",
+"code": "sc073",
 "des": "Spray isolant taches",
 "ref": "196511",
 "cpte": "111",
@@ -1133,8 +754,8 @@ window.CATALOGUE = {
 "cat": "stock"
 },
 {
-"id": "DECOL",
-"code": "DECOL",
+"id": "sc074",
+"code": "sc074",
 "des": "Strong decol papier",
 "ref": "211846",
 "cpte": "111",
@@ -1148,8 +769,8 @@ window.CATALOGUE = {
 "cat": "stock"
 },
 {
-"id": "LCN18",
-"code": "LCN18",
+"id": "sc075",
+"code": "sc075",
 "des": "Lames cutter noir 18mm",
 "ref": "211987",
 "cpte": "111",
@@ -1163,8 +784,8 @@ window.CATALOGUE = {
 "cat": "stock"
 },
 {
-"id": "LC18X",
-"code": "LC18X",
+"id": "sc026",
+"code": "sc026",
 "des": "Lames cutter 18 mm X-CUT",
 "ref": "92700",
 "cpte": "111",
@@ -1178,8 +799,8 @@ window.CATALOGUE = {
 "cat": "stock"
 },
 {
-"id": "LC9X",
-"code": "LC9X",
+"id": "sc027",
+"code": "sc027",
 "des": "Lames cutter 9 mm X-CUT",
 "ref": "92600",
 "cpte": "111",
@@ -1193,8 +814,8 @@ window.CATALOGUE = {
 "cat": "stock"
 },
 {
-"id": "LCN9",
-"code": "LCN9",
+"id": "sc076",
+"code": "sc076",
 "des": "Lames cutter noir 9mm",
 "ref": "211989",
 "cpte": "111",
@@ -1208,8 +829,8 @@ window.CATALOGUE = {
 "cat": "stock"
 },
 {
-"id": "CUT18",
-"code": "CUT18",
+"id": "sc028",
+"code": "sc028",
 "des": "Cutter 18mm",
 "ref": "3133000",
 "cpte": "111",
@@ -1223,8 +844,8 @@ window.CATALOGUE = {
 "cat": "stock"
 },
 {
-"id": "CUT9",
-"code": "CUT9",
+"id": "sc029",
+"code": "sc029",
 "des": "Cutter 9mm",
 "ref": "153000",
 "cpte": "111",
@@ -1238,8 +859,8 @@ window.CATALOGUE = {
 "cat": "stock"
 },
 {
-"id": "EPR",
-"code": "EPR",
+"id": "sc030",
+"code": "sc030",
 "des": "Eponge a récurer",
 "ref": "590000",
 "cpte": "111",
@@ -1253,8 +874,8 @@ window.CATALOGUE = {
 "cat": "stock"
 },
 {
-"id": "EPV",
-"code": "EPV",
+"id": "sc031",
+"code": "sc031",
 "des": "Eponge végétale",
 "ref": "1695000",
 "cpte": "111",
@@ -1268,8 +889,8 @@ window.CATALOGUE = {
 "cat": "stock"
 },
 {
-"id": "BACHE",
-"code": "BACHE",
+"id": "sc032",
+"code": "sc032",
 "des": "Bâche adhésive plastifiée blanche Dulyfix 1 m x 25 m",
 "ref": "DULARY/144011",
 "cpte": "111",
@@ -1283,8 +904,8 @@ window.CATALOGUE = {
 "cat": "stock"
 },
 {
-"id": "ctv",
-"code": "ctv",
+"id": "as010",
+"code": "as010",
 "des": "Colle toile de verre",
 "ref": "269911",
 "cpte": "5180",
@@ -1298,8 +919,8 @@ window.CATALOGUE = {
 "cat": "stock"
 },
 {
-"id": "CMP",
-"code": "CMP",
+"id": "sc077",
+"code": "sc077",
 "des": "Colle murale polyvalente",
 "ref": "208090",
 "cpte": "111",
@@ -1313,8 +934,8 @@ window.CATALOGUE = {
 "cat": "stock"
 },
 {
-"id": "CPP",
-"code": "CPP",
+"id": "sc078",
+"code": "sc078",
 "des": "Colle papier peint Quelyd perfect 14kg",
 "ref": "208337",
 "cpte": "111",
@@ -1328,8 +949,8 @@ window.CATALOGUE = {
 "cat": "stock"
 },
 {
-"id": "CACR",
-"code": "CACR",
+"id": "sc079",
+"code": "sc079",
 "des": "Cartouche acrylique Saint Luc",
 "ref": "208895",
 "cpte": "111",
@@ -1343,8 +964,8 @@ window.CATALOGUE = {
 "cat": "stock"
 },
 {
-"id": "CPU",
-"code": "CPU",
+"id": "sc080",
+"code": "sc080",
 "des": "Cartouche PU",
 "ref": "211906",
 "cpte": "111",
@@ -1358,8 +979,8 @@ window.CATALOGUE = {
 "cat": "stock"
 },
 {
-"id": "CMSP",
-"code": "CMSP",
+"id": "sc081",
+"code": "sc081",
 "des": "Cartouche mastic MSP",
 "ref": "208897",
 "cpte": "111",
@@ -1373,8 +994,8 @@ window.CATALOGUE = {
 "cat": "stock"
 },
 {
-"id": "MPU",
-"code": "MPU",
+"id": "sc043",
+"code": "sc043",
 "des": "Mousse PU classique - Penosil",
 "ref": "120746",
 "cpte": "111",
@@ -1388,8 +1009,8 @@ window.CATALOGUE = {
 "cat": "stock"
 },
 {
-"id": "MPUC",
-"code": "MPUC",
+"id": "sc044",
+"code": "sc044",
 "des": "Mousse PU collage - Penosil",
 "ref": "444878",
 "cpte": "111",
@@ -1403,8 +1024,8 @@ window.CATALOGUE = {
 "cat": "stock"
 },
 {
-"id": "NPU",
-"code": "NPU",
+"id": "sc045",
+"code": "sc045",
 "des": "Nettoyant PU",
 "ref": "444829",
 "cpte": "111",
@@ -1418,8 +1039,8 @@ window.CATALOGUE = {
 "cat": "stock"
 },
 {
-"id": "BC7",
-"code": "BC7",
+"id": "sc033",
+"code": "sc033",
 "des": "Bande calicot - 7cm * 20m",
 "ref": "783070",
 "cpte": "111",
@@ -1433,8 +1054,8 @@ window.CATALOGUE = {
 "cat": "stock"
 },
 {
-"id": "BC12",
-"code": "BC12",
+"id": "sc034",
+"code": "sc034",
 "des": "Bande calicot - 12cm * 20m",
 "ref": "783120",
 "cpte": "111",
@@ -1448,8 +1069,8 @@ window.CATALOGUE = {
 "cat": "stock"
 },
 {
-"id": "BAF",
-"code": "BAF",
+"id": "sc035",
+"code": "sc035",
 "des": "Bande autocollante fibre 45m * 5cm",
 "ref": "7432000",
 "cpte": "111",
@@ -1463,8 +1084,8 @@ window.CATALOGUE = {
 "cat": "stock"
 },
 {
-"id": "BP",
-"code": "BP",
+"id": "sc088",
+"code": "sc088",
 "des": "Bande papier pour plaque de plâtre",
 "ref": "3178707",
 "cpte": "111",
@@ -1478,8 +1099,8 @@ window.CATALOGUE = {
 "cat": "stock"
 },
 {
-"id": "BAR",
-"code": "BAR",
+"id": "sc089",
+"code": "sc089",
 "des": "Bande armée",
 "ref": "3178708",
 "cpte": "111",
@@ -1493,8 +1114,8 @@ window.CATALOGUE = {
 "cat": "stock"
 },
 {
-"id": "FFP2",
-"code": "FFP2",
+"id": "sc046",
+"code": "sc046",
 "des": "Masque FFP2",
 "ref": "411794",
 "cpte": "111",
@@ -1508,8 +1129,8 @@ window.CATALOGUE = {
 "cat": "stock"
 },
 {
-"id": "GP9",
-"code": "GP9",
+"id": "sc036",
+"code": "sc036",
 "des": "Gants peintre blanc T9",
 "ref": "1505009",
 "cpte": "111",
@@ -1523,8 +1144,8 @@ window.CATALOGUE = {
 "cat": "stock"
 },
 {
-"id": "GP10",
-"code": "GP10",
+"id": "sc037",
+"code": "sc037",
 "des": "Gants peintre blanc T10",
 "ref": "1505010",
 "cpte": "111",
@@ -1538,8 +1159,8 @@ window.CATALOGUE = {
 "cat": "stock"
 },
 {
-"id": "GM8",
-"code": "GM8",
+"id": "sc047",
+"code": "sc047",
 "des": "Gants manutention T8",
 "ref": "401843",
 "cpte": "111",
@@ -1553,8 +1174,8 @@ window.CATALOGUE = {
 "cat": "stock"
 },
 {
-"id": "GM9",
-"code": "GM9",
+"id": "sc048",
+"code": "sc048",
 "des": "Gants manutention T9",
 "ref": "401486",
 "cpte": "111",
@@ -1568,8 +1189,8 @@ window.CATALOGUE = {
 "cat": "stock"
 },
 {
-"id": "GM10",
-"code": "GM10",
+"id": "sc049",
+"code": "sc049",
 "des": "Gants manutention T10",
 "ref": "401489",
 "cpte": "111",
@@ -1583,8 +1204,8 @@ window.CATALOGUE = {
 "cat": "stock"
 },
 {
-"id": "LUN",
-"code": "LUN",
+"id": "sc038",
+"code": "sc038",
 "des": "Lunettes de protection",
 "ref": "119086",
 "cpte": "111",
@@ -1598,23 +1219,8 @@ window.CATALOGUE = {
 "cat": "stock"
 },
 {
-"id": "X124",
-"code": "",
-"des": "Bouchons d'oreille",
-"ref": "",
-"cpte": "111",
-"cond": "À la demande",
-"four": "À définir",
-"fam": "09",
-"u": "À la demande",
-"pu": null,
-"det": "",
-"mult": 1,
-"cat": "stock"
-},
-{
-"id": "BA13",
-"code": "BA13",
+"id": "as012",
+"code": "as012",
 "des": "Demi-plaque Placo 600 BA13 - 2,5 x 0,6 m",
 "ref": "1830145",
 "cpte": "5180",
@@ -1628,8 +1234,8 @@ window.CATALOGUE = {
 "cat": "stock"
 },
 {
-"id": "BA13H",
-"code": "BA13H",
+"id": "as013",
+"code": "as013",
 "des": "Plaque de plâtre hydrofuge Placomarine BA13 - 2,5 x 0,6 m",
 "ref": "1683061",
 "cpte": "5180",
@@ -1643,8 +1249,8 @@ window.CATALOGUE = {
 "cat": "stock"
 },
 {
-"id": "R48",
-"code": "R48",
+"id": "sc082",
+"code": "sc082",
 "des": "Rail R48 - 3,00m - prix au ml",
 "ref": "1830292",
 "cpte": "111",
@@ -1658,8 +1264,8 @@ window.CATALOGUE = {
 "cat": "stock"
 },
 {
-"id": "M48",
-"code": "M48",
+"id": "sc083",
+"code": "sc083",
 "des": "Montant M48 - 2,50ml - prix au ml",
 "ref": "3097972",
 "cpte": "111",
@@ -1673,8 +1279,8 @@ window.CATALOGUE = {
 "cat": "stock"
 },
 {
-"id": "F530",
-"code": "F530",
+"id": "sc084",
+"code": "sc084",
 "des": "Fourrure F530 - 3,00ml - prix au ml",
 "ref": "3098343",
 "cpte": "111",
@@ -1688,8 +1294,8 @@ window.CATALOGUE = {
 "cat": "stock"
 },
 {
-"id": "LCLIP",
-"code": "LCLIP",
+"id": "sc085",
+"code": "sc085",
 "des": "Lisse clip - 2,35m - prix au ml",
 "ref": "6406659",
 "cpte": "111",
@@ -1703,8 +1309,8 @@ window.CATALOGUE = {
 "cat": "stock"
 },
 {
-"id": "GDX",
-"code": "GDX",
+"id": "sc086",
+"code": "sc086",
 "des": "GDX - enduit 25kg",
 "ref": "1175753",
 "cpte": "111",
@@ -1718,8 +1324,8 @@ window.CATALOGUE = {
 "cat": "stock"
 },
 {
-"id": "PR4",
-"code": "PR4",
+"id": "sc087",
+"code": "sc087",
 "des": "PR4 - enduit 25kg",
 "ref": "268811",
 "cpte": "111",
@@ -1733,8 +1339,8 @@ window.CATALOGUE = {
 "cat": "stock"
 },
 {
-"id": "PVEL5",
-"code": "PVEL5",
+"id": "as014",
+"code": "as014",
 "des": "Pantex velours BC blanc",
 "ref": "30B6MBC05L",
 "cpte": "",
@@ -1748,8 +1354,8 @@ window.CATALOGUE = {
 "cat": "peinture"
 },
 {
-"id": "PVEL15",
-"code": "PVEL15",
+"id": "as015",
+"code": "as015",
 "des": "Pantex velours BC blanc",
 "ref": "30B6MBC15L",
 "cpte": "",
@@ -1763,8 +1369,8 @@ window.CATALOGUE = {
 "cat": "peinture"
 },
 {
-"id": "LAUV15",
-"code": "LAUV15",
+"id": "as016",
+"code": "as016",
 "des": "Lauraliss velours blanc",
 "ref": "LA3559001150",
 "cpte": "",
@@ -1778,8 +1384,8 @@ window.CATALOGUE = {
 "cat": "peinture"
 },
 {
-"id": "LAUV3T",
-"code": "LAUV3T",
+"id": "as017",
+"code": "as017",
 "des": "Lauraliss velours teinte claire",
 "ref": "LA3559001030",
 "cpte": "",
@@ -1793,8 +1399,8 @@ window.CATALOGUE = {
 "cat": "peinture"
 },
 {
-"id": "LAUV15T",
-"code": "LAUV15T",
+"id": "as018",
+"code": "as018",
 "des": "Lauraliss velours teinte claire",
 "ref": "LA3559001150",
 "cpte": "",
@@ -1808,8 +1414,8 @@ window.CATALOGUE = {
 "cat": "peinture"
 },
 {
-"id": "MLV3",
-"code": "MLV3",
+"id": "as022",
+"code": "as022",
 "des": "Maxi Luc Evo 2 en 1 velours teinte claire",
 "ref": "345686",
 "cpte": "",
@@ -1823,8 +1429,8 @@ window.CATALOGUE = {
 "cat": "peinture"
 },
 {
-"id": "MLV3B",
-"code": "MLV3B",
+"id": "as025",
+"code": "as025",
 "des": "Maxi Luc Evo 2 en 1 velours blanc",
 "ref": "305041",
 "cpte": "",
@@ -1838,8 +1444,8 @@ window.CATALOGUE = {
 "cat": "peinture"
 },
 {
-"id": "MLV15",
-"code": "MLV15",
+"id": "as023",
+"code": "as023",
 "des": "Maxi Luc Evo 2 en 1 velours blanc",
 "ref": "305039",
 "cpte": "",
@@ -1853,8 +1459,8 @@ window.CATALOGUE = {
 "cat": "peinture"
 },
 {
-"id": "MLV15T",
-"code": "MLV15T",
+"id": "as024",
+"code": "as024",
 "des": "Maxi Luc Evo 2 en 1 velours teinte claire",
 "ref": "345690",
 "cpte": "",
@@ -1868,8 +1474,8 @@ window.CATALOGUE = {
 "cat": "peinture"
 },
 {
-"id": "IL3M3",
-"code": "IL3M3",
+"id": "as026",
+"code": "as026",
 "des": "Iluc 3F mat blanc antitache antimoisissure",
 "ref": "280763",
 "cpte": "",
@@ -1883,8 +1489,8 @@ window.CATALOGUE = {
 "cat": "peinture"
 },
 {
-"id": "IL3V3",
-"code": "IL3V3",
+"id": "as027",
+"code": "as027",
 "des": "Iluc 3F velours blanc antitache antimoisissure",
 "ref": "287596",
 "cpte": "",
@@ -1898,8 +1504,8 @@ window.CATALOGUE = {
 "cat": "peinture"
 },
 {
-"id": "ABYL25",
-"code": "ABYL25",
+"id": "as028",
+"code": "as028",
 "des": "Laque Abisko Lak mat velours blanche",
 "ref": "198128",
 "cpte": "",
@@ -1913,8 +1519,8 @@ window.CATALOGUE = {
 "cat": "peinture"
 },
 {
-"id": "PE260",
-"code": "PE260",
+"id": "as031",
+"code": "as031",
 "des": "Primaire sol Uzin PE 260",
 "ref": "UZ0022",
 "cpte": "",
@@ -1928,8 +1534,8 @@ window.CATALOGUE = {
 "cat": "peinture"
 },
 {
-"id": "NC135",
-"code": "NC135",
+"id": "as032",
+"code": "as032",
 "des": "Ragréage P3 Uzin NC 135",
 "ref": "UZ0181",
 "cpte": "",
@@ -1943,8 +1549,8 @@ window.CATALOGUE = {
 "cat": "peinture"
 },
 {
-"id": "NC148",
-"code": "NC148",
+"id": "as033",
+"code": "as033",
 "des": "Ragréage P3 fibré Uzin NC 148",
 "ref": "UZ0055",
 "cpte": "",
@@ -1958,8 +1564,8 @@ window.CATALOGUE = {
 "cat": "peinture"
 },
 {
-"id": "NC888",
-"code": "NC888",
+"id": "as034",
+"code": "as034",
 "des": "Enduit de sol Uzin NC 888 (sols et surfaces verticales)",
 "ref": "UZ0096",
 "cpte": "",
@@ -1973,8 +1579,8 @@ window.CATALOGUE = {
 "cat": "peinture"
 },
 {
-"id": "UC2EG",
-"code": "UC2EG",
+"id": "as035",
+"code": "as035",
 "des": "Mortier-colle Ultibat C2E multi-support rénovation gris",
 "ref": "7147451",
 "cpte": "",
@@ -1988,8 +1594,8 @@ window.CATALOGUE = {
 "cat": "peinture"
 },
 {
-"id": "UC2EB",
-"code": "UC2EB",
+"id": "as036",
+"code": "as036",
 "des": "Mortier-colle Ultibat C2E multi-support rénovation blanc",
 "ref": "7147450",
 "cpte": "",
@@ -2003,8 +1609,8 @@ window.CATALOGUE = {
 "cat": "peinture"
 },
 {
-"id": "UC2SG",
-"code": "UC2SG",
+"id": "as037",
+"code": "as037",
 "des": "Mortier-colle flex Ultibat C2S1 ET/G gris",
 "ref": "7147449",
 "cpte": "",
@@ -2018,8 +1624,8 @@ window.CATALOGUE = {
 "cat": "peinture"
 },
 {
-"id": "UC2SB",
-"code": "UC2SB",
+"id": "as038",
+"code": "as038",
 "des": "Mortier-colle flex Ultibat C2S1 ET/G blanc",
 "ref": "7147448",
 "cpte": "",
@@ -2033,8 +1639,8 @@ window.CATALOGUE = {
 "cat": "peinture"
 },
 {
-"id": "WCRAP",
-"code": "WCRAP",
+"id": "as039",
+"code": "as039",
 "des": "Mortier-colle Webercol rapide gris",
 "ref": "1247416",
 "cpte": "",
@@ -2048,8 +1654,8 @@ window.CATALOGUE = {
 "cat": "peinture"
 },
 {
-"id": "PROTEC",
-"code": "PROTEC",
+"id": "as040",
+"code": "as040",
 "des": "Sous-couche d'étanchéité Webersys Protec (SPEC)",
 "ref": "1107113",
 "cpte": "",
@@ -2063,8 +1669,8 @@ window.CATALOGUE = {
 "cat": "peinture"
 },
 {
-"id": "BE14",
-"code": "BE14",
+"id": "as041",
+"code": "as041",
 "des": "Bande d'étanchéité Weber BE14",
 "ref": "1247492",
 "cpte": "",
@@ -2078,8 +1684,8 @@ window.CATALOGUE = {
 "cat": "peinture"
 },
 {
-"id": "MP90",
-"code": "MP90",
+"id": "as042",
+"code": "as042",
 "des": "Mega Panels SPC 90 x 280 cm, ép. 5 mm",
 "ref": "LAL.16887",
 "cpte": "",
@@ -2093,8 +1699,8 @@ window.CATALOGUE = {
 "cat": "peinture"
 },
 {
-"id": "MP120",
-"code": "MP120",
+"id": "as043",
+"code": "as043",
 "des": "Mega Panels XXL SPC 120 x 280 cm, ép. 4 mm",
 "ref": "LAL.16895",
 "cpte": "",
@@ -2108,8 +1714,8 @@ window.CATALOGUE = {
 "cat": "peinture"
 },
 {
-"id": "MGL90",
-"code": "MGL90",
+"id": "as044",
+"code": "as044",
 "des": "Masq Gloss XL 90 x 260 cm",
 "ref": "MAS.9026",
 "cpte": "",
@@ -2123,8 +1729,8 @@ window.CATALOGUE = {
 "cat": "peinture"
 },
 {
-"id": "MGL120",
-"code": "MGL120",
+"id": "as045",
+"code": "as045",
 "des": "Masq Gloss XXL 120 x 260 cm",
 "ref": "MAS.120X",
 "cpte": "",
@@ -2138,8 +1744,8 @@ window.CATALOGUE = {
 "cat": "peinture"
 },
 {
-"id": "PAEXT",
-"code": "PAEXT",
+"id": "as046",
+"code": "as046",
 "des": "Profil angle extérieur alu 2,80 m",
 "ref": "LAL.16130",
 "cpte": "",
@@ -2153,8 +1759,8 @@ window.CATALOGUE = {
 "cat": "peinture"
 },
 {
-"id": "PLEXT",
-"code": "PLEXT",
+"id": "as047",
+"code": "as047",
 "des": "Profil extérieur L alu 16-12 mm",
 "ref": "MAS.AEX",
 "cpte": "",
@@ -2168,8 +1774,8 @@ window.CATALOGUE = {
 "cat": "peinture"
 },
 {
-"id": "PBORD",
-"code": "PBORD",
+"id": "as048",
+"code": "as048",
 "des": "Profil de bordure alu 7,8 x 28,7 mm, 2,80 m",
 "ref": "LAL.16134",
 "cpte": "",
@@ -2183,8 +1789,8 @@ window.CATALOGUE = {
 "cat": "peinture"
 },
 {
-"id": "PAINT",
-"code": "PAINT",
+"id": "as049",
+"code": "as049",
 "des": "Profil angle intérieur alu 14,5 x 14,5 mm, 2,80 m",
 "ref": "LAL.16132",
 "cpte": "",
@@ -2198,8 +1804,8 @@ window.CATALOGUE = {
 "cat": "peinture"
 },
 {
-"id": "EMFI",
-"code": "EMFI",
+"id": "as050",
+"code": "as050",
 "des": "Colle Emfimastic (polymère hybride)",
 "ref": "LAL.MFIH",
 "cpte": "",
@@ -2213,8 +1819,8 @@ window.CATALOGUE = {
 "cat": "peinture"
 },
 {
-"id": "BDOMO",
-"code": "BDOMO",
+"id": "as051",
+"code": "as051",
 "des": "Vernis Bona Domo satiné, usage domestique modéré",
 "ref": "BON.DOM",
 "cpte": "",
@@ -2228,8 +1834,8 @@ window.CATALOGUE = {
 "cat": "peinture"
 },
 {
-"id": "BMEGA",
-"code": "BMEGA",
+"id": "as052",
+"code": "as052",
 "des": "Vernis Bona Mega Evo mat, usage domestique intensif",
 "ref": "BON.EVO",
 "cpte": "",
@@ -2243,8 +1849,8 @@ window.CATALOGUE = {
 "cat": "peinture"
 },
 {
-"id": "BPRIM",
-"code": "BPRIM",
+"id": "as053",
+"code": "as053",
 "des": "Primaire Bona Classic",
 "ref": "BON.PRIM",
 "cpte": "",
@@ -2258,8 +1864,8 @@ window.CATALOGUE = {
 "cat": "peinture"
 },
 {
-"id": "LROCK40",
-"code": "LROCK40",
+"id": "as029",
+"code": "as029",
 "des": "Liberty Rock 40 ultramat (toute la gamme)",
 "ref": "",
 "cpte": "",
@@ -2273,8 +1879,8 @@ window.CATALOGUE = {
 "cat": "peinture"
 },
 {
-"id": "BRIG55",
-"code": "BRIG55",
+"id": "as019",
+"code": "as019",
 "des": "Lames PVC clipsables B-Rigid 55 (couche d'usure 0,55)",
 "ref": "B-RIGID 55",
 "cpte": "",
@@ -2288,8 +1894,8 @@ window.CATALOGUE = {
 "cat": "peinture"
 },
 {
-"id": "AGEX",
-"code": "AGEX",
+"id": "as020",
+"code": "as020",
 "des": "Stratifié Agistrat Extrême Aqua (X-Trem 5G Aqua)",
 "ref": "XTREME 8.33 5G",
 "cpte": "",
@@ -2303,8 +1909,8 @@ window.CATALOGUE = {
 "cat": "peinture"
 },
 {
-"id": "SSC",
-"code": "SSC",
+"id": "as021",
+"code": "as021",
 "des": "Sous-couche Alsa Plus",
 "ref": "ALSA/102439",
 "cpte": "",
@@ -2318,8 +1924,8 @@ window.CATALOGUE = {
 "cat": "peinture"
 },
 {
-"id": "SECMAX",
-"code": "SECMAX",
+"id": "as030",
+"code": "as030",
 "des": "Sous-couche Secura Max Aqua Stop",
 "ref": "286095",
 "cpte": "",
@@ -2331,7 +1937,466 @@ window.CATALOGUE = {
 "det": "2,72 €/m²",
 "mult": 1,
 "cat": "peinture"
+},
+{
+"id": "sc051",
+"code": "sc051",
+"des": "Plinthes prépeinte 8cm - bord rond",
+"ref": "453471",
+"cpte": "",
+"cond": "Barre 2,23 m",
+"four": "Grassin",
+"fam": "09",
+"u": "Barre 2,23 m",
+"pu": 4.37,
+"det": "",
+"mult": 1,
+"cat": "peinture"
+},
+{
+"id": "sc052",
+"code": "sc052",
+"des": "Plinthes prépeinte 10cm - bord rond",
+"ref": "453473",
+"cpte": "",
+"cond": "Barre 2,23 m",
+"four": "Grassin",
+"fam": "09",
+"u": "Barre 2,23 m",
+"pu": 4.94,
+"det": "",
+"mult": 1,
+"cat": "peinture"
+},
+{
+"id": "sc053",
+"code": "sc053",
+"des": "Plinthes prépeinte 8cm - bord droit",
+"ref": "453470",
+"cpte": "",
+"cond": "Barre 2,23 m",
+"four": "Grassin",
+"fam": "09",
+"u": "Barre 2,23 m",
+"pu": 4.37,
+"det": "",
+"mult": 1,
+"cat": "peinture"
+},
+{
+"id": "sc054",
+"code": "sc054",
+"des": "Plinthes prépeinte 10cm - bord droit",
+"ref": "453472",
+"cpte": "",
+"cond": "Barre 2,23 m",
+"four": "Grassin",
+"fam": "09",
+"u": "Barre 2,23 m",
+"pu": 4.94,
+"det": "",
+"mult": 1,
+"cat": "peinture"
+},
+{
+"id": "sc055",
+"code": "sc055",
+"des": "Contre plinthes prépeinte",
+"ref": "265434",
+"cpte": "",
+"cond": "Barre 2,40 m",
+"four": "Grassin",
+"fam": "09",
+"u": "Barre 2,40 m",
+"pu": 3.5,
+"det": "",
+"mult": 1,
+"cat": "peinture"
+},
+{
+"id": "sc056",
+"code": "sc056",
+"des": "Seuil plat percé ALU 40mm 0,90ml",
+"ref": "214631",
+"cpte": "",
+"cond": "1 u.",
+"four": "Grassin",
+"fam": "09",
+"u": "1 u.",
+"pu": 8.33,
+"det": "",
+"mult": 1,
+"cat": "peinture"
+},
+{
+"id": "sc057",
+"code": "sc057",
+"des": "Seuil plat percé ALU 40mm 2,70ml",
+"ref": "214633",
+"cpte": "",
+"cond": "1 u.",
+"four": "Grassin",
+"fam": "09",
+"u": "1 u.",
+"pu": 24.48,
+"det": "",
+"mult": 1,
+"cat": "peinture"
+},
+{
+"id": "sc058",
+"code": "sc058",
+"des": "Seuil plat percé titane 40mm 0,90ml",
+"ref": "214632",
+"cpte": "",
+"cond": "1 u.",
+"four": "Grassin",
+"fam": "09",
+"u": "1 u.",
+"pu": 10.25,
+"det": "",
+"mult": 1,
+"cat": "peinture"
+},
+{
+"id": "sc059",
+"code": "sc059",
+"des": "Seuil plat percé titane 40mm 2,70 ml",
+"ref": "214634",
+"cpte": "",
+"cond": "1 u.",
+"four": "Grassin",
+"fam": "09",
+"u": "1 u.",
+"pu": 28.87,
+"det": "",
+"mult": 1,
+"cat": "peinture"
+},
+{
+"id": "sc060",
+"code": "sc060",
+"des": "Seuil extra plat adhésif ALU 40mm 0,90ml",
+"ref": "420988",
+"cpte": "",
+"cond": "1 u.",
+"four": "Grassin",
+"fam": "09",
+"u": "1 u.",
+"pu": 9.36,
+"det": "",
+"mult": 1,
+"cat": "peinture"
+},
+{
+"id": "sc061",
+"code": "sc061",
+"des": "Seuil extra plat adhésif ALU 40mm 2,70ml",
+"ref": "214597",
+"cpte": "",
+"cond": "1 u.",
+"four": "Grassin",
+"fam": "09",
+"u": "1 u.",
+"pu": 26.18,
+"det": "",
+"mult": 1,
+"cat": "peinture"
+},
+{
+"id": "sc062",
+"code": "sc062",
+"des": "Seuil extra plat adhésif titane 40mm 0,90ml",
+"ref": "435956",
+"cpte": "",
+"cond": "1 u.",
+"four": "Grassin",
+"fam": "09",
+"u": "1 u.",
+"pu": 11.01,
+"det": "",
+"mult": 1,
+"cat": "peinture"
+},
+{
+"id": "sc063",
+"code": "sc063",
+"des": "Seuil extra plat adhésif titane 40mm 2,70ml",
+"ref": "214598",
+"cpte": "",
+"cond": "1 u.",
+"four": "Grassin",
+"fam": "09",
+"u": "1 u.",
+"pu": 35.44,
+"det": "",
+"mult": 1,
+"cat": "peinture"
+},
+{
+"id": "sc064",
+"code": "sc064",
+"des": "Seuil multi-niveau percé ALU 40mm 0,90ml",
+"ref": "214624",
+"cpte": "",
+"cond": "1 u.",
+"four": "Grassin",
+"fam": "09",
+"u": "1 u.",
+"pu": 11.27,
+"det": "",
+"mult": 1,
+"cat": "peinture"
+},
+{
+"id": "sc065",
+"code": "sc065",
+"des": "Seuil multi-niveau percé ALU 40mm 2,70ml",
+"ref": "214626",
+"cpte": "",
+"cond": "1 u.",
+"four": "Grassin",
+"fam": "09",
+"u": "1 u.",
+"pu": 30.11,
+"det": "",
+"mult": 1,
+"cat": "peinture"
+},
+{
+"id": "sc066",
+"code": "sc066",
+"des": "Seuil multi-niveau percé titane 40mm 0,90ml",
+"ref": "214625",
+"cpte": "",
+"cond": "1 u.",
+"four": "Grassin",
+"fam": "09",
+"u": "1 u.",
+"pu": 12.19,
+"det": "",
+"mult": 1,
+"cat": "peinture"
+},
+{
+"id": "sc067",
+"code": "sc067",
+"des": "Seuil multi-niveau percé titane 40mm 2,70 ml",
+"ref": "214627",
+"cpte": "",
+"cond": "1 u.",
+"four": "Grassin",
+"fam": "09",
+"u": "1 u.",
+"pu": 30.84,
+"det": "",
+"mult": 1,
+"cat": "peinture"
+},
+{
+"id": "sc068",
+"code": "sc068",
+"des": "Seuil multi-niveau adhésif ALU 40mm 0,90ml",
+"ref": "214621",
+"cpte": "",
+"cond": "1 u.",
+"four": "Grassin",
+"fam": "09",
+"u": "1 u.",
+"pu": 12.53,
+"det": "",
+"mult": 1,
+"cat": "peinture"
+},
+{
+"id": "sc069",
+"code": "sc069",
+"des": "Seuil multi-niveau adhésif ALU 40mm 2,70ml",
+"ref": "214622",
+"cpte": "",
+"cond": "1 u.",
+"four": "Grassin",
+"fam": "09",
+"u": "1 u.",
+"pu": 30.04,
+"det": "",
+"mult": 1,
+"cat": "peinture"
+},
+{
+"id": "sc070",
+"code": "sc070",
+"des": "Seuil multi-niveau adhésif titane 40mm 0,90ml",
+"ref": "214620",
+"cpte": "",
+"cond": "1 u.",
+"four": "Grassin",
+"fam": "09",
+"u": "1 u.",
+"pu": 13.66,
+"det": "",
+"mult": 1,
+"cat": "peinture"
+},
+{
+"id": "sc071",
+"code": "sc071",
+"des": "Seuil multi-niveau adhésif titane 40mm 2,70 ml",
+"ref": "214623",
+"cpte": "",
+"cond": "1 u.",
+"four": "Grassin",
+"fam": "09",
+"u": "1 u.",
+"pu": 33.09,
+"det": "",
+"mult": 1,
+"cat": "peinture"
 }
-]
+],
+"anciens": {
+"aps002": "as001",
+"aps003": "as002",
+"app006": "as003",
+"app010": "as004",
+"ap109": "as005",
+"MAP25": "as011",
+"ap093": "as006",
+"app023": "as007",
+"TVVC": "as008",
+"TVJAC": "as009",
+"BR30": "sc001",
+"BR40": "sc002",
+"BRCH2": "sc003",
+"BRCH4": "sc004",
+"MC180": "sc005",
+"MC80": "sc006",
+"RL18012": "sc007",
+"RL18018": "sc008",
+"LSO": "sc039",
+"LSSI": "sc040",
+"LSSF": "sc041",
+"MOUD2": "sc050",
+"PL10D": "sc054",
+"PL10R": "sc052",
+"PL8D": "sc053",
+"PL8R": "sc051",
+"CPL": "sc055",
+"SPA09": "sc056",
+"SPA27": "sc057",
+"SPT09": "sc058",
+"SPT27": "sc059",
+"SEA09": "sc060",
+"SEA27": "sc061",
+"SET09": "sc062",
+"SET27": "sc063",
+"SMPA09": "sc064",
+"SMPA27": "sc065",
+"SMPT09": "sc066",
+"SMPT27": "sc067",
+"SMAA09": "sc068",
+"SMAA27": "sc069",
+"SMAT09": "sc070",
+"SMAT27": "sc071",
+"AF80": "sc072",
+"AF120": "sc009",
+"AF180": "sc010",
+"DP15040": "sc011",
+"DP15080": "sc012",
+"DP150120": "sc013",
+"DP150180": "sc014",
+"DP22580": "sc015",
+"DP225120": "sc016",
+"DP225180": "sc017",
+"RM50": "sc018",
+"RMR25": "sc019",
+"RMR50": "sc020",
+"STO": "sc021",
+"POLY": "sc022",
+"RMR38": "sc023",
+"SGRAV": "sc042",
+"SP110": "sc024",
+"SAM": "sc025",
+"SIT": "sc073",
+"DECOL": "sc074",
+"LCN18": "sc075",
+"LC18X": "sc026",
+"LC9X": "sc027",
+"LCN9": "sc076",
+"CUT18": "sc028",
+"CUT9": "sc029",
+"EPR": "sc030",
+"EPV": "sc031",
+"BACHE": "sc032",
+"ctv": "as010",
+"CMP": "sc077",
+"CPP": "sc078",
+"CACR": "sc079",
+"CPU": "sc080",
+"CMSP": "sc081",
+"MPU": "sc043",
+"MPUC": "sc044",
+"NPU": "sc045",
+"BC7": "sc033",
+"BC12": "sc034",
+"BAF": "sc035",
+"BP": "sc088",
+"BAR": "sc089",
+"FFP2": "sc046",
+"GP9": "sc036",
+"GP10": "sc037",
+"GM8": "sc047",
+"GM9": "sc048",
+"GM10": "sc049",
+"LUN": "sc038",
+"BA13": "as012",
+"BA13H": "as013",
+"R48": "sc082",
+"M48": "sc083",
+"F530": "sc084",
+"LCLIP": "sc085",
+"GDX": "sc086",
+"PR4": "sc087",
+"PVEL5": "as014",
+"PVEL15": "as015",
+"LAUV15": "as016",
+"LAUV3T": "as017",
+"LAUV15T": "as018",
+"MLV3": "as022",
+"MLV3B": "as025",
+"MLV15": "as023",
+"MLV15T": "as024",
+"IL3M3": "as026",
+"IL3V3": "as027",
+"ABYL25": "as028",
+"PE260": "as031",
+"NC135": "as032",
+"NC148": "as033",
+"NC888": "as034",
+"UC2EG": "as035",
+"UC2EB": "as036",
+"UC2SG": "as037",
+"UC2SB": "as038",
+"WCRAP": "as039",
+"PROTEC": "as040",
+"BE14": "as041",
+"MP90": "as042",
+"MP120": "as043",
+"MGL90": "as044",
+"MGL120": "as045",
+"PAEXT": "as046",
+"PLEXT": "as047",
+"PBORD": "as048",
+"PAINT": "as049",
+"EMFI": "as050",
+"BDOMO": "as051",
+"BMEGA": "as052",
+"BPRIM": "as053",
+"LROCK40": "as029",
+"BRIG55": "as019",
+"AGEX": "as020",
+"SSC": "as021",
+"SECMAX": "as030"
+}
 };
 window.LOGO_JPG = "/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDAAMCAgMCAgMDAwMEAwMEBQgFBQQEBQoHBwYIDAoMDAsKCwsNDhIQDQ4RDgsLEBYQERMUFRUVDA8XGBYUGBIUFRT/2wBDAQMEBAUEBQkFBQkUDQsNFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBT/wAARCADsAlgDASIAAhEBAxEB/8QAHwAAAQUBAQEBAQEAAAAAAAAAAAECAwQFBgcICQoL/8QAtRAAAgEDAwIEAwUFBAQAAAF9AQIDAAQRBRIhMUEGE1FhByJxFDKBkaEII0KxwRVS0fAkM2JyggkKFhcYGRolJicoKSo0NTY3ODk6Q0RFRkdISUpTVFVWV1hZWmNkZWZnaGlqc3R1dnd4eXqDhIWGh4iJipKTlJWWl5iZmqKjpKWmp6ipqrKztLW2t7i5usLDxMXGx8jJytLT1NXW19jZ2uHi4+Tl5ufo6erx8vP09fb3+Pn6/8QAHwEAAwEBAQEBAQEBAQAAAAAAAAECAwQFBgcICQoL/8QAtREAAgECBAQDBAcFBAQAAQJ3AAECAxEEBSExBhJBUQdhcRMiMoEIFEKRobHBCSMzUvAVYnLRChYkNOEl8RcYGRomJygpKjU2Nzg5OkNERUZHSElKU1RVVldYWVpjZGVmZ2hpanN0dXZ3eHl6goOEhYaHiImKkpOUlZaXmJmaoqOkpaanqKmqsrO0tba3uLm6wsPExcbHyMnK0tPU1dbX2Nna4uPk5ebn6Onq8vP09fb3+Pn6/9oADAMBAAIRAxEAPwD9U6KKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigD89/+Ci//ACVjwz/2BD/6USV8o19Xf8FFwT8WPDPH/MEP/pQ9fKWD6GvnMR/Fkf1Lwv8A8ibDf4f1YlFLg+howfQ1zn1AlFLg+howfQ0AJRS4PoaMH0NACUUuD6GjB9DQB9s/8E1/u/EL/esP5T19uV8Sf8E2AQvxCyP4rD+U9fbdfQYT+Cvn+Z/M3GP/ACPK/wD27/6REKKKK6z4sKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKqanq1lotlLeaheQWNnEMyXFzKscaD1LMQBXinif8Abe+C/haaSGXxrbajOhwU0qCW7H/fUalf1ranQq1tKcW/RXMalanS/iSS9We7UV8w/wDDxj4N/wDQQ1j/AMFMtH/Dxj4N/wDQQ1j/AMFMtdX9n4v/AJ9S+5nN9fwv/PxfefT1FfMP/Dxj4N/9BDWP/BTLR/w8Y+Df/QQ1j/wUy0f2fi/+fUvuYfX8L/z8X3n09RXzD/w8Y+Df/QQ1j/wUy0f8PGPg3/0ENY/8FMtH9n4v/n1L7mH1/C/8/F959PUV8w/8PGPg3/0ENY/8FMtH/Dxj4N/9BDWP/BTLR/Z+L/59S+5h9fwv/PxfefT1FfMP/Dxj4N/9BDWP/BTLR/w8Y+Df/QQ1j/wUy0f2fi/+fUvuYfX8L/z8X3n09RXzD/w8X+Df/QQ1j/wUy17v8NviJo/xX8Fab4q0CSaXSNQV2geeIxOQrshyp5HKmsauFr0I81WDS80bUsTRrPlpzTfkzp6KKK5TpCiszxB4n0fwnYC+1zVrHRrIuIxc6hcpBHvPRdzkDJwePauc/wCF3/Dn/of/AAv/AODm2/8Ai60jTnJXimyHOEXZux21FcfafGTwBf3cNra+OPDdzczusUUMOr27vI7HCqqh8kkkAAda7CplCUPiVhxlGXwu4UUUVJQUUUUAFFFFABRSMwRSWIAAySe1eHfE79tH4UfC2aW1vPEaazqcfDWGhp9rkU+jMp2KfZmBralRqVpctOLb8jKpVp0VzVJJLzPcqK/P3xd/wVKuGd4/C3gNFQH5bjWb7k/WOIcf9915rqv/AAUk+Ld+7G2h8Oaap6LFp7yY/F5TXsQyTGz1cUvV/wCVzyZ5zhIaJt+i/wAz9TKK/Ka2/wCCjHxjgk3SXOg3C/3H0vA/SQGu28N/8FQvGVpLGNd8HaJqcI+8bCeW1c/Td5gq5ZFjIrRJ/P8AzsTHOsJLdtfL/I/SOivlD4ff8FH/AIY+Knjg1+LUvB10xwXvovPtgf8ArrFkj6sor6b8OeKdH8YaVFqeh6pZ6xp0v3LqxnWaNvbcpIz7V5FbC18O7VYNf13PUo4mjiFelJM1KKKK5TpCiiigAooooAKKKKACiisbxN4y0HwXYm817WLHR7XnEt9cLED9NxGfwpN21ZcISqSUYK7fRHPePfgd4F+KGp2+o+KfDlrrN7bw/Z4pp2cFI9xbaNrDjJJrmf8AhkT4Qf8AQi6d/wB9y/8AxdZerftr/CHSpTGvidr5gcE2VjPKv/fWzB/A1n/8N2fCT/oLah/4LJv8K5nKg3q1+B9ZRwnEdOmoUYVlFbJc6X3HSf8ADInwg/6EXTv++5f/AIuj/hkT4Qf9CLp3/fcv/wAXXN/8N2fCT/oLah/4LJv8KP8Ahuz4Sf8AQW1D/wAFk3+FLmw/l+Bv9X4o7V//ACc6T/hkT4Qf9CLp3/fcv/xdH/DInwg/6EXTv++5f/i65v8A4bs+En/QW1D/AMFk3+FH/Ddnwk/6C2of+Cyb/Cjmw/l+AfV+KO1f/wAnOk/4ZE+EH/Qi6d/33L/8XR/wyJ8IP+hF07/vuX/4uub/AOG7PhJ/0FtQ/wDBZN/hR/w3Z8JP+gtqH/gsm/wo5sP5fgH1fijtX/8AJzpP+GRPhB/0Iunf99y//F0f8MifCD/oRdO/77l/+Lrm/wDhuz4Sf9BbUP8AwWTf4Uf8N2fCT/oLah/4LJv8KObD+X4B9X4o7V//ACc9U+H3wi8H/CsX3/CKaFb6L9u2G5+zlz5mzO3O4npub867CvPPhP8AHjwj8ajqY8LXdxdHTvL+0efavDt37tuNw5+4eleh10Q5XH3Nj5bGxxUK8ljeb2ml+a/Ntpe+u1vkFFFFWcQUUUUAFFFRXNzDZwSTzypDDGpZ5JGCqoHUkngCgCWivnf4k/t4fCX4dyzWsWtSeKNQjJU2+gRi4UMOxmJEY/BjXzz4q/4Kk6xNIy+GvAlnaxjgS6vfNKx99kaqB/30a9WjleLrq8YO3np+Z5lXMsLRdpT18tfyP0Oor8rdQ/4KP/F+8kLQf8I9Yr2WLTWfH/fUhpll/wAFG/jDayBpZfD92ufuyaYVH/jsgru/sHF26ff/AMA4/wC28Lfr93/BP1Vor85vDH/BUfxLbSoPEPgjS7+LozaZdyWz/UBw4/UV778Ov+Chfwo8bPFbaneXng+9fA26zCBBu9BMhZAPdttcVbKsZRV3C68tfyOulmeErOynZ+eh9OUVU0vVrLW7GG9068gv7KYborm1lWSOQeqspII+lW68pq2jPU31QUUUUgCiiigAr5o/al/bT0P4DiTQdFhi8QeNmQMbMv8A6PYgjIa4Yc5PBEY+YjklQQTtfti/tHL+z/8ADkHTHjfxbrJe20uJxuEWAPMuGHcRgjAPVmUdM1+Rt9fXOqX1xe3txLeXlzI009xO5eSWRjlnZjySSck19RlOVrFfv63w9F3/AOAfOZpmTw37mj8XV9v+CdZ8TvjF4y+MWqtf+LteutWbdmO2ZtltB7Rwj5F+uM+pNcbSVZ07TLzWLxbTT7O4v7tvu29pC0sh/wCAqCa+9jGNOPLFWSPiJSlUleTu2VqK7UfBD4jMAR4A8UEHv/Ytz/8AEUv/AAo/4jf9E/8AFP8A4Jbn/wCIqPbU/wCZfeV7Kp/K/uOJortv+FH/ABG/6J/4p/8ABLc//EUf8KP+I3/RP/FP/gluf/iKPbU/5l94eyqfyv7jiaK7b/hR/wARv+if+Kf/AAS3P/xFH/Cj/iN/0T/xT/4Jbn/4ij21P+ZfeHsqn8r+44miu2/4Uf8AEb/on/in/wAEtz/8RR/wo/4jf9E/8U/+CW5/+Io9tT/mX3h7Kp/K/uOJortv+FH/ABG/6J/4p/8ABLc//EUf8KP+I3/RP/FP/gluf/iKPbU/5l94eyqfyv7jih1r9e/2Fv8Ak1bwJ/1xuf8A0qlr8uR8D/iNn/kn/in/AMEtz/8AEV+qf7F+iaj4c/Zo8Fadq1hdaXqEEVwJbS9haGWMm5lI3IwBGQQeR0NfNZ/UhLDRUWn736M+hyOEo4iTkre7+qPbaKKK+CPtz5R/4KWAH9nOHIB/4ntl1HtJX5a+Wn9xfyFfqV/wUr/5N0h/7Dtl/KSvy3r9GyH/AHP5v9D4LPP96Xov1Ow+C8aD4yeAvkX/AJGDT+3/AE8x1+4o6V+HnwX/AOSyeAv+xg0//wBKY6/cMdK8fiL+LT9GerkP8Kfr+gtFFFfIn1AUUUUAFeOftAftS+Df2e9OA1a4Opa/Mm+10KyYG4lHZnJ4jTP8TfgGPFee/thftj23wOtX8MeGGhvvHNzFuLOA8WmRsOJJB/E5HKp/wJuMBvy81vXNQ8S6vearq17PqWp3khluLu6kLySuepYn/wDUOgwK+nyzJ3iUq1fSHRdX/wAA+czHNVh26VHWX4L/AIJ658bv2uviH8cJp7fUNTbRfD7nC6JpTtHCV9JW+9Kf947fRRXioAUAAAAdh0op0aNLIkaKzyOwVEUZZj2AA5J9hX3dKjToR5KcbI+KqValaXPUd2Nor3P4e/sVfF34jQxXNt4XbRbCTBW712UWgIPcRkGQj/gFe1aL/wAEtvE06KdW8d6TZvxlLKwlnx+LMn8q46uY4Si7TqK/3/kddPL8VVV4U3+X5nxFRX3be/8ABLHUUiJtPiLayS9ln0hlU/iJj/KvNvGf/BOb4s+Gonm0saP4piUZ2afdGGbH+5KFBPsGNRDNcFUdlUXzuvzKnluLgrum/lr+R8t103gH4leKfhbrK6r4U1y80O9BBc2smEl9pIzlXHswNUfFXg7XvAuqtpniPRr7Q9QH/LvqFu0TEeq5GGHuMisevSahVjZ6p/NHAnKnK60aP0l/Z0/4KIaR4ymtNA+I8dv4c1iQrHFrMXy2Nw3QeYCSYGPqSU916V9nxyLKiujBlYZDA5BFfgXX1n+yB+2rffCS7s/CXjS7lv8AwPIRHBdyZeXSSTwR3aD1Xkp1XgFa+PzHJFZ1cKv+3f8AL/L7j6rAZw7qliX8/wDP/M/UOioLK9t9Ss4Lu0njubWdFlimhcOkiMMqykcEEEEEVPXxR9gFFFFABTZJFiRndgiKMlmOAB606viP9un9oqeK5l+Gvh26MS7A2t3MLYYhhlbUEdMghn9iq92rKrUVKPMz2soyqtnGLjhaOnVvsur/AMu7J/2hf27DZXVz4f8Ahq8Urxkxz+IZEDoG7i3U8Nj/AJ6NkegPWvi/xB4i1TxXqkupa1qN1q2oSHLXN7KZXP4noPYYFZ1FfP1Ks6rvJn9L5VkuDyekqeGhr1k/ifq/02F60laOi+HNX8SSGPSNKvtVdeq2NrJOR9dgOK3v+FPePf8AoSPEn/gpuP8A4is1FvZHqzxFGm+Wc0n5tHIUV1//AAp7x7/0JHiT/wAFNx/8RR/wp7x7/wBCR4k/8FNx/wDEU+WXYj63hv8An5H70chRXX/8Ke8e/wDQkeJP/BTcf/EUf8Ke8e/9CR4k/wDBTcf/ABFHLLsH1vDf8/I/ejkKK6//AIU949/6EjxJ/wCCm4/+Io/4U949/wChI8Sf+Cm4/wDiKOWXYPreG/5+R+9HIUV1/wDwp7x7/wBCR4k/8FNx/wDEUf8ACnvHv/QkeJP/AAU3H/xFHLLsH1vDf8/I/ej6p/4Jsf6z4g/9uP8A7Xr7er44/wCCfHg3X/Ccnjr+3ND1LRvP+xeV/aFpJB5mPOzt3gZxkZx6ivsevewqtSVz+beL5xqZ3XlB3Xu7f4IhRRRXUfHBRRXxV+2d+2yfAkl74D8AXit4kGYtS1iPDLp3HMUXYzep6J/vfd68LhamLqKnSWv5epy4nE08LTdSo9PzPUP2jv2zvCPwFWbSoMeJPF+35dJtZAFtyRw1xJz5Y77QCx9ADmvzc+Mf7SHj345Xsj+Jdak/s0tui0ayJhsoh2Hlg/OR/ecsfpXmtxcS3c8s88rzzyuZJJZWLO7E5LMx5JJ6k8mo6/RcFldDBpNK8u7/AE7HwOMzGti3Zu0ey/XuHQAdhRU9lZXOp3kNpZ2813dzNtit7eMySSH0VVBJ/AV794C/YN+MHjmKK4k0KDw1aSdJdduBC+P+uShnH4qK9GrXpUFerJL1OClQq1nanFv0PnqivuTSf+CWmvSxg6n8QNOtpO62mmSSj82kX+VSal/wSy1eOInT/iHZTSY4W60p0Gfqsrfyrzv7XwN7e0/B/wCR3/2VjLX9n+K/zPhel6V9KeOf+CfHxe8Hxyz2Wn6f4qtoxknR7r97j/rlKEJPsM188a3oWpeGtTm03V9PutK1GE4ktL2BoZU+qsAfxrvo4mjiFelNP0OGrh6tB/vItHVfC342eNfgxqYvPCOvXGmKWDS2RPmWs/tJCflP1GG9CK/RX9m79vLw18Xp7XQPFMUPhTxZLhIg0n+hXr+kTtyjn/nm/J7Fq/LKggEYIyK5MZltDGr31aXdb/8ABOvCZhWwj913j2e3/AP31BzS1+eX7Gv7cM+mXNh4D+I+oGewkZYNM8Q3T5eBjwsNwx6oeiyHkcBsjBH6GA5FfnOLwdXBVPZ1F6Puff4XFU8XT56fzXYWiiiuE7D8d/2yvilL8VP2gPElyk3m6XpEp0ewUHKiOEkOw/3pfMb6bfSvEafPM9zPLNIxeWV2kdj1LE5J/Mmmjkiv2KjSjRpxpx2Ssfk9ao61SVSW7Z7b+yt+zRf/ALRvjSa3kml07wvpm2TVNQjUb/m+7DFnjzGwTk5CgEkHIB/Vr4b/AAn8J/CXQo9J8KaJa6RaqoDtCmZZj/ekkPzO3uxNeYfsM+CLXwZ+zV4TeKNVutZibV7qQdXeY5XP0jEa/wDAa99r86zXHVMTXlTT9yLtb06n32WYKGHoxnb3mr39egmKMUtFeEe0JijFLRQAmKMUtFACYoxS0UAJijFLRQAmKWiigAooooA+Uf8AgpX/AMm6Q/8AYdsv5SV+W9fqR/wUr/5N0h/7Dtl/KSvy3r9GyH/c/m/0Pgs8/wB6Xov1Oy+C/wDyWTwF/wBjBp//AKUx1+4Y6V+HnwX/AOSyeAv+xg0//wBKY6/cMdK8fiL+LT9GerkP8Kfr+gtFFFfIn1AV4l+1j+0Ta/s9/Dh76DyrjxNqRa20i0k5Bkx80rj+5GCCfUlV/ir2i5uIrS3knmkWKGNS7yOcKqgZJJ7ACvxm/ad+Nc/x3+Lura+srHRoCbLSIT0S1Qna2OxkOXP+8B2Fe3lOB+uV/f8Ahjq/0R4+Z4z6pR934paL/M8z1jWL7xDq15qmp3c1/qV7M09zdXDbpJZGOWZj6k/4VTor2L9mH9nbUv2iPHy6bG0ll4esNs+raig5ijJ+WNO3mPggegDMemD+j1KkKFNzm7RR+f06c69RQgrtkP7Pn7M3iz9ofXGh0eMafods4W+1u6QmGDvsUdZJMfwjpkFio6/pz8EP2VfAHwKtYpNH0tb/AF0KBLrmoqJbpzjnacYjX/ZQD3z1r0fwb4N0bwB4asNA0DT4dM0mxjEUFtCMBR3JPUknJLHkkkmtqvzjH5rWxjcYvlh2/wA/6sfoGCyylhEpNXn3/wAhMUtFFeIewFFFFAHP+NfAHhz4jaJLpHibRrPW9Ok6wXkQcKfVT1VvdSCPWvz3/aa/4J96h4FtrvxL8OPtOt6HEDJcaJITJeWq9S0R6zIP7p+cD+/X6UUhGa9HB4+tgpXpvTt0ODFYKji42qLXv1PwK60vSvvr9vP9kWGG1v8A4n+C7ERGPM2vaZbrgMv8V3Go6EdZAOo+fqGz8CV+lYPF08ZSVWn812Z+e4rCzwlR05/J9z7h/wCCfP7UEmh6ra/C3xNdltMvGK6DczN/x7zHk2pJ/gfkp6Nlf4lA/RTrX4GwzSW00c0MrwTRsHjljbayMDlWU9iCAQfUV+x/7J/xuHx2+Dml61cuh120JsNWjXjFygGXA7B1KuP94jtXyOe4FU5LE01o9/Xv8/z9T6nJca6kfq9R6rb07fI9kooor5I+oOb+I/jK3+HngPXvEt0A0Ol2Ut1sP8bKp2r+LYH41+PGr6tea/q17qmozNcahezvc3ErHl5HYsx/Mmv0j/by1mXS/wBnu/t42KjUNQtLR8d18zzCP/IdfmjXjY2V5qPY/evD/CRp4KrimvenK3yil+rYV9b/ALJP7Ilr8QdNg8aeNYXfQpGzp2lZK/bADgyykc+XkEKoxuxk/LgH5g8HeHW8X+L9D0JWKHU7+Cy3DqokkVSfwBJr9lNL0220bTbWwsoVt7O1iWCGJBhURQFVR7AAVOEoqpJylsjp41zutltCGGwsuWdS92t0l28336WYzSNF0/QNPisdMsrfTrKIYjt7WJYo0HsqgAVcxS0V7Z/Pzk5O7d2JijFLRQSJijFLRQAmKMUtFACYoxS0UAFFFFABRRWP4v8AFOn+CPC+q+INWmFvpumW0l3cSHsiKScep4wB3JFNJydkJtJXZ88ftw/tOt8E/B8fh7w/chPGmtxMIZEOWsLfo1x/vE5VPfJ/h5/Kp3aV2d2Z3YlmZySzEnJJJ6knnNdZ8WPiXqnxg+IWteLtXJF1qMxdISci3hHEUS+yrge5ye9cjX6ll2CjgqKj9p7+v/APzXMMY8ZWcvsrb+vMK9+/Zp/Y+8T/ALQdwmpyO2geDo32yavLHue4IOCluh++exc/KvuRitD9jf8AZZl+P3imTVNajlh8EaTKBdupKm9m4ItkbsMYLsOgIA5bI/V3StKs9D0220/T7WGysbaNYYbeBAkcaKMBVUcAAdq8zNc2+rP2ND4+r7f8E9HLMr+sL21b4ei7/wDAOE+EP7PvgX4Iaatt4W0SG3uiu2bU5x5t5ce7ynn/AICMKOwFei4xS0V8HOpOrJzm7vzPt4QjTiowVkFFFFZlida4/wCJfwg8IfF/Rjpni3QrXV4ACI5JVxNAT/FHIMMh+hrsaKuM5QkpRdmiZRjNcsldH5W/tP8A7Deu/BaK68ReGJJ/Eng1CXlLLm809fWUKMPGP+eigY/iA618t1++kkazRsjqHRhgqwyCPSvzK/bk/ZHi+Fd4/jvwfaeX4SvJgt9YRD5dNmc8Mg7QuTjHRGIHRgB9xlWbus1QxD97o+/k/P8AM+MzPKlRTrUPh6rt6eR8gEAgggEHgg96/R3/AIJ+ftQy+L9PT4Z+KLwy61YQ7tHvJmy11bIOYWJ6vGOQerJ7oSfzirS8N+ItR8IeINN1zR7lrPVdOuEurWdf4JFORn1HYjuCR3r3cdg4Y2i6ct+j7M8XBYqWEqqotuq7o/eSiuH+CvxRsfjN8MdA8XWCiJNRtw01vnJgnUlZYj/uuGHuMHvRX5VOEqcnCSs0fpsJKcVKOzPxDkjaKR43Uo6MVZT1BBwR+dIOor2D9rf4YyfCn4++KdMEPladfXB1XTyFwrQTkvhf91/MT/gNePV+wUqka1ONSOzVz8pq03SqSpy3TsfsD+xJ4utfF37M/gtoJFabTLU6VcoDyksDFMH6rsb6MK91r8if2Q/2obj9nfxbcQaikt74O1dk/tC3iG6S3kHC3Ea9yBwy/wASgd1Gf1a8G+ONA+IWhW+s+G9WtdZ0ycZS5tJA6/Q91I7qQCO4r83zXBVMNXlO3uyd0/XofoGW4yGJoxjf3oqzX6m5RSZHqKMj1FeIewLRSZHqKMj1FAC0UmR6ijI9RQAtFJkeooyPUUALRSZB70tABRRRQAUUUUAfKP8AwUr/AOTdIf8AsO2X8pK/Lev1I/4KV/8AJukP/Ydsv5SV+W9fo2Q/7n83+h8Fnn+9L0X6nZfBf/ksngL/ALGDT/8A0pjr9wx0r8PPgv8A8lk8Bf8AYwaf/wClMdfuGOlePxF/Fp+jPVyH+FP1/QWiiivkT6g+b/2+fig/w6/Z/wBSs7SYw6n4jlGkQlGwyxuC07D/ALZqy/8AAxX5M4A6DA9BX2l/wU/8YPqHxK8JeGkkzBpmmPeug7STybRn/gMP/j1fFtfpWS0FSwkZdZa/5H57nFZ1cU49I6EtraT391Da2sL3FzPIsUUMYy0jsQFUe5JA/Gv2d/Zq+Cln8B/hRpXh2NUfVHUXWqXK/wDLe7cDec91XhF/2VFfnR+wP8O08e/tF6Tc3EQlsvD0EmryA9DIuEh/J3Df8Ar9aq8XiDFNyjho7LV/oevkWGSjLEPd6L9RaKKK+PPqwooooAKKKKACiiigCOeCO5heKVFkidSrI4yrA8EEdxX46/tbfBAfAn4x6jpNlEU8P6gv9o6T6JCzENDn/pm4K/7uw96/Y6vkb/gpR8Ok8S/BSz8UxRZvfDV8kjSDr9mnIikH03mJv+A172TYp4fFKD2lp/l/XmeJm2GVfDOXWOv+Z+YVfWf/AATg+J7+EfjRc+FbiUrp3ie1KIhOALuEF4z9Snmr/wB818mV0Pw78Vy+BPH/AIa8Rwna+k6lb3n1VJFLD8V3D8a+/wAXRWIoTpPqvx6fifD4Ws6FeFRdH+HU/dWimQypNEkkbB0YBlZehB6Gn1+RH6mfOH7fWmyX37P800YytnqlpO/H8JYx/wA5BX5sV+wfxk8DD4lfC7xN4Z4Euo2UkcJPQTAboifo6qa/H+aGW2mkhnjaGeNikkTjBRwcMp9wQR+FeLjY2mpdz998P8VGpl9TD/ahK/yklb8Uzd+HviJPCHj7w1rsufJ03U7a7kx/cSVS3/joNfslBNHcQpLE6yROoZXU5DA8gg1+JvXryPevvX9jP9qOw1TQrDwB4svktNXs1EGl3ty+Eu4R9yEsekij5Rn7wAxyDTwdVRbg+pHHeU1sZQp42grundSS35X1+XX1v0PsGikzS17J+ChRRRQAUUUUAFFFFABRRRQAUUUUAFfGf/BTH4nt4e+Gui+C7SbZceIbkzXQU8/ZYCGIPs0hj/75NfZlfk//AMFC/F7+Jv2ktSsRJvt9CsbbT4x2DFfOf9ZQPwr3MmoKtjIt7R1/y/E8bN6zo4WVt5af18j5pra8F+EdR8feLtG8N6RGJNS1W6jtIAegZjjcf9lRlj7Kaxa+x/8Agmb8Ok8QfFLXvF1zEHh8P2Qgtye1xcZGR7iNHH/A6/QMZX+q0J1uy/Hp+J8NhKH1mvGl3f4dT9A/hX8N9J+EngHRvCmix7LHToBH5hGGmc8vK3+07EsfrXWUUV+Syk5ycpO7Z+oRioJRjsgoooqSgooooAKKKKACs3xJ4e07xboGoaLq1rHfaZfwPbXNvKMrJGwwwP4GtKimm07oTSasz8Q/jf8ACu8+C3xS17whds0qWM261uH6z2zjdDJ9Spwf9pWrha/QL/gqH8Oo2sPB/ju3ixLFK+jXkg7owMsOfoyyj/gdfn7X6tl+J+tYaFV79fVH5ljsP9WxEqa26ejPu3/gmD8UHt9V8U/D66mPkzxjWbBGbgOu2O4UfUGJsezGivmz9k/xg3gf9ozwFqIfy4ZdRXT5yehjuAYTn8XU/gKK+MzzD+zxXPFfEr/PY+uyav7TDcsn8Lt+p+hf7bf7Nz/HT4fx6jokCv4w0EPNZKMA3cRwZLYn1bAZc9GUDgMa/J2aGS3mkiljeGWNijxyKVZGBwVIPIIIIIPQiv3z618m/tXfsNaf8Ybi68VeD3t9E8YsC9xDINtrqRA6uQPkl/6aAEH+IfxDbKM0jh17Cu/d6Pt/wDHNctdd+3or3uq7/wDBPy7rY8MeMde8FX5vfD2t6joV4es+nXTwM312kZ/HNWfHXw+8SfDPXJNH8U6Ld6HqCkgRXce0SD+9G4+V191JFc9X3d41I6apnxXvU5dmj1QftVfGFQAPiR4gwOObkH/2Wl/4ar+MP/RSPEH/AIED/wCJryqisfq1D/n2vuRt9Zrfzv72eq/8NV/GH/opHiD/AMCB/wDE0f8ADVfxh/6KR4g/8CB/8TXlVFH1ah/z7X3IPrNb+d/ez1X/AIar+MP/AEUjxB/4ED/4mj/hqv4w/wDRSPEH/gQP/ia8qoo+rUP+fa+5B9Zrfzv72eq/8NV/GH/opHiD/wACB/8AE0f8NV/GH/opHiD/AMCB/wDE15VRR9Wof8+19yD6zW/nf3s9r0T9tD406DMskXj2+uwP+Wd/BBcKfruTP61718Lv+CnWsWU8Nr4/8NW+o2hIVtR0P9zMo7sYXJVvwZfpXw1RXNVy7CVlaVNfLT8jelj8VRd4zfz1/M/cb4Y/Frwn8YvDy6z4S1iDVbPIWVUyssDkfcljOGRvYjntkV2Ffhn8NPif4k+EXiu28ReF9SfT9QhwHHWK4jzkxyp0dD6Hp1BB5r9dP2cP2hNG/aH8CLrNgostVtSINT0tn3PazYzwf4kbkq3cZB5BFfEZllUsF+8g7w/Fev8AmfZ5fmccZ7k9J/n6HrFFFFeAe2fKP/BSv/k3SH/sO2X8pK/Lev1I/wCClf8AybpD/wBh2y/lJX5b1+jZD/ufzf6HwWef70vRfqdl8F/+SyeAv+xg0/8A9KY6/cMdK/Dz4L/8lk8Bf9jBp/8A6Ux1+4Y6V4/EX8Wn6M9XIf4U/X9BaQ0tIelfIn1B+Rv7e+pHUf2pfFalgUtYbO2XHYC3RiPzdq+fK9x/bc/5Ok8d/wDXe3/9Joq8Or9bwSthaS/ur8j8uxjviaj83+Z99/8ABLHQoynxE1pk/e77Oxjf2AkkYf8Ajy19918Pf8EtP+RH8ef9haD/ANJxX3DX55m7bxtS/l+SPvMrSWDp28/zYUUUV456oUUUUAFFFFABRRRQAV5x+0f4fTxR8BPiDpsihvN0O7ZAf76xM6n/AL6UV6PXI/F3/klPjP8A7At7/wCk71tRbjUi13RnVSlCSfY/DZX8xVf+8A3502dd0Eq+qMP0pLb/AI9of+ua/wAhT2+6fpX7Efkp+5Pwh1Rtb+FPgzUHfzZLvRbOdn/vFoEJP5111edfs5/8kC+HP/YvWH/ohK9Fr8drLlqSS7s/WaT5qcW+yE61+ef7cvwFm8HeLpfHmkW5bQdalBvgg4tbw9WPosvXP9/cP4hX6G1wPxx8aeFPA3w11i+8ZQxXuiyxG2bT3UO16zA4hVT1ZsfhgnIxmuGvTjUg1LQ+s4dzPEZZmEJ4eLlze64r7SfRefVf5XPyHoPPXmrGozW1xqF1LZ2xsrN5XaG2aUymFCSVQuQC2BgbiOcZqvXzh/Uqd1c9X8F/tTfFHwFZJZaZ4ruJ7KMBUt9SjS7VAOgUyAsB7A103/Dc3xe/6DOnf+CuKvAqK1VWotFJnj1Mmy2tJzqYaDb68q/yPff+G5vi9/0GdO/8FcVH/Dc3xe/6DOnf+CuKvAqKftqn8zM/7Byr/oFh/wCAr/I99/4bm+L3/QZ07/wVxUf8NzfF7/oM6d/4K4q8Coo9tU/mYf2DlX/QLD/wFf5Hvv8Aw3N8Xv8AoM6d/wCCuKj/AIbm+L3/AEGdO/8ABXFXgVFHtqn8zD+wcq/6BYf+Ar/I99/4bm+L3/QZ07/wVxUf8NzfF7/oM6d/4K4q8Coo9tU/mYf2DlX/AECw/wDAV/kfov8AsW/HXxf8Z38XDxVe212NO+y/Z/s9qsO3f5u7O3r91a+n6+If+CbH+s+IP/bj/wC16+3q9zDScqSbZ/PnFWHpYXOK1GhFRiuWySsvhi9hD0r8Uf2kdUbWP2gfiNdNn5teuoxk5wEfyx+iV+1xr8Q/jtC1v8b/AIhRuCrL4gv8g/8AXdz/AFr7bh1fvqj8v1PyrPn+6gvP9Dhq/Tf/AIJkaHFZfA/W9TC4mv8AXZgxx1WOKNF5+u78zX5kV+pn/BNm5Wf9nExjrBrd5G31Oxv5MK9nPm1g9O6PIyRJ4v5M+qqKKK/OT78KKKKACiiigAooooAKKKKAPnr9vjRItY/Zc8WyOoMlg1rfRnGcMlxGDj/gLMPxNfkeRg1+wX7b0yw/ssfEEscbrONB9WniA/nX4+t94/Wv0Dh5v6tJf3n+SPhc9X+0Rfl+rLejX7aVrOn3yMUe1uobgMpwQUdW4/KiqscbSyJGoy7sFUepJwKK+gq0qdRpzPFpValNNQP30ooor8fP1Qx/E/g/Q/Gulvpuv6RY61YP1tr+3WZPrhgcH3FeB+J/+Cevwa8RTtLb6Pf6AzdV0nUJETPsj71H4CvpSiumlia1D+FNr0Zz1cPRrfxIJ+qPkQ/8EyPhdnjWfFI/7fYf/jNH/Dsj4Xf9BnxT/wCBkH/xmvruiur+08Z/z9Zzf2dhP+faPkT/AIdkfC7/AKDPin/wMg/+M0f8OyPhd/0GfFP/AIGQf/Ga+u6KP7Txn/P1h/Z2E/59o+RP+HZHwu/6DPin/wADIP8A4zR/w7I+F3/QZ8U/+BkH/wAZr67oo/tPGf8AP1h/Z2E/59o+RP8Ah2R8Lv8AoM+Kf/AyD/4zR/w7I+F3/QZ8U/8AgZB/8Zr67oo/tPGf8/WH9nYT/n2j4W8c/wDBLvR5rOWTwf4yvrS8AylvrcSTQufQvGFZfrhvpXxD8UfhN4p+Dfid9B8WaW+nXoXzInB3w3MeceZE44df1B4IBr9x68n/AGmPgZp/x6+F2o6JNDGus26Nc6TeFRuguQDtGf7r/dYdwfUCvVwOd1qdRRxD5ovr1R5mMyejODlQVpL7mfjDXrH7MPxsufgR8W9K13zXGjXDCy1eAHiS1dhlsesZw4+hHc15TLFJBK8U0ZimjYo8bdVYHBB9wQRTSAwIPIPBHtX3dWnGtB056pnxVOpKjNTjuj984ZkuIUljdZI3UMrqchgeQRT68V/Y28bS+PP2bvBV9cy+deW1qdOnYnJLQOYgT7lVU/jXtVfkNam6NSVN9G19x+qUqiq041F1Vz5R/wCClf8AybpD/wBh2y/lJX5b1+pH/BSv/k3SH/sO2X8pK/Lev0HIf9z+b/Q+Hzz/AHpei/U7L4L/APJZPAX/AGMGn/8ApTHX7hjpX4efBf8A5LJ4C/7GDT//AEpjr9wx0rx+Iv4tP0Z6uQ/wp+v6C0h6UtIelfIn1B+Pf7bn/J0njv8A672//pNFXh1e4/tuf8nSeO/+u9v/AOk0VeHV+uYP/dqf+Ffkj8sxf+8VP8T/ADP0V/4Jaf8AIj+PP+wtB/6TivuGvh7/AIJaf8iP48/7C0H/AKTivuGvzrNv99qfL8kff5Z/udP0/UKKKK8g9QKKKKACiiigAooooAK5H4u/8kp8Z/8AYFvf/Sd666uR+Lv/ACSnxn/2Bb3/ANJ3rSl8cfVET+Fn4Z23/HtD/wBc1/kKe33T9KZbf8e0P/XNf5Cnt90/Sv2Q/JD9sv2c/wDkgXw5/wCxesP/AEQlei151+zn/wAkC+HP/YvWH/ohK9Fr8er/AMafq/zP1ih/Cj6L8hCcV+XP7W3xsl+L/wATrqG0uC/hrRJHs9PRT8kjA4ln9y7DAP8AdVfU199/tJ+N5fh78EPFus28nlXi2Zt7Zs4ImlIiQj3BfP4V+SqqFUKOgGBmvDxtRq1NH7T4f5ZCbqZjUV3H3Y+TteT+5pfNhWhoHh/U/FOsWulaPYXGp6lctshtbVC8jn2HoOpJ4Hcis8naCTnA54r9Pv2S/gDafB/wHbahfWqnxbq8KzX07jLwIfmW3U9goI3Y6tknoMcNCi60rdD9D4gzynkWF9rJc05aRXd935Lr8l1PnTwV/wAE7/FmsWkdx4k8Q2Hh5nGTaW0RvJU9mYMqA/Qt9a6v/h2zD/0UCb/wUr/8dr7Yor11hKK6H4hV40zupJyjVUV2UY2/FN/ifE//AA7Zh/6KBN/4KV/+O0f8O2Yf+igTf+Clf/jtfbFFP6rR/l/My/1wzz/oI/8AJYf/ACJ8T/8ADtmH/ooE3/gpX/47R/w7Zh/6KBN/4KV/+O19sUUfVaP8v5h/rhnn/QR/5LD/AORPif8A4dsw/wDRQJv/AAUr/wDHaP8Ah2zD/wBFAm/8FK//AB2vtiij6rR/l/MP9cM8/wCgj/yWH/yJ8T/8O2Yf+igTf+Clf/jtH/DtmH/ooE3/AIKV/wDjtfbFFH1Wj/L+Yf64Z5/0Ef8AksP/AJE8S/Zu/ZqT9ntvEBTxA+u/2t5Gd1oIPK8vf6M2c7/bpXttFFdEIKC5Y7HzWMxlfMK8sTiZc05Wu7JbKy2stkIelfjn+2b4dfwz+0348gYELdXiX6E91miR/wD0IsPwr9ja/OX/AIKffD9tP8a+FPGcMWINRtH0y5cDpLES8efqjuP+AV9NkNVU8Xyv7Sa/X9D5POqTnheZfZd/0PiOv0H/AOCW3jGOTRvHPhSSQCaG5g1SGM9Sjp5TkfQxp/31X58V7H+yT8W0+DXx00DWbubydHvCdM1JicKsEpA3n2Rwj/RTX2WZUHicLOEd918tT5LLq6w+JhN7bP5n7J0UisHUEEEHkEUtflR+mBRRRQAUUUUAFFFFABRRSHigD5L/AOClXjFND+A9poayAXOu6rBF5fcxQ5mc/mkY/wCBV+X1fTv/AAUD+LyfEj43PoljOJtI8KxNp6FGyr3TENcMPoQkf1javmKv0/KKDw+EipbvX7/+BY/Oc1rqvipNbLT7v+CdZ8JPDbeMfip4N0NASdQ1i0gOOymVSx/BQx/Civc/+Cd3gB/F37QcGsyRb7Lw1ZS3zMw+XzpAYYh9fmkb/gFFeDneNqUsQqdN7LX5nt5NhYToOpNbvQ/Veiiivjj6sKKKKACiiigAooooAKKKKACiiigApD0pa8u/aO+NunfAj4X6p4gupYzqbRtb6XZsfmubpgdigei/eY9lU+1aU6cqs1TgrtmdScaUXObskfkb8aVtV+MfjsWO37GNevvJ29Nv2h+n61xlPmnluZpJp5DNPK5kkkbq7E5Zj9SSaYSAMngDkmv2GEeSKj2PymcueTl3P1Q/4Jvb/wDhm2Ldnb/bF7sz6bl6fjmvqavEf2L/AAXJ4H/Zs8F2lxEYbu7tm1KZSMHM7tKM++1lH4V7dX5RjpKeKqSW13+Z+nYOLhhqcXvZfkfKP/BSv/k3SH/sO2X8pK/Lev1I/wCClf8AybpD/wBh2y/lJX5b19xkP+5/N/ofHZ5/vS9F+p2XwX/5LJ4C/wCxg0//ANKY6/cMdK/Dz4L/APJZPAX/AGMGn/8ApTHX7hjpXj8Rfxafoz1ch/hT9f0FpD0paQ9K+RPqD8e/23P+TpPHf/Xe3/8ASaKvDq9x/bc/5Ok8d/8AXe3/APSaKvDq/XMH/u1P/CvyR+WYv/eKn+J/mfor/wAEtP8AkR/Hn/YWg/8AScV9w18Pf8EtP+RH8ef9haD/ANJxX3DX51m3++1Pl+SPv8s/3On6fqFFFFeQeoFFFFABRRRQAUUUUAFcj8Xf+SU+M/8AsC3v/pO9ddXI/F3/AJJT4z/7At7/AOk71pS+OPqiJ/Cz8M7b/j2h/wCua/yFPb7p+lMtv+PaH/rmv8hT2+6fpX7Ifkh+2X7Of/JAvhz/ANi9Yf8AohK9Frzr9nP/AJIF8Of+xesP/RCV6LX49X/jT9X+Z+sUP4UfRfkfNP8AwUCuJIfgIiIxCzaxaI4HcDe381H5V+b9fp3+2/4dfX/2d9eljXfJpk1vqAA67UlAc/gjsa/MU8GvnMav3vyP6N4CnGWUuK3U3f7onV/CXSoNc+KvgzT7raba51mzjlDdCpmXIP1xj8a/YkV+K+i6vceH9Z0/VbTi6sLmK7h/343Dr+qiv2K8B+M9O+Ifg/SfEekyiWw1G3WeM55XP3kPoytlSOxBrfAte8up854iUanNh6/2PeXo9H+K/I36KKK9U/GwooooAKKKKACiiigAooooAKKKKACvIP2rfhAfjX8Ete0G2jD6xCov9Mz1+0xZZV/4GNyf8Dr1+k61rSqSozjUjunczqU41YOEtnofgWysjFXRo3UkMjjDKR1BHYg8UhAIIIyDwQa+tf8AgoB+zrJ8OPHb+OdFtSPDPiGYtcrGvy2d8clgfRZeWH+1vHcV8lV+s4bEQxVKNWGz/qx+XYihLDVXSn0P08/YH/aYi+JHg+HwJr92P+Eq0OALbSTN81/ZrwrA93jGFYdSNrdzj66r8GvDviLU/COu2GtaNey6bqtjKs9tdQHDxuOhHr6EHggkHg1+pn7K/wC2hoXxvsrbQtfkg0Lx0ihTas22G/x/Hbk9+5jPzDtuHNfF5vlcqUniKK917rt/wPyPr8rzKNWKoVn7y28/+D+Z9M0UnWlr5U+mCiiigAooooAK+fv2xf2k7f4CfD6S306eN/GesRvDpkHBMA6PcsP7qZ4z95sDpnF/9pP9q/wv+z3o8kEkiax4umjzZ6HDJ8/I4kmI/wBXH7nluig9R+T3xC+IOvfFLxdf+JfEl82oateNl3Iwkaj7sca/woo4Cj9SST9LlWVyxMlWqq0F+P8AwD57M8yjh4ulSfvv8P8AgnPSSPNI8kjtLI7FndzlmYnJJPck5JNNJABJOAOpNFe9/sdfs8y/Hn4nQm/t2PhHRXS61WQj5ZjnMdsD6uR83ogb1FfeVq0MPTdWeyPiaNKdeoqcN2fcP7APwdk+GXwSh1fUIDDrXiiRdSmVxh47fbi3Q/8AACXx2Mpor6YjjWJFRFCqowAowAKK/JsRWliKsqst2z9QoUY0KUaUdkeT/HL9pvwd+z5c6PB4qGpF9VSV7f7BaeeMRlA275hj764/GvLv+Hk3wh/u+Iv/AAVf/Z15D/wVQ/5DXw2/699Q/wDQrevhKvrcvyjDYnDQq1L3d+vmz5bHZpiMPiJUoWsrdPJH6l/8PJvhD/d8Rf8Agq/+zo/4eTfCH+74i/8ABV/9nX5aUV6P9g4Pz+//AIBwf23ivL7v+CfqX/w8m+EP93xF/wCCr/7Oj/h5N8If7viL/wAFX/2dflpRR/YOD8/v/wCAH9t4ry+7/gn6l/8ADyb4Q/3fEX/gq/8As6P+Hk3wh/u+Iv8AwVf/AGdflpRR/YOD8/v/AOAH9t4ry+7/AIJ+pf8Aw8m+EP8Ad8Rf+Cr/AOzo/wCHk3wh/u+Iv/BV/wDZ1+WlFH9g4Pz+/wD4Af23ivL7v+CfqX/w8m+EP93xF/4Kv/s6P+Hk3wh/u+Iv/BV/9nX5aUUf2Dg/P7/+AH9t4ry+7/gn6PeOf+Cn/hOysZE8I+F9V1e+KkJJqmy0gU9iQrO7D2AH1r4Z+Lvxm8VfHDxS2u+K9Q+1Tqpjt7aFdlvaRk52RJk4HqTknuTxXD0V6GFy7D4N81KOvd6s4cTj8RilapLTt0CvUf2bPgxdfHX4taR4cSJzpSOLvVZ1HEVohG/nsXOEHu3sa5HwB8PfEHxR8U2fh3wzpsuqarcn5Y04WNe8kjdEQd2P6nAr9cv2ZP2c9J/Z18CjTIJEv9evSs2q6mFx58oHCIDyI0yQo9yTyTXNmmYRwdJxi/fe3l5nRluBli6ilJe4t/8AI9dt7eO0t44YUWKKNQiIgwFUDAAHoBUlFFfmR+inyj/wUr/5N0h/7Dtl/KSvy3r9SP8AgpX/AMm6Q/8AYdsv5SV+W9fo2Q/7n83+h8Fnn+9L0X6nZfBf/ksngL/sYNP/APSmOv3DHSvw8+C//JZPAX/Ywaf/AOlMdfuGOlePxF/Fp+jPVyH+FP1/QWkPSlpD0r5E+oPx7/bc/wCTpPHf/Xe3/wDSaKvDq9x/bc/5Ok8d/wDXe3/9Joq8Or9cwf8Au1P/AAr8kflmL/3ip/if5n6K/wDBLT/kR/Hn/YWg/wDScV9w18Pf8EtP+RH8ef8AYWg/9JxX3DX51m3++1Pl+SPv8s/3On6fqFFFFeQeoFFFFABRRRQAUUUUAFcj8Xf+SU+M/wDsC3v/AKTvXXVyPxd/5JT4z/7At7/6TvWlL44+qIn8LPwztv8Aj2h/65r/ACFPb7p+lMtv+PaH/rmv8hT2+6fpX7Ifkh+2X7Of/JAvhz/2L1h/6ISvRa86/Zz/AOSBfDn/ALF6w/8ARCV6LX49X/jT9X+Z+sUP4UfRfkZ3iLQrTxPoGpaPfp5tlf20lrOnqjqVb9DX49eP/BGofDbxprHhnVFIvNMuGgLkYEqdUkHsylWH1r9lq+af2xf2aZPi1o0fibw5bq3i3TIijQLgG/txk+X/AL6kkoT1yV7jHlYqi6keaO6P0ng3O4ZXi5YfEO1OpbXtJbP0ez+T2R+b9e3/ALOH7UGsfAe9ksZoH1jwpdSeZPp2/a8LnrLCTwGPdTw2Ox5rxOaGS3mkimjeKWNijxyKVZGBwVIPIIPBB6UyvFjOUHzRep++4zB4fMKEsPiY80H/AFddn5n6veDP2p/hf43tY5bXxdYWEzDLWuqyC0lQ+hEmAfwJHvXVf8Lf8Cf9Dr4d/wDBrB/8XX47kZGDyPQ0nlr/AHV/Ku9Y6fVH5tU8PcHKTdOvJLs0n+Oh+xP/AAt/wJ/0Ovh3/wAGsH/xdH/C3/An/Q6+Hf8Awawf/F1+O3lr/dX8qPLX+6v5U/r0v5TL/iHeG/6CJfcv8z9if+Fv+BP+h18O/wDg1g/+Lo/4W/4E/wCh18O/+DWD/wCLr8dvLX+6v5UeWv8AdX8qPr0v5Q/4h3hv+giX3L/M/Yn/AIW/4E/6HXw7/wCDWD/4uj/hb/gT/odfDv8A4NYP/i6/Hby1/ur+VHlr/dX8qPr0v5Q/4h3hv+giX3L/ADP2J/4W/wCBP+h18O/+DWD/AOLo/wCFv+BP+h18O/8Ag1g/+Lr8dvLX+6v5UeWv91fyo+vS/lD/AIh3hv8AoIl9y/zP2f0DxhoPivz/AOxdb07WPIx5v2C7jn8vOcbtpOM4OM+hrYr4g/4JrqFk+IOAB/x49B/13r7fr0qNR1IKbPyrO8ujlOYVMHCXMo21fmk/1CiiitjwjC8ceCtH+IvhTU/Dmv2aX+k6jCYZ4W4yD0IPZgcEEcggGvyB/aP/AGc9e/Z38Ztp18sl7oN2zNpWrhfluYxzsbHCyqPvL3+8ODx+zdc18Q/h14f+KfhS98OeJtOi1PS7ofNHJwyMPuujdUcdQw5FexluYzwM9dYPdfqvM8nMMBHGw00ktn+jPwupyO0bq6MUdCGVlOCpHIIPYj1r6K/aT/Ys8V/Ay4udW0tJ/E3gsEsuowx5ntF9LlFHGP8Anoo2nvt6V85g5AI5B6EV+k0K9PEwVSk7o/Pq1Gph58lRWZ9V/BT/AIKF+OvhxDBpniiIeONGjAVZLmXy7+JfabBEn0cZ/wBqvsPwH+3r8H/G0MQuPEDeGb1sA2uuwmDB/wCug3Rn/vqvyRpc4rysTk2FxD5rcr8v8tj08Pm2JoLlvzLz/wAz9z9L+J3g/W41k07xVot/GwyGttRhkB/Jqlv/AIieFdKjMl94l0ezjAyXuL+JB+ZavwoMMZOfLTPrtGaTyY858tM+u0V5f+rkL/xX93/BPS/t+dv4f4/8A/YHxx+2/wDB3wPHKH8Wwa5dJ/y66GjXjt/wJfkH4sK+SPjL/wAFIvFfi6GfTfAmnDwjYOCp1G4ZZ75h6r/BF+G4+hFfHHbHaivSw+S4Wg+Zrmfn/kefXzfE1lyp8q8v8yxqGoXWrX1xe31zNe3tw5lmubiQySSuerMxJJPuar0V7T+z3+yn4x/aC1GKawgbSPC6vtuNfu4z5QA6rCvHnP7D5R3I6V7FWrToQc6jskeTTpzrz5IK7Zx/wb+DniL44+N7Xw14ct90r4kuryRSYbKHOGlkPoOw6scAe37DfBv4R6F8EfAWn+FtAiItrcF5rmQDzbqZvvzSEdWY/gAABwBUPwa+Cnhf4F+EYtA8M2fkxkiS5vJcNcXcuMGSV8cn0HRRwABXe1+dZnmcsdLlhpBfj5s++y7Lo4OPNLWb/DyQUUUV4R7R8M/8FI/ht4s8fav4Afwz4Z1bxAlrBfCdtNs3nERZoNobaDjO04+hr4y/4Z1+Kn/RN/FP/gpm/wDia/bOkxX0WFzqphaMaMYJpf53PAxOUU8TVlVlJps/E3/hnX4qf9E38U/+Cmb/AOJo/wCGdfip/wBE38U/+Cmb/wCJr9ssUYrr/wBYq3/Ptfic39g0v53+B+Jv/DOvxU/6Jv4p/wDBTN/8TR/wzr8VP+ib+Kf/AAUzf/E1+2WKMUf6xVv+fa/EP7Bpfzv8D8Tf+Gdfip/0TfxT/wCCmb/4mj/hnX4qf9E38U/+Cmb/AOJr9ssUYo/1irf8+1+If2DS/nf4H4m/8M6/FT/om/in/wAFM3/xNH/DOvxU/wCib+Kf/BTN/wDE1+2WKMUf6xVv+fa/EP7Bpfzv8D8Tf+Gdfip/0TfxT/4KZv8A4mj/AIZ1+Kn/AETfxT/4KZv/AImv2yxRij/WKt/z7X4h/YNL+d/gfjJo/wCyZ8YtcuFht/h1rcLE43XkS2yD6tIyivefhd/wTM8VaxcQ3PjvXLTw9Y5y9lpbC6umHcbyBGn1G/6V+kWAe1LXNVz7FVFaCUfT/gm9LJMNB3m3L+vI4X4S/BTwf8EtA/srwnpEdhG+GuLpz5lxcsP4pZDyx9B0GeAK7qiivnpzlUk5Td2z3oQjTiowVkgoooqCzwH9tn4TeJvjN8Go/D/hSyiv9UXVba6MUtwkA8tA+47nIH8Q4r4Q/wCHf/xu/wChZsf/AAb2/wD8VX620V7OEzWvg6fsqaVt9b/5nk4rLKOLqe0qN320/wCGPy3+Gf7DPxj8OfEnwnq9/wCHbOKw0/V7S7uJF1WBisccyM5ADZOADwK/UcUtFc+Mx1XHSUqqWnY3wmDp4OLjTb17hSGlorzjvPzM/au/Zg+Kfjz9oLxfr2geDbzU9IvJYWt7qKaFVkAgjUkBpAeqkcjtXkv/AAxj8a/+ifah/wCBFv8A/Ha/YzA9KMD0FfSUs9xFKnGmoqySXXp8z56pktCrOU3J3bv0/wAj5O/4J8/CPxh8JPCXi+18X6FPodxeajFNbxzvGxkQQhSRsZu/HNfWVJjFLXiYmvLE1ZVpKzZ7OHoxw9KNKOyCiiiuY6AooooAKKKKACiiigArm/iVpl1rPw78UafZQm4vLrSrqCGFSAXdoXVVGeOSQK6Siqi+VproJq6sfjfB+xh8bEgiU/D7UMhFB/0i39P+utOP7GPxrIP/ABb7UP8AwIt//jtfsbgegowPQV9P/rDif5I/j/mfN/2Dh/5n+H+RxXwR0O/8M/BzwRpGqWzWepWOi2dtc27kFopEhVWUkEjIII4NdtRRXzM5OcnJ9T6KEVCKiugUUUVBZ4H8fv2Q/DPxneXV7Jx4d8VEc38Ee6K5IHAnj43em8EMPcDFfDXxG/Zh+I/wymmOo+HLjULCM8ajpKm6gYep2jcn/AlFfrDSYrjq4WFR32Z9xlHF2YZVBUXapTWyluvR7r53S6I/EqQiFykhEbjqr/KR+BpvnR/89E/76FftDqnhHQ9ccvqOjaffsepurWOQn/voGs7/AIVd4N/6FLQv/BbB/wDE1yfUX/MfbR8RKNvewzv/AIl/kfjf50f/AD0T/voUedH/AM9E/wC+hX7If8Ku8G/9CloX/gtg/wDiaP8AhV3g3/oUtC/8FsH/AMTR9Rl/MX/xETD/APQM/wDwJf5H43+dH/z0T/voUedH/wA9E/76Ffsh/wAKu8G/9CloX/gtg/8AiaP+FXeDf+hS0L/wWwf/ABNH1GX8wf8AERMP/wBAz/8AAl/kfjf50f8Az0T/AL6FHnR/89E/76Ffsh/wq7wb/wBCloX/AILYP/iaP+FXeDf+hS0L/wAFsH/xNH1GX8wf8REw/wD0DP8A8CX+R+N/nR/89E/76FHnR/8APRP++hX7If8ACrvBv/QpaF/4LYP/AImj/hV3g3/oUtC/8FsH/wATR9Rl/MH/ABETD/8AQM//AAJf5HyP/wAE13V5PiDtZW/48ehz/wA96+4Ky9E8LaN4a87+yNIsdL87HmfYrZId+M43bQM4yevrWpXo0afsoKDPyvO8xjm2PqYyMeVStpvskv0CiiitjwgooooAayK6lWAZSMEHoRXzD8bP2APAHxPkuNS0EN4J16Ul2l0+MNaTMe72/ABPqhU+ua+oKK6KGIq4aXPSlZmFahSxEeWrG6PyN+JH7Cfxb+HskskGhr4r09Txd6C/nMR7wnEgP0DfWvBtW0m+0C6a21SyudMuVOGhvYGgcH6OAa/erGapapoena5b+RqNhbahB/zzuoVlX8mBr6WjxDVirVoJ+mn+Z89VyGnJ3pTa9df8j8F1YMPlIYexzQSFGScD3r9stR/Z1+F2rSb7r4eeGZX/AL39lQg/ooqOx/Zu+FWnSiS3+HXhhHByGOlQsR+amu7/AFio2/hv8Di/sGrf41+J+K1jaT6pcLBZQS3s7HCxW0Zlcn2VQTXtnw6/Yt+LnxHkiaDwtLoVi+Cb7Xm+yIAe4QgyN+CV+uWi+GNH8ORGLSdKstLjIxssrZIR+SgVpYrjrcRVGrUoJerv/kddLIYJ3qzb9NP8z5C+DH/BOPwZ4Kkg1HxrdN411RMMLRkMNhG3/XPO6X/gZx/s19cWdlb6daw2trBHbW0KhI4YUCIijgBQOAB6CpqK+axGKrYqXNWlf+ux9DQw1LDR5aUbBRRRXKdIUUUUAFFeceLv2jPhn4C8QXWh+IfGuj6Rq9rsM1ndXG2SPcodcjHdWB+hrH/4a8+DX/RSPD//AIFj/CulYavJXUHb0Zg8RRi7Oav6o9foryD/AIa8+DX/AEUjw/8A+BY/wo/4a8+DX/RSPD//AIFj/Cn9VxH/AD7f3Mn6zQ/nX3o9foryD/hrz4Nf9FI8P/8AgWP8KP8Ahrz4Nf8ARSPD/wD4Fj/Cj6riP+fb+5h9Zofzr70ev0V5B/w158Gv+ikeH/8AwLH+FH/DXnwa/wCikeH/APwLH+FH1XEf8+39zD6zQ/nX3o9foryD/hrz4Nf9FI8P/wDgWP8ACj/hrz4Nf9FI8P8A/gWP8KPquI/59v7mH1mh/OvvR6/RXkH/AA158Gv+ikeH/wDwLH+FH/DXnwa/6KR4f/8AAsf4UfVcR/z7f3MPrND+dfej1+ivIP8Ahrz4Nf8ARSPD/wD4Fj/Cj/hrz4Nf9FI8P/8AgWP8KPquI/59v7mH1mh/OvvR6/RXkH/DXnwa/wCikeH/APwLH+FH/DXnwa/6KR4f/wDAsf4UfVcR/wA+39zD6zQ/nX3o9foryD/hrz4Nf9FI8P8A/gWP8KP+GvPg1/0Ujw//AOBY/wAKPquI/wCfb+5h9Zofzr70ev0V5B/w158Gv+ikeH//AALH+FH/AA158Gv+ikeH/wDwLH+FH1XEf8+39zD6zQ/nX3o9foryD/hrz4Nf9FI8P/8AgWP8KP8Ahrz4Nf8ARSPD/wD4Fj/Cj6riP+fb+5h9Zofzr70ev0V5B/w158Gv+ikeH/8AwLH+FH/DXnwa/wCikeH/APwLH+FH1XEf8+39zD6zQ/nX3o9foryD/hrz4Nf9FI8P/wDgWP8ACj/hrz4Nf9FI8P8A/gWP8KPquI/59v7mH1mh/OvvR6/RXkH/AA158Gv+ikeH/wDwLH+FH/DXnwa/6KR4f/8AAsf4UfVcR/z7f3MPrND+dfej1+ivIP8Ahrz4Nf8ARSPD/wD4Fj/Cj/hrz4Nf9FI8P/8AgWP8KPquI/59v7mH1mh/OvvR6/RXkH/DXnwa/wCikeH/APwLH+FH/DXnwa/6KR4f/wDAsf4UfVcR/wA+39zD6zQ/nX3o9foryD/hrz4Nf9FI8P8A/gWP8KP+GvPg1/0Ujw//AOBY/wAKPquI/wCfb+5h9Zofzr70ev0V5B/w158Gv+ikeH//AALH+FH/AA158Gv+ikeH/wDwLH+FH1XEf8+39zD6zQ/nX3o9foryD/hrz4Nf9FI8P/8AgWP8KP8Ahrz4Nf8ARSPD/wD4Fj/Cj6riP+fb+5h9Zofzr70ev0V5B/w158Gv+ikeH/8AwLH+FH/DXnwa/wCikeH/APwLH+FH1XEf8+39zD6zQ/nX3o9foryD/hrz4Nf9FI8P/wDgWP8ACj/hrz4Nf9FI8P8A/gWP8KPquI/59v7mH1mh/OvvR6/RXkH/AA158Gv+ikeH/wDwLH+FH/DXnwa/6KR4f/8AAsf4UfVcR/z7f3MPrND+dfej1+ivIP8Ahrz4Nf8ARSPD/wD4Fj/Cj/hrz4Nf9FI8P/8AgWP8KPquI/59v7mH1mh/OvvR6/RXkH/DXnwa/wCikeH/APwLH+FH/DXnwa/6KR4f/wDAsf4UfVcR/wA+39zD6zQ/nX3o9foryD/hrz4Nf9FI8P8A/gWP8KP+GvPg1/0Ujw//AOBY/wAKPquI/wCfb+5h9Zofzr70ev0V5B/w158Gv+ikeH//AALH+FH/AA158Gv+ikeH/wDwLH+FH1XEf8+39zD6zQ/nX3o9foryD/hrz4Nf9FI8P/8AgWP8KP8Ahrz4Nf8ARSPD/wD4Fj/Cj6riP+fb+5h9Zofzr70ev0V5B/w158Gv+ikeH/8AwLH+FH/DXnwa/wCikeH/APwLH+FH1XEf8+39zD6zQ/nX3o9foryD/hrz4Nf9FI8P/wDgWP8ACj/hrz4Nf9FI8P8A/gWP8KPquI/59v7mH1mh/OvvR6/RXkH/AA158Gv+ikeH/wDwLH+FH/DXnwa/6KR4f/8AAsf4UfVcR/z7f3MPrND+dfej1+ivIP8Ahrz4Nf8ARSPD/wD4Fj/Cj/hrz4Nf9FI8P/8AgWP8KPquI/59v7mH1mh/OvvR6/RXkH/DXnwa/wCikeH/APwLH+FH/DXnwa/6KR4f/wDAsf4UfVcR/wA+39zD6zQ/nX3o9foryD/hrz4Nf9FI8P8A/gWP8KP+GvPg1/0Ujw//AOBY/wAKPquI/wCfb+5h9Zofzr70ev0V5B/w158Gv+ikeH//AALH+FH/AA158Gv+ikeH/wDwLH+FH1XEf8+39zD6zQ/nX3o9foryD/hrz4Nf9FI8P/8AgWP8KP8Ahrz4Nf8ARSPD/wD4Fj/Cj6riP+fb+5h9Zofzr70ev0V5B/w158Gv+ikeH/8AwLH+FH/DXnwa/wCikeH/APwLH+FH1XEf8+39zD6zQ/nX3o9foryD/hrz4Nf9FI8P/wDgWP8ACj/hrz4Nf9FI8P8A/gWP8KPquI/59v7mH1mh/OvvR6/RXnngz9oT4cfEPXY9F8N+MtJ1rVZI3lW0tJ98hRRljjHQZFFYTpzpvlmmn5m0Zxmrwd0fmZ+3mxH7VnjXk/csf/SOGvANx9TXv37ef/J1vjX/AHLH/wBI4a8Ar9XwP+60v8K/JH5ljv8Aeqn+J/mLuPqaNx9TSUV3HELuPqaNx9TSUUALuPqaNx9TSUUALuPqaNx9TSUUALuPqaNx9TSUUALuPqaNx9TSUUALuPqaNx9TSUUALuPqaNx9TSUUALuPqaNx9TSUUALuPqaNx9TSV6l+zF8NtI+Lvxu8O+E9eNyNKvxcecbSXypPkgd1w2DjlR2rKrUjShKpLZK/3GlKnKrONOO7djy7cfU0bj6mv0N+N3/BOTwzpXw31TUfh7Jq83iayT7TFaXt2JkukXl4lG0Ycj7p9QB3r88iMdQQfQjBFc2ExtHGxcqT2OnFYOrg5KNXqG4+po3H1NJXs/7Kv7PV1+0L8SY9Ml8638N6eoudXvYeGSM5CRISMB3IIHoAx7V0VasKFN1Kjskc9KlOtNU4LVnjO4+po3H1Nfe/7Tf7EHw5+EXwQ8TeLNCfW21XT0hMAu78SRZaZEO5dgzwx714d+xX8BvDPx/8deIdI8UNfLaWGmpdwmwuPJbeZQhydpyMHpXDTzKhUoSxMb8sd9PT/M7p5dWp144d25pbf18j553H1NG4+pr9SP8Ah2t8Iv8Anr4j/wDBmP8A43R/w7W+EX/PXxH/AODMf/G64f7ewfn93/BOz+xMV5ff/wAA/LfcfU0bj6mv1I/4dr/CIf8ALXxH/wCDMf8AxuvzY8eeHodA+IniPQdNSaWCy1a5sLWM5kldUnaNBwPmY4A4HJrvwmY0Ma2qV9O5xYrAVsGlKpbXsc9uPqaXc3qa+9vgV/wTYgv9HtdY+Juo3dvczqJBoGmSCMwg9BNNgkt6qmAOm4175H+wZ8D47UQnwbvfGPNfUrrf9c+bjP4Vw1s8wlKXKry9NvxaOulk2KqR5naPr/wzPyM3H1NG4+pr9Gfix/wTM8Oahp0938PtZu9G1NFLR6fqkpuLWU/3d+PMj+vzD2r8+vFPhbVvBPiLUNB1yxl03V7CUw3NrMPmRh7jgggggjgggjg16OEx1DGp+yeq6dThxWCr4Rr2q0fXoZe4+po3H1Ne6/syfsmeIf2jb64u0uRofhWyk8q51aSPe0kmATFCnAZgCCSTtXIzknFfdXhn/gnp8GdBtFjvtGvvEEwGGuNS1GUEn12xFFH4CubFZthsJLkk232R0YbK8Rio88bJeZ+UG4+po3H1Nfqx4r/4J3fB7xBayLpunaj4buCPkn07UJHCnsSkpcGvhX9pT9lHxL+zlqEE91Mut+GLyQxWmswRlAHwSIpkydj4BI5IYA4OQQHhc1w2LlyQdpdmLE5ZiMLHnkrrujxHcfU0bj6mvcf2O/gz4e+OvxZufDfiU3g06PSprxTYz+TJ5iSRKPmweMO3H0r7X/4drfCL/nr4j/8ABmP/AI3TxWaYfCVPZVL39Aw2WV8VT9pTtY/LfcfU0bj6mv1I/wCHa3wi/wCeviP/AMGY/wDjdH/Dtb4Rf89fEf8A4Mx/8brk/t7B+f3f8E6f7ExXl9//AAD8t9x9TRuPqa9p0v4QaDeftdt8NZDd/wDCODxJNpORNi48lN+Pnx975RzivsLxx/wTR8B3HhPUl8Kahq9l4i8otZS6heia38wchZFCA7W6ZHIznnGD2V8zw+HlCNS65knt0ZyUctr11Jwt7ra+aPzU3H1NG4+prR8SeHNT8Ia/qGiazZS6dqthM1vc2sww0bjqPcdCCOCCCODUnhHS4Nc8W6Fptzv+zXuoW1tL5Zw2x5VRsHscMea9TmXLzLY81RfNydTK3H1NG4+pr9SP+Ha/wiP/AC18R/8AgzH/AMbo/wCHa3wi/wCeviP/AMGY/wDjdfP/ANvYPz+7/gnu/wBiYruvv/4B+W+4+po3H1NfqR/w7W+EX/PXxH/4Mx/8bo/4drfCL/nr4j/8GY/+N0f29g/P7v8Agh/YmK8vv/4B+W+4+po3H1NfqQf+Ca/wiA/1viP/AMGY/wDjdfnr8fvA2m/DT4zeLfC+jmc6Zpd4ILf7TJ5km3y0b5mwMnLHtXbhMyoY2bhSvdK+px4rLq2Egp1LWbtocDuPqaNx9TSUV6p5gu4+po3H1NJRQAu4+po3H1NJRQAu4+po3H1NJRQAu4+po3H1NJRQAu4+po3H1NJRQAu4+po3H1NJRQAu4+po3H1NJRQAu4+po3H1NJRQAu4+po3H1NJRQB9K/wDBPNif2ndK5P8AyCr/AP8AQEopP+CeX/Jzulf9gq//APQEor89z7/e16L9T73Jf91+b/Qyv28/+TrfGv8AuWP/AKRw14BXv/7ef/J1vjX/AHLH/wBI4a8Ar7TA/wC60v8ACvyR8fjv96qf4n+YUUUV3HEFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAV77+wl/wAnT+C/pef+ksteBV77+wl/ydP4L+l5/wCkstcWN/3Wr/hf5Hbgf96p/wCJfmfrx1FfmN/wUB/Zw/4Vz4x/4T3QbXZ4b16ci8iiX5bO9OST7JLyw9GDD+IV+lXiDXbPwvoGo6xqEhisNPtpLu4kVSxWNFLMcDrgAmsfxd4W8P8Axg+H97o2orHqfh/W7MDfEwIeNwGSRG9R8rK3qAa/N8Bi54Ksqq+HZ/13P0DG4WOMpOm9916n4f6Hod/4m1qw0jSrWS+1O+nS2traIZaWRjhVH49+wye1fsn+zZ8C7D4A/DGx8PweXcapL/pWqXqD/j4uWA3Ef7KgBVHoo7k14j+x7+xhdfBrxz4g8T+LBFeajZXElhoTqQQYP4rvA+67qdoHVQH/ALwr6tl8U6XB4ntvDrXaf2xcWkl8loOW8hHRGc+g3OoGepzjoa9XOMwWKkqNF3itX5/8BHmZTgHhourVVpPT0/4c8Y/bt/5NX8cf9c7b/wBKoq+VP+CXn/JWfGX/AGBI/wD0oFfVf7dv/Jq/jj/rnbf+lUVfKn/BLz/krPjL/sCR/wDpQKvB/wDIorev/wAiLFf8jSj6f5n2f+1N8T9Z+DvwR17xXoCWr6rZPbLEt7EZIsSTxxtlQyk8Me/Wvg3/AIeS/F7/AJ9fDP8A4LZf/j1fph4z8FaH8QfDtzoXiPTLfV9IuShms7lcxuVYMuR7MoP4V5r/AMMd/Bb/AKJ1of8A35P/AMVXBgcVg6NNxxFLmd99NtDrxuGxdaopUKnKrHwyf+Ckvxd/59vDP/gtl/8Aj1c7+x5BH8Tf2v8ARNU1qKKSaW6vtckjjTEf2gK8i4BJwA7hgOcbRX1h+1X+zP8AC3wP+z34213QfBOk6Zq9lZCS2u7eIiSJvMQZBz6E1+ffwb+Jl38HPij4f8YWcP2l9Mud0tsG2+fCylJY89iUZsHscGvqML7DFYWrLCQ5W01+H/BPnMR7fC4mksVPmSaf4n7dXssltZTyQwm4lSNmSIHBcgZC59zx+Nfkf4p/bb+N134su55fE9x4euIZ2B0aCziSO1IP+qZHQsdvQ7yScV+oXwt+MXhH4yeH4tW8KaxBqMLIDLb7gtxbE/wSx/eRh054PYkc1L40+EPgj4iq48S+FdI1t2GDLeWaPKB7PjcPwNfJ4LEUsFOUcTS5vXdfJn0+LoVMXCLw9Xl9Nn80fP8A8Bv29fBXiP4c2U/xF8Rad4d8Vwu9vdQ+XIFnC42zKqqwUMCMjPBDY4xXzF+3546+HXxM8W+GvE/gbXrPWr9rWWz1RbVHUhUKtAzblGThpFz6ADsK+m/iP/wTg+G3ie0nk8Ly3/g7USMx+RM1za5/2opCTj/dYV+ePxg+EXiL4IeOLrwx4lgRLuJRNBcQktDdQkkLLGTglSQQQeQQQa+iyyngamIdbDSalr7r7P8AT5ng5jPGU6Hsq8U46e8v6/Q/Wz9lrwvZeEf2efh/Y2KqI5NHt7uRl/jlmQSyMT3JZ2r54/b/AP2iviL8I/EegaH4Uum8P6Re2RuZdXjt1d55vMZTCruCq7VCsQBuO8dhVz9hb9q3w7q3gLR/h54m1KHSfEWkRi0sJLyQJHf24/1YVzwJFGEKHkhQRnJA+wdW0bTvENg1nqdjbalZPgtBdwrLG31VgQa+fnfBY2U8TT5tXv1v1PdjbGYRRw8+XRbdPI/Oj9lz9vPxJpnjSLSPij4hj1DwvdxvjVryFVlspVUspLRqN6NjaQQSCVIOMivevjx+0f8AAz4r/CHxV4Yk8daZcTX1hJ9lXy5crcqN8LAlOCJFU12njP8AYh+DfjRZWfwhBo11Jz9p0SRrNl9wqHZ+amviX9qL9h3VvgZpM3ijw/qMviHwlEwFz56BbqxBOAz7fldMkDeACMjIxzXq0nl2NxEZwbpy0stEr/j+h5tT6/g6DjJKpHW71bt/XqT/APBNMlv2hbssNrHw/ckj0PmwcV+g37QvjzU/hh8F/FvinRlt31PS7Jri3W6jLxlgyj5lBBI5PcV+fX/BNb/k4i9/7AF1/wCjYK/TTxR4X0rxpoF9omuWMOpaTex+VcWk4ykqZBwR+ArmzmUY49SmrpJXOjKU5YG0XZ6n5lN/wUk+LwJH2bwz/wCC2X/49Sf8PJfi9/z7eGf/AAWy/wDx6vub/hjz4LH/AJp1of8A35P/AMVXn37QP7Lnwn8KfBHxzrGk+BNHsdTsdHuZ7a5hiIeKRUJVl+bqDzXVDG5ZOSgqG+my/wAzllg8xjFy9tt5v/I+If2f/Fd746/bD8I+I9SEK6hq3iJr24FuhWMSOrltoJJAz2ya/YMdBX4x/smf8nLfDj/sLp/6Lev2P1rUG0nRb69VBK1tbyTBCcBiqk4z26Vhn8Uq9OMf5f1Ztkcm6E5P+Z/kj5o/bV/ZOi+NWgN4o8NWyJ4502HARcKNSgHPksf7452Mf908EEfmn8P4ZLb4leGIZo3hmj1qzR45FKsjC5QFSDyCCCCD0r9kvgl8aNA+O/gGx8T6DLhJQEurKRgZbOcAFopAO4zwejAgjg187/tWfsjnW/H+g/E3wZY51GLVbOXXNNt05uEWdM3SAfxqB84/iUbuoO7XLcwlh+bB4nTdK/R9vTsTj8BGu44rD67Xt1Xc+xug/Gvzh8Z/8FIviN4d8Y6/pNtoHhmS3sNRubSN5YZyzJHKyKTiXGcKM1+jvb8a/DL4o/8AJT/GP/Ybvv8A0okrDI8NRxM5qtG9rGucYirh6cHSla7P0d/Y0/az8V/tE+K/EemeIdM0ixg02yiuYm02OVWZmkKkNvduMDtXrP7UXxa1b4JfBvVvFui2tneahaTW8aRXys0REkyochSD0Y45r45/4Jb/APJRvHP/AGCbf/0c1fSH/BQb/k17xH/19WP/AKUpWeKw9KGZxoxj7t46eti8NXqzy51ZS960tfS58rf8POfiZ/0L3hb/AL83H/x2vmb4k+PL74oeO9a8V6nBb21/q0/2iaK1DCJW2quFDEnGFHUmuaor7mhg6GHfNSgk2fF1sXXxEeWrK6Ciiiuw5AooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigD6U/wCCeX/Jzulf9gq//wDQEoo/4J5f8nO6V/2Cr/8A9ASivz3Pv97Xov1Pvcl/3X5v9DK/bz/5Ot8a/wC5Y/8ApHDXgFe//t5/8nW+Nf8Acsf/AEjhrwCvtMD/ALrS/wAK/JHx+O/3qp/if5hRRRXccQUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABXvv7CX/ACdP4L+l5/6Sy14FXvP7DNxFa/tReDpZpUhiVbws8jBVH+iy9Sa4sb/utX/C/wAjtwP+9U/8S/M/Uf42nHwZ8eHp/wASC/8A/Sd6+SP+CcX7Rf8AaelL8LNeuc3dnEZ9DlkbmSADMlv9U5Zf9kkfwV037bv7WPhjRvhxrHgbwvrFtrXiTWYTZ3L2EolisbduJC7rkb2XKhAc8knGOfzh8PeINQ8J69p+taRdPY6np86XNtcR9Y5FOQff0I6EEjvXy2XZa8Rgpxqq3M7r5dT6XH5gqGLhKm72Wvz6H7keOPGelfDzwjqviTW7kWmlabbtcXEp67R2A7sTgAdyQK+HP2Lfizq3xs/a38b+LNXJjku9CdLa13ZW1t1uIhHCv0HJPdix7189fHT9sDx18fvDdhoOuR6dpul20izywaXG6C6lUfK0m5m4GSQo4zzzgY9F/wCCamo2mlfGjxJc3t1DZ26eHpC0txIsaj/SIe5IFEcseDwVadX42vuV/wBQeYrF4ylCn8Kf3u36H2H+3cQP2V/HGSBlLYc/9fUVfKn/AAS8/wCSs+Mv+wJH/wClArf/AG/f2qPDvjLw4nw68H6jDrMb3KXGrajaPvtwIzuSBHHDkuFZiOBtAySTjmv+CYl3BZ/Fbxg080cKnRIwDI4UE/aB606FCpRyirzq19flp/kFatCrmtPkd7K35n2D+2X4k8QeEv2efEmqeGL6907WoZLQQ3Gn585Q1zGrbcAnlSQeOhNfmx/w0N8df+hz8Y/lJ/8AEV+w39uad/z/AFt/3+X/ABo/tvTv+f62/wC/6/415GCx8cJTcJUVLW93/wAMz08XgpYmanGq46bL/hz8aPEXxj+MPi/RLzRtb8SeKtU0q8Ty7izuY5GjlXIOGGz1Armvhp8L/Efxc8aWvhfw3Ym61afczCU+WkCL9+SRj91VyM98kAAkgV+r/wAfP2qvBfwR8MXsz6tZ6r4kMTCx0W1nWSWSXHymQKT5aA8lmxwDjJwK/Kr4Z/F3xB8LvidZeOdNmE+rxXEk9ykpIju1lJM0b4/hfJ+hwRyK+twOJq4mjOVKkoduzf3I+XxmHpYerCNWq59+6X3s+nvFf/BO7xf8M/h/e+KvD3i651bxjp6LMunaLbvbs6Bh5gilD72YLkgYG7GMZIrxfwt+2h8Y/Ak3kL42ur1Yjte112NLkjH8JMg8wf8AfQNfpZ8Fv2pfAHxv0u3fSdYgsNZZR5+iahKsV1E3cBSf3i+jJkH26V6DqPgbw3q199tvtA0y8vM5+0XFjHJJn/eKk18+s0qU3Knj6XO/NJW/A9x5dCajUwVXlXk27/icZ+zV8UdZ+Mfwc0LxXr2kLo+pXokDxRqyxyhJGVZUDchXA3AEnr1Iwa+Vf+CqNrZJB8OLshFvzJfxF/4jCFiY59g2PzNfY/xE+Lvg34RaO994o16y0eCNMpDJIDNJ6LHEPmc+wFfk7+1J+0BcftE/El9aFvJZaFZRGz0uymILpFuyzyY43ueSB0AUZOMlZRQnWxn1iEeWCv8Aj0Xcea14UsJ7Ccrzdv8Ahz1b4Jf8E7PFHxM8NWev+JdZi8I6dexia3s/spuLt4yAVZ1LKseQcgEk+oHSuE+IGrfGH9kjx3e+GYPGHiDTdOt5SdOuHnZrO9t8/JIiSbo+nDKPukEfX6I/Y4/bi0Ww8Mad4F+It+NMuLBFttO125J8maEcJHO38DqMKHPysAMkEc/bckWheNtIRnTT9e0yX5kJWO5hf3HVTXTiMwxWFxEo4uClDoraeqdvzOehgcNiKEZYWbjLq76+jVz4w/Yn/a9+Ifxg+Ij+E/E1vba9Y/YpLltXtLYQyWhTG3zdnyFXJ2jgHOOozj67+K9pZ33ww8XW+oKr2MukXazhxkbPJfdn8K0rPTdB8E6dM1ra6foVgvzymKOO2iHu2AB+Jr4n/bY/bQ0DUvCOp/D3wFqCavc6ipttU1i1bNvDB/HDE44kdx8pYZUKTySePJjD+0MWnhqfKtNtl5nqOf1DDP6xU5nrv18jyT/gmcS37QFwSck+Hbgkn/rpBX3z+1FrmseG/gB431PQLq6stZttPaS1uLLPnI+5eVwCc8mvgX/gm7cw2v7Ql7JNLHCn9g3I3SMFGfNg45r9P/7c07/n+tv+/wAv+Ndmcy5Mep2vZI5cpXNguW9r3Px6b9ob467j/wAVn4x/KT/4iqOtfGz4zeI9IvNL1TxR4sv9OvImguLWdJGSWNhhlYbOQRX7J/23p3/P/bf9/wBf8a81+NH7THgb4KeHbq91TWbW81RUP2XRrSdZLq5kx8qhQTtXOMu2AB+VdFPNVUmo08Km/wCv7pz1MscIuU8S0v68z8vf2UYng/aa+HUciNHImsKrI6lWU+W/BB5FfsD4xIHhDWiTgfYZ+v8A1zavyM/Z38TXXin9rfwf4h1WVPtupeIXvrqQnC75BI7cnsCcD2Ar7i/bC/a18L+BPh5rPhnw9rFprHi/VbV7JIbGVZlskkBV5ZWUkKQpO1c5JxxgE1pm9CriMXShBatL5akZVWp4fC1Jyeib/JHwH+zf+0Brf7PXjW21vTt15pVyqQ6ppZbC3cI9OwkXJKt9QeCa/YXwB490T4m+EdO8SeHb1L/Sb+PzIpV4I7MrDqrKcgqeQQa/ClVCqFHAAwB7V79+yT+1Fffs8+LTb37TXngrU5B/aNknzG3fgC5iH94DG5R95R6ha9HNss+tR9tSXvr8f+D2+487K8x+rS9lVfuP8P8AgH68HpX4YfE51k+JnjB0IZW1q+II6EfaJK/VL46/th+Bvhb4Dlv9L12w1/xBe2vmaVp1jOszSM6/JJJtzsjGQxLYJAwMmvyKmnkuZpJpnMs0rtJJIerMTlj+JJNcfD9CpTU6k1ZOyR2Z7XhPkpxd2tWfan/BLf8A5KN45/7BNv8A+jmr6O/4KDuqfsv+IQzAFruxAz3P2lK+Z/8AgmVq1lo3jzx3c6heW9jbrpNuWmuZVjQfvm6liBVz9v79qPQPiPp9j4B8H38erafbXYvNT1K3O6GSRARHDG3RwCSzMOMhQCecZ16FStm6cVonFv5JGtCtCjlTUnq1JL5tnxNRRRX2h8cFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFAH0p/wTy/5Od0r/sFX/8A6AlFH/BPL/k53Sv+wVf/APoCUV+e59/va9F+p97kv+6/N/oZX7ef/J1vjX/csf8A0jhrwCvf/wBvP/k63xr/ALlj/wCkcNeAV9pgf91pf4V+SPj8d/vVT/E/zCiiiu44gooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACggMMEAj0NFFAAAFAAAAHYDFFFFABSMquMMoYehGaWigA6CkKhuoB+opaKAG+Wn9xfyFHlp/cX8hTqKAEVFTO1QueuBiloooAMAkHHIOQfQ+1bcHjjxJa25t4PEeswwHjyo9RnVPyD4rEopOKe6GpNbMfPNJdTtNPI88zdZZWLufqTzTKKKYgq9peualoZJ03Ur3TSef9CuZIf/QCKo0Umk9GNNrVGhqviDVdd/5CeqX+pDOcXt1JMM/8DY1n0UUJJaIG29WBUMMEAj3FN8tP7i/kKdRTEN8tP7i/kKVUVc7VC564GM0tFAAQCMEZHvSKoUYUBR6AYpaKACiiigBFULnAAzycDrS0UUAIyK4wyhh6EZpaKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooA+lP+CeX/Jzulf9gq//APQEoo/4J5f8nO6V/wBgq/8A/QEor89z7/e16L9T73Jf91+b/Q//2Q==";

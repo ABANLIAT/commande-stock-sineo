@@ -1,5 +1,5 @@
 /* Hors ligne : réseau d'abord (toujours la dernière version), sinon copie gardée sur le téléphone. */
-const VERSION = 'cs-20261218164522';
+const VERSION = 'cs-20261223155305';
 const FICHIERS = ['./', 'index.html', 'config.js', 'catalogue.js', 'manifest.json', 'icon-192.png', 'icon-512.png'];
 self.addEventListener('install', e => {
   e.waitUntil(caches.open(VERSION).then(c => c.addAll(FICHIERS.map(f => new Request(f, { cache: 'reload' })))).then(() => self.skipWaiting()));
